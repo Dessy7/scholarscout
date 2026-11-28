@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T05:18:46.550Z",
+  "generatedAt": "2026-11-28T20:41:29.469Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-09-28T19:55:34.733Z",
-      "lastVerifiedAt": "2026-11-28T05:18:04.592Z",
+      "lastVerifiedAt": "2026-11-28T20:40:47.571Z",
       "contentHash": "1fcc997079132c15",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-11-28T05:18:11.134Z",
+      "lastVerifiedAt": "2026-11-28T20:40:53.947Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -271,7 +271,7 @@
       "sourceName": "DAAD — Development-Related Postgraduate Courses (EPOS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-22T17:46:48.909Z",
-      "lastVerifiedAt": "2026-11-28T05:18:14.875Z",
+      "lastVerifiedAt": "2026-11-28T20:40:57.665Z",
       "contentHash": "59e2c2b8ce422569",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -390,7 +390,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-11-28T05:18:17.122Z",
+      "lastVerifiedAt": "2026-11-28T20:41:00.281Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -509,7 +509,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-11-28T05:18:19.168Z",
+      "lastVerifiedAt": "2026-11-28T20:41:02.365Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -627,7 +627,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-20T17:40:04.349Z",
-      "lastVerifiedAt": "2026-11-28T05:18:21.950Z",
+      "lastVerifiedAt": "2026-11-28T20:41:04.504Z",
       "contentHash": "145a288f0e79c3ce",
       "verificationStatus": "verified",
       "environmental": false,
@@ -744,7 +744,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-11-28T05:18:25.172Z",
+      "lastVerifiedAt": "2026-11-28T20:41:07.883Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -863,7 +863,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-11-28T05:18:27.788Z",
+      "lastVerifiedAt": "2026-11-28T20:41:10.064Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -983,7 +983,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-11-28T05:18:31.692Z",
+      "lastVerifiedAt": "2026-11-28T20:41:13.768Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1101,7 +1101,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-11-28T05:18:36.559Z",
+      "lastVerifiedAt": "2026-11-28T20:41:18.631Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -76360,7 +76360,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-11-27T05:39:47.301Z",
       "updatedAt": "2026-11-27T05:39:47.301Z",
-      "lastVerifiedAt": "2026-11-28T05:18:46.548Z",
+      "lastVerifiedAt": "2026-11-28T20:41:29.468Z",
       "contentHash": "977a88a3bb253530",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -76476,7 +76476,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-11-27T21:45:13.540Z",
       "updatedAt": "2026-11-27T21:45:13.540Z",
-      "lastVerifiedAt": "2026-11-28T05:18:43.585Z",
+      "lastVerifiedAt": "2026-11-28T20:41:26.331Z",
       "contentHash": "1b41d5758b514fea",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -76594,7 +76594,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-11-27T21:45:13.540Z",
       "updatedAt": "2026-11-27T21:45:13.540Z",
-      "lastVerifiedAt": "2026-11-28T05:18:43.587Z",
+      "lastVerifiedAt": "2026-11-28T20:41:26.333Z",
       "contentHash": "d2e56bb0ed1b2b21",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -76712,7 +76712,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-11-27T21:45:13.540Z",
       "updatedAt": "2026-11-27T21:45:13.540Z",
-      "lastVerifiedAt": "2026-11-28T05:18:43.587Z",
+      "lastVerifiedAt": "2026-11-28T20:41:26.333Z",
       "contentHash": "f006099e3924e023",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -76949,7 +76949,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-11-27T21:45:13.540Z",
       "updatedAt": "2026-11-27T21:45:13.540Z",
-      "lastVerifiedAt": "2026-11-28T05:18:46.544Z",
+      "lastVerifiedAt": "2026-11-28T20:41:29.467Z",
       "contentHash": "6e1b91bf57b7ad26",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -77066,7 +77066,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-11-27T21:45:13.540Z",
       "updatedAt": "2026-11-27T21:45:13.540Z",
-      "lastVerifiedAt": "2026-11-28T05:18:46.545Z",
+      "lastVerifiedAt": "2026-11-28T20:41:29.468Z",
       "contentHash": "d3251524959478a7",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -77144,6 +77144,359 @@
         ],
         "concerns": [
           "Ghanaian eligibility not confirmed — verify on the official page",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_7ed9add361ae4c18",
+      "title": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": "The Harry Frank Guggenheim African Fellow Awards (formerly the Harry Frank Guggenheim Young African Scholars) recognize African doctoral candidates studying aspects of violence on or directly related to the African continent.",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "The Harry Frank Guggenheim African Fellow Awards (formerly the Harry Frank Guggenheim Young African Scholars) recognize African doctoral candidates studying aspects of violence on or directly related to the African continent.",
+      "ghanaEligibility": "africa_eligible",
+      "deadline": {
+        "date": "2027-01-15",
+        "rawText": "Deadline: January 15, 2027 Applications are open for the Harry Frank Guggenheim African Fellow Awards 2027-2028.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 15, 2027 Applications are open for the Harry Frank Guggenheim African Fellow Awards 2027-2028. The Harry Frank Guggenheim African Fellow Awards (formerly the Harry Frank Guggenheim Young African Scholars) recognize African doctoral candidates studying aspects of violence on or directly related to the African continent. The Foundation welcomes proposals for the African Fellow [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028/",
+      "sourceUrl": "https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-11-28T20:40:45.040Z",
+      "updatedAt": "2026-11-28T20:40:45.040Z",
+      "lastVerifiedAt": "2026-11-28T20:40:45.040Z",
+      "contentHash": "07b4924d252712d4",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 42,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 18,
+            "reason": "African applicants (including Ghana) eligible"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "African applicants (including Ghana) eligible"
+        ],
+        "concerns": [
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_1fab38d49cc73b89",
+      "title": "Hoffmann Leaders for Planetary Futures 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [
+        "climate_tech"
+      ],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": null,
+        "rawText": "Deadline: Unspecified Applications are open for the Hoffmann Leaders for Planetary Futures 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: Unspecified Applications are open for the Hoffmann Leaders for Planetary Futures 2027. Science and evidence are opening new ways to restore nature and tackle climate change, but are not yet shaping decisions at the pace and scale needed. Hoffmann Leaders for Planetary Futures brings together a global community of selected leaders from across sectors who [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/11/28/hoffmann-leaders-for-planetary-futures-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/11/28/hoffmann-leaders-for-planetary-futures-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/11/28/hoffmann-leaders-for-planetary-futures-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-11-28T20:40:45.040Z",
+      "updatedAt": "2026-11-28T20:40:45.040Z",
+      "lastVerifiedAt": "2026-11-28T20:40:45.040Z",
+      "contentHash": "642df2a8b98f502d",
+      "verificationStatus": "needs_review",
+      "environmental": true,
+      "match": {
+        "score": 48,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 12.8,
+            "reason": "Matches one of your priority fields"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 10,
+            "reason": "Aligned with your career interests"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Deadline not confirmed"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches one of your priority fields",
+          "Aligned with your career interests"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Deadline could not be verified",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_47e08034494c5eb3",
+      "title": "African Reinsurance Corporation (Africa Re) Young Insurance Professionals Programme (YIPP) – 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "non_degree",
+      "type": "funded_training",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-02-15",
+        "rawText": "Deadline: February 15, 2027 Applications are open for the African Reinsurance Corporation (Africa Re) Young Insurance Professionals Programme (YIPP) – 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: February 15, 2027 Applications are open for the African Reinsurance Corporation (Africa Re) Young Insurance Professionals Programme (YIPP) – 2027. The Young Insurance Professionals Programme (YIPP) is a free online training programme designed for young professionals under the age of 35 working in insurance and reinsurance companies, brokerage firms, supervisory authorities, and other related [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/11/28/africa-re-young-insurance-professionals-programme-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/11/28/africa-re-young-insurance-professionals-programme-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/11/28/africa-re-young-insurance-professionals-programme-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-11-28T20:40:45.040Z",
+      "updatedAt": "2026-11-28T20:40:45.040Z",
+      "lastVerifiedAt": "2026-11-28T20:40:45.040Z",
+      "contentHash": "39f23e499051a306",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 33,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
           "Academic requirement not stated — check the programme page",
           "Field relevance to your profile is limited",
           "Some details need manual review"
