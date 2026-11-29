@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:19:56.844Z",
+  "generatedAt": "2026-11-29T21:05:03.043Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-09-28T19:55:34.733Z",
-      "lastVerifiedAt": "2026-11-29T04:19:15.526Z",
+      "lastVerifiedAt": "2026-11-29T21:03:40.479Z",
       "contentHash": "1fcc997079132c15",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-11-29T04:19:20.129Z",
+      "lastVerifiedAt": "2026-11-29T21:03:53.071Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -273,7 +273,7 @@
       "updatedAt": "2026-10-22T17:46:48.909Z",
       "lastVerifiedAt": "2026-11-29T04:19:24.316Z",
       "contentHash": "59e2c2b8ce422569",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 55,
@@ -390,7 +390,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-11-29T04:19:26.941Z",
+      "lastVerifiedAt": "2026-11-29T21:04:16.186Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -509,7 +509,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-11-29T04:19:29.067Z",
+      "lastVerifiedAt": "2026-11-29T21:04:18.231Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -627,7 +627,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-20T17:40:04.349Z",
-      "lastVerifiedAt": "2026-11-29T04:19:31.328Z",
+      "lastVerifiedAt": "2026-11-29T21:04:20.238Z",
       "contentHash": "145a288f0e79c3ce",
       "verificationStatus": "verified",
       "environmental": false,
@@ -746,7 +746,7 @@
       "updatedAt": "2026-08-17T01:04:01.188Z",
       "lastVerifiedAt": "2026-11-29T04:19:34.826Z",
       "contentHash": "773b9b687c7b5c65",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -863,7 +863,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-11-29T04:19:37.019Z",
+      "lastVerifiedAt": "2026-11-29T21:04:43.344Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -983,7 +983,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-11-29T04:19:40.833Z",
+      "lastVerifiedAt": "2026-11-29T21:04:47.010Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1101,7 +1101,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-11-29T04:19:45.787Z",
+      "lastVerifiedAt": "2026-11-29T21:04:51.814Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -76360,7 +76360,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-11-27T05:39:47.301Z",
       "updatedAt": "2026-11-27T05:39:47.301Z",
-      "lastVerifiedAt": "2026-11-29T04:19:56.844Z",
+      "lastVerifiedAt": "2026-11-29T21:05:03.043Z",
       "contentHash": "977a88a3bb253530",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -76476,7 +76476,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-11-27T21:45:13.540Z",
       "updatedAt": "2026-11-27T21:45:13.540Z",
-      "lastVerifiedAt": "2026-11-29T04:19:53.625Z",
+      "lastVerifiedAt": "2026-11-29T21:04:58.883Z",
       "contentHash": "1b41d5758b514fea",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -76594,7 +76594,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-11-27T21:45:13.540Z",
       "updatedAt": "2026-11-27T21:45:13.540Z",
-      "lastVerifiedAt": "2026-11-29T04:19:53.626Z",
+      "lastVerifiedAt": "2026-11-29T21:04:58.884Z",
       "contentHash": "d2e56bb0ed1b2b21",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -76949,7 +76949,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-11-27T21:45:13.540Z",
       "updatedAt": "2026-11-27T21:45:13.540Z",
-      "lastVerifiedAt": "2026-11-29T04:19:56.843Z",
+      "lastVerifiedAt": "2026-11-29T21:05:03.042Z",
       "contentHash": "6e1b91bf57b7ad26",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -77066,7 +77066,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-11-27T21:45:13.540Z",
       "updatedAt": "2026-11-27T21:45:13.540Z",
-      "lastVerifiedAt": "2026-11-29T04:19:56.844Z",
+      "lastVerifiedAt": "2026-11-29T21:05:03.043Z",
       "contentHash": "d3251524959478a7",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -77183,7 +77183,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-11-28T20:40:45.040Z",
       "updatedAt": "2026-11-28T20:40:45.040Z",
-      "lastVerifiedAt": "2026-11-29T04:19:56.843Z",
+      "lastVerifiedAt": "2026-11-29T21:05:03.042Z",
       "contentHash": "07b4924d252712d4",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -77301,7 +77301,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-11-28T20:40:45.040Z",
       "updatedAt": "2026-11-28T20:40:45.040Z",
-      "lastVerifiedAt": "2026-11-29T04:19:56.843Z",
+      "lastVerifiedAt": "2026-11-29T21:05:03.042Z",
       "contentHash": "642df2a8b98f502d",
       "verificationStatus": "needs_review",
       "environmental": true,
@@ -77419,7 +77419,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-11-28T20:40:45.040Z",
       "updatedAt": "2026-11-28T20:40:45.040Z",
-      "lastVerifiedAt": "2026-11-29T04:19:56.843Z",
+      "lastVerifiedAt": "2026-11-29T21:05:03.042Z",
       "contentHash": "39f23e499051a306",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -77492,6 +77492,242 @@
           }
         ],
         "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_5533d004163a6823",
+      "title": "The Innocent Chukwuma Social Impact Chair and Fellowship (ICSICF) 2027 for young Nigerians.",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-08",
+        "rawText": "Application Deadline: 8 January 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: 8 January 2027. Applications are now open for the 2027 Innocent Chukwuma Social Impact Chair and Fellowship. The ICSI Fellowship is a capacity-building programme that supports young Nigerians… The post The Innocent Chukwuma Social Impact Chair and Fellowship (ICSICF) 2027 for young Nigerians. appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-innocent-chukwuma-social-impact-chair-and-fellowship-icsicf-2027-for-young-nigerians/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-innocent-chukwuma-social-impact-chair-and-fellowship-icsicf-2027-for-young-nigerians/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-innocent-chukwuma-social-impact-chair-and-fellowship-icsicf-2027-for-young-nigerians",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-11-29T21:03:38.077Z",
+      "updatedAt": "2026-11-29T21:03:38.077Z",
+      "lastVerifiedAt": "2026-11-29T21:03:38.077Z",
+      "contentHash": "87ba136475bc7efb",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 36,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Africa is one of your preferred destinations",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_313f67c9b6c6d48a",
+      "title": "The Mono Fellowship Programme 2027 for early-career Nigerian professionals (Monthly stipend available)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2026-12-30",
+        "rawText": "Application Deadline: December 30, 2026 Applications are now open for the 2027 Mono Fellowship Programme.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: December 30, 2026 Applications are now open for the 2027 Mono Fellowship Programme. Mono Fellowship is a six-month programme for early-career talent to build their skills, work on… The post The Mono Fellowship Programme 2027 for early-career Nigerian professionals (Monthly stipend available) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-mono-fellowship-programme-2027/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-mono-fellowship-programme-2027/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-mono-fellowship-programme-2027",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-11-29T21:03:38.077Z",
+      "updatedAt": "2026-11-29T21:03:38.077Z",
+      "lastVerifiedAt": "2026-11-29T21:03:38.077Z",
+      "contentHash": "0f4fc59a4bc80fa1",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 36,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Africa is one of your preferred destinations",
           "Matches your target opportunity types"
         ],
         "concerns": [
