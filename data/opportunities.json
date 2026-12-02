@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:44:08.733Z",
+  "generatedAt": "2026-12-02T11:30:02.374Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-09-28T19:55:34.733Z",
-      "lastVerifiedAt": "2026-12-01T12:43:27.570Z",
+      "lastVerifiedAt": "2026-12-02T11:29:11.364Z",
       "contentHash": "1fcc997079132c15",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-01T12:43:33.245Z",
+      "lastVerifiedAt": "2026-12-02T11:29:16.722Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -271,7 +271,7 @@
       "sourceName": "DAAD — Development-Related Postgraduate Courses (EPOS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-22T17:46:48.909Z",
-      "lastVerifiedAt": "2026-12-01T12:43:36.960Z",
+      "lastVerifiedAt": "2026-12-02T11:29:21.507Z",
       "contentHash": "59e2c2b8ce422569",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -390,7 +390,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-01T12:43:39.426Z",
+      "lastVerifiedAt": "2026-12-02T11:29:23.866Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -509,7 +509,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-01T12:43:41.502Z",
+      "lastVerifiedAt": "2026-12-02T11:29:25.973Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -627,7 +627,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-20T17:40:04.349Z",
-      "lastVerifiedAt": "2026-12-01T12:43:43.726Z",
+      "lastVerifiedAt": "2026-12-02T11:29:28.932Z",
       "contentHash": "145a288f0e79c3ce",
       "verificationStatus": "verified",
       "environmental": false,
@@ -744,7 +744,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-01T12:43:46.917Z",
+      "lastVerifiedAt": "2026-12-02T11:29:32.957Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -863,7 +863,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-01T12:43:49.084Z",
+      "lastVerifiedAt": "2026-12-02T11:29:35.360Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -983,7 +983,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-12-01T12:43:53.160Z",
+      "lastVerifiedAt": "2026-12-02T11:29:38.795Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1101,7 +1101,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-01T12:43:58.554Z",
+      "lastVerifiedAt": "2026-12-02T11:29:45.016Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -77772,7 +77772,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-01T03:24:34.400Z",
       "updatedAt": "2026-12-01T03:24:34.400Z",
-      "lastVerifiedAt": "2026-12-01T12:44:05.775Z",
+      "lastVerifiedAt": "2026-12-02T11:29:59.156Z",
       "contentHash": "dc57246043f2ee4b",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -77891,7 +77891,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-01T03:24:34.400Z",
       "updatedAt": "2026-12-01T03:24:34.400Z",
-      "lastVerifiedAt": "2026-12-01T12:44:05.775Z",
+      "lastVerifiedAt": "2026-12-02T11:29:59.156Z",
       "contentHash": "01a9defdd7949f96",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -78009,7 +78009,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-01T03:24:34.400Z",
       "updatedAt": "2026-12-01T03:24:34.400Z",
-      "lastVerifiedAt": "2026-12-01T12:44:05.776Z",
+      "lastVerifiedAt": "2026-12-02T11:29:59.156Z",
       "contentHash": "eba7d8cf97732764",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -78127,7 +78127,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-01T03:24:34.400Z",
       "updatedAt": "2026-12-01T03:24:34.400Z",
-      "lastVerifiedAt": "2026-12-01T12:44:05.776Z",
+      "lastVerifiedAt": "2026-12-02T11:29:59.157Z",
       "contentHash": "6d97840926da0d8c",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -78826,7 +78826,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-01T12:43:25.096Z",
       "updatedAt": "2026-12-01T12:43:25.096Z",
-      "lastVerifiedAt": "2026-12-01T12:43:25.096Z",
+      "lastVerifiedAt": "2026-12-02T11:29:59.155Z",
       "contentHash": "333075f4dc15cec3",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -78881,7 +78881,7 @@
             "label": "Deadline urgency",
             "weight": 5,
             "earned": 5,
-            "reason": "Healthy application window (≤ 30 days)"
+            "reason": "Healthy application window (≤ 7 days)"
           },
           {
             "key": "type",
@@ -78944,7 +78944,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-01T12:43:25.096Z",
       "updatedAt": "2026-12-01T12:43:25.096Z",
-      "lastVerifiedAt": "2026-12-01T12:43:25.096Z",
+      "lastVerifiedAt": "2026-12-02T11:30:02.373Z",
       "contentHash": "142da785ef41ec42",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -79062,7 +79062,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-01T12:43:25.096Z",
       "updatedAt": "2026-12-01T12:43:25.096Z",
-      "lastVerifiedAt": "2026-12-01T12:43:25.096Z",
+      "lastVerifiedAt": "2026-12-02T11:30:02.373Z",
       "contentHash": "a5491a570c3f5ec0",
       "verificationStatus": "needs_review",
       "environmental": true,
@@ -79180,12 +79180,715 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-01T12:43:25.096Z",
       "updatedAt": "2026-12-01T12:43:25.096Z",
-      "lastVerifiedAt": "2026-12-01T12:43:25.096Z",
+      "lastVerifiedAt": "2026-12-02T11:30:02.373Z",
       "contentHash": "967890a9d2690fca",
       "verificationStatus": "needs_review",
       "environmental": false,
       "match": {
         "score": 34,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 7 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_bf7a91edcef966ea",
+      "title": "TaiwanICDF’s International Higher Education (Undergraduate, Graduate and PhD) Scholarship Program 2027 for study in Taiwan (Fully Funded)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "phd",
+      "type": "masters_scholarship",
+      "fundingType": "fully_funded",
+      "fundingDetails": "Fully Funded",
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-03-15",
+        "rawText": "Application Deadline: March 15, 2027 Applications are now open for the 2027 TaiwanICDF’s International Higher Education Scholarships.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: March 15, 2027 Applications are now open for the 2027 TaiwanICDF’s International Higher Education Scholarships. The TaiwanICDF collaborates with leading universities in Taiwan to offer scholarships for a… The post TaiwanICDF’s International Higher Education (Undergraduate, Graduate and PhD) Scholarship Program 2027 for study in Taiwan (Fully Funded) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/taiwanicdfs-international-higher-education-undergraduate-graduate-and-phd-scholarship-program-2027/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/taiwanicdfs-international-higher-education-undergraduate-graduate-and-phd-scholarship-program-2027/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/taiwanicdfs-international-higher-education-undergraduate-graduate-and-phd-scholarship-program-2027",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-02T11:29:08.751Z",
+      "updatedAt": "2026-12-02T11:29:08.751Z",
+      "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
+      "contentHash": "cfee2309e1e84826",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 51,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 17.5,
+            "reason": "Fully funded"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Fully funded",
+          "Africa is one of your preferred destinations",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_3363a1556b54ccc0",
+      "title": "The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide (Funded to AFS Youth Assembly in New York, USA and Geneva, Switzerland)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": "The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide (Funded to AFS Youth Assembly in New York, USA and Geneva, Switzerland) Application Deadline: December 15, 2026 Applications are now open for the 2027 AstraZeneca Young Health Programme AFS Youth ",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide (Funded to AFS Youth Assembly in New York, USA and Geneva, Switzerland) Application Deadline: December 15, 2026 Applications are now open for the 2027 AstraZeneca Young Health Programme AFS Youth ",
+      "ghanaEligibility": "international",
+      "deadline": {
+        "date": "2026-12-15",
+        "rawText": "Application Deadline: December 15, 2026 Applications are now open for the 2027 AstraZeneca Young Health Programme AFS Youth Assembly Scholarships.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: December 15, 2026 Applications are now open for the 2027 AstraZeneca Young Health Programme AFS Youth Assembly Scholarships. The Young Health Programme (YHP) supports young leaders aged 18-35*… The post The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide (Funded to AFS Youth Assembly in New York, USA and Geneva, Switzerland) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-02T11:29:08.751Z",
+      "updatedAt": "2026-12-02T11:29:08.751Z",
+      "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
+      "contentHash": "22c02d7d1c625096",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 44,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 16,
+            "reason": "Open to international applicants"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Open to international applicants",
+          "Africa is one of your preferred destinations"
+        ],
+        "concerns": [
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_ad6d8f4081cd766d",
+      "title": "The UNESCO-Equatorial Guinea Fellowship Programme 2027 for Young Women Scientists in Africa.",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-03-15",
+        "rawText": "Application Deadline: 15 March 2027 Applications are now open for the 2027 UNESCO-Equatorial Guinea Fellowship Programme.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: 15 March 2027 Applications are now open for the 2027 UNESCO-Equatorial Guinea Fellowship Programme. The Young African Women Scientists Programme, established in 2024 by UNESCO’s Executive Board and… The post The UNESCO-Equatorial Guinea Fellowship Programme 2027 for Young Women Scientists in Africa. appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-unesco-equatorial-guinea-fellowship-programme-2027-for-young-women-scientists-in-africa/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-unesco-equatorial-guinea-fellowship-programme-2027-for-young-women-scientists-in-africa/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-unesco-equatorial-guinea-fellowship-programme-2027-for-young-women-scientists-in-africa",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-02T11:29:08.751Z",
+      "updatedAt": "2026-12-02T11:29:08.751Z",
+      "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
+      "contentHash": "6298d9186314409b",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 36,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Africa is one of your preferred destinations",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_a989108b38b4760a",
+      "title": "Aspire Coronation Trust Foundation Grant Cycle 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": "Aspire Coronation Trust Foundation is an award-winning organisation that addresses development challenges and related needs across the African continent through funding, capacity strengthening, and strategic project delivery with local and regional nonprofits and social enterprises to drive sustaina",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "Aspire Coronation Trust Foundation is an award-winning organisation that addresses development challenges and related needs across the African continent through funding, capacity strengthening, and strategic project delivery with local and regional nonprofits and social enterprises to drive sustaina",
+      "ghanaEligibility": "africa_eligible",
+      "deadline": {
+        "date": "2026-12-18",
+        "rawText": "Deadline: December 18, 2026 Applications are invited for the Aspire Coronation Trust Foundation Grant Cycle 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: December 18, 2026 Applications are invited for the Aspire Coronation Trust Foundation Grant Cycle 2027. Aspire Coronation Trust Foundation is an award-winning organisation that addresses development challenges and related needs across the African continent through funding, capacity strengthening, and strategic project delivery with local and regional nonprofits and social enterprises to drive sustainable development. They [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/02/aspire-coronation-trust-foundation-grant-cycle-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/02/aspire-coronation-trust-foundation-grant-cycle-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/02/aspire-coronation-trust-foundation-grant-cycle-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-02T11:29:08.751Z",
+      "updatedAt": "2026-12-02T11:29:08.751Z",
+      "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
+      "contentHash": "0f3706e3518c675c",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 43,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 18,
+            "reason": "African applicants (including Ghana) eligible"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "African applicants (including Ghana) eligible"
+        ],
+        "concerns": [
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_04ffc5418c4cd1d4",
+      "title": "UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 (up to $50,000)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": "The latest figures from the Institute for Statistics show that only 32% of researchers in Sub-Saharan Africa are women (UNESCO Call to [...] Deadline: March 15, 2027 Applications for the UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 are now open.",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "The latest figures from the Institute for Statistics show that only 32% of researchers in Sub-Saharan Africa are women (UNESCO Call to [...] Deadline: March 15, 2027 Applications for the UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 are now open.",
+      "ghanaEligibility": "africa_eligible",
+      "deadline": {
+        "date": "2027-03-15",
+        "rawText": "Deadline: March 15, 2027 Applications for the UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 are now open.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: March 15, 2027 Applications for the UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 are now open. Globally, women make up only 33% of researchers (UNESCO Science Report 2021). The latest figures from the Institute for Statistics show that only 32% of researchers in Sub-Saharan Africa are women (UNESCO Call to [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/01/unesco-equatorial-guinea-fellowship-programme-for-young-women-scientists-in-africa-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/01/unesco-equatorial-guinea-fellowship-programme-for-young-women-scientists-in-africa-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/01/unesco-equatorial-guinea-fellowship-programme-for-young-women-scientists-in-africa-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-02T11:29:08.751Z",
+      "updatedAt": "2026-12-02T11:29:08.751Z",
+      "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
+      "contentHash": "8832192f41089eca",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 45,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 18,
+            "reason": "African applicants (including Ghana) eligible"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "African applicants (including Ghana) eligible",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_934cf026f57409b7",
+      "title": "AstraZeneca Young Health Programme Scholarships for the AFS Youth Assembly 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2026-12-15",
+        "rawText": "Deadline: December 15, 2026 Applications are open for the AstraZeneca Young Health Programme Scholarships for the AFS Youth Assembly 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: December 15, 2026 Applications are open for the AstraZeneca Young Health Programme Scholarships for the AFS Youth Assembly 2027. AFS Intercultural Programs is proud to partner with AstraZeneca, through its Young Health Programme (YHP), to help create a healthier, more sustainable future for people, society and the planet by offering scholarships for young leaders [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/01/astrazeneca-young-health-programme-scholarships-for-the-afs-youth-assembly-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/01/astrazeneca-young-health-programme-scholarships-for-the-afs-youth-assembly-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/01/astrazeneca-young-health-programme-scholarships-for-the-afs-youth-assembly-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-02T11:29:08.751Z",
+      "updatedAt": "2026-12-02T11:29:08.751Z",
+      "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
+      "contentHash": "dc3887b968e9adf4",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 31,
         "tier": "weak",
         "breakdown": [
           {
@@ -79241,6 +79944,121 @@
             "key": "type",
             "label": "Opportunity-type preference",
             "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_bfcf9d847e293cb3",
+      "title": "Nuffield College PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s 2027/2028",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "phd",
+      "type": "masters_scholarship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-07",
+        "rawText": "Deadline: January 7, 2027 Applications are open for the Nuffield College PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s 2027/2028.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 7, 2027 Applications are open for the Nuffield College PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s 2027/2028. This scholarship is available as part of the Konrad Adenauer Synergy Research Project “Rethinking Global Governance and Human Security: What lessons can we learn from the pivotal decade of the 1990s” which [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/01/nuffield-college-phd-dphil-scholarship-2027-2028/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/01/nuffield-college-phd-dphil-scholarship-2027-2028/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/01/nuffield-college-phd-dphil-scholarship-2027-2028",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-02T11:29:08.751Z",
+      "updatedAt": "2026-12-02T11:29:08.751Z",
+      "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
+      "contentHash": "d776a7c083414973",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 33,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
             "earned": 5,
             "reason": "Matches your target opportunity types"
           },
@@ -79257,6 +80075,241 @@
         ],
         "concerns": [
           "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_bed593ea92ceab2f",
+      "title": "Changemakers for Responsible Tech & AI 2027 (Funded)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [
+        "ai"
+      ],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-06",
+        "rawText": "Deadline: January 6, 2027 Applications for the Changemakers for Responsible Tech & AI 2027 are now open.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 6, 2027 Applications for the Changemakers for Responsible Tech & AI 2027 are now open. Through Changemakers for Responsible Tech & AI, the ChangemakerXchange finds, connects and supports emerging changemakers building a digital future that is fairer, more inclusive and more sustainable. Participants gain access to a global community, tailored capacity building, and [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/01/changemakers-for-responsible-tech-ai-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/01/changemakers-for-responsible-tech-ai-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/01/changemakers-for-responsible-tech-ai-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-02T11:29:08.751Z",
+      "updatedAt": "2026-12-02T11:29:08.751Z",
+      "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
+      "contentHash": "22011ca417b87207",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 43,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 12.8,
+            "reason": "Matches one of your priority fields"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 3,
+            "reason": "Related to your technical direction"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches one of your priority fields"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_fbbfa7e3257512f2",
+      "title": "Jacobs CIFAR Research Fellowship Program 2027 (up to CHF 150,000)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "phd",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": "The Jacobs CIFAR Research Fellowship Program is a competitive fellowship for researchers who have completed their PhD within the past 10 years, whose work is dedicated to improving the learning and development of children and youth worldwide.",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "The Jacobs CIFAR Research Fellowship Program is a competitive fellowship for researchers who have completed their PhD within the past 10 years, whose work is dedicated to improving the learning and development of children and youth worldwide.",
+      "ghanaEligibility": "international",
+      "deadline": {
+        "date": "2027-01-13",
+        "rawText": "Deadline: January 13, 2027 Applications are open for the Jacobs CIFAR Research Fellowship Program 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 13, 2027 Applications are open for the Jacobs CIFAR Research Fellowship Program 2027. The Jacobs CIFAR Research Fellowship Program is a competitive fellowship for researchers who have completed their PhD within the past 10 years, whose work is dedicated to improving the learning and development of children and youth worldwide. The scope of [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/01/jacobs-cifar-research-fellowship-program-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/01/jacobs-cifar-research-fellowship-program-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/01/jacobs-cifar-research-fellowship-program-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-02T11:29:08.751Z",
+      "updatedAt": "2026-12-02T11:29:08.751Z",
+      "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
+      "contentHash": "8e0d82ff96e0de58",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 43,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 16,
+            "reason": "Open to international applicants"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Open to international applicants",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
           "Funding details could not be verified from the source",
           "Academic requirement not stated — check the programme page",
           "Field relevance to your profile is limited",
