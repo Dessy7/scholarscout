@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:30:02.374Z",
+  "generatedAt": "2026-12-02T18:54:56.589Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-09-28T19:55:34.733Z",
-      "lastVerifiedAt": "2026-12-02T11:29:11.364Z",
+      "lastVerifiedAt": "2026-12-02T18:54:12.979Z",
       "contentHash": "1fcc997079132c15",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-02T11:29:16.722Z",
+      "lastVerifiedAt": "2026-12-02T18:54:20.200Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -273,7 +273,7 @@
       "updatedAt": "2026-10-22T17:46:48.909Z",
       "lastVerifiedAt": "2026-12-02T11:29:21.507Z",
       "contentHash": "59e2c2b8ce422569",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 55,
@@ -390,7 +390,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-02T11:29:23.866Z",
+      "lastVerifiedAt": "2026-12-02T18:54:25.033Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -509,7 +509,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-02T11:29:25.973Z",
+      "lastVerifiedAt": "2026-12-02T18:54:27.978Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -627,7 +627,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-20T17:40:04.349Z",
-      "lastVerifiedAt": "2026-12-02T11:29:28.932Z",
+      "lastVerifiedAt": "2026-12-02T18:54:31.049Z",
       "contentHash": "145a288f0e79c3ce",
       "verificationStatus": "verified",
       "environmental": false,
@@ -744,7 +744,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-02T11:29:32.957Z",
+      "lastVerifiedAt": "2026-12-02T18:54:34.400Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -863,7 +863,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-02T11:29:35.360Z",
+      "lastVerifiedAt": "2026-12-02T18:54:36.547Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -983,7 +983,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-12-02T11:29:38.795Z",
+      "lastVerifiedAt": "2026-12-02T18:54:40.110Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1101,7 +1101,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-02T11:29:45.016Z",
+      "lastVerifiedAt": "2026-12-02T18:54:45.093Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -79297,7 +79297,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-02T11:29:08.751Z",
       "updatedAt": "2026-12-02T11:29:08.751Z",
-      "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
+      "lastVerifiedAt": "2026-12-02T18:54:53.212Z",
       "contentHash": "cfee2309e1e84826",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -79415,7 +79415,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-02T11:29:08.751Z",
       "updatedAt": "2026-12-02T11:29:08.751Z",
-      "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
+      "lastVerifiedAt": "2026-12-02T18:54:53.212Z",
       "contentHash": "22c02d7d1c625096",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -79650,7 +79650,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-02T11:29:08.751Z",
       "updatedAt": "2026-12-02T11:29:08.751Z",
-      "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
+      "lastVerifiedAt": "2026-12-02T18:54:56.588Z",
       "contentHash": "0f3706e3518c675c",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -79766,7 +79766,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-02T11:29:08.751Z",
       "updatedAt": "2026-12-02T11:29:08.751Z",
-      "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
+      "lastVerifiedAt": "2026-12-02T18:54:56.588Z",
       "contentHash": "8832192f41089eca",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -79883,7 +79883,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-02T11:29:08.751Z",
       "updatedAt": "2026-12-02T11:29:08.751Z",
-      "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
+      "lastVerifiedAt": "2026-12-02T18:54:56.588Z",
       "contentHash": "dc3887b968e9adf4",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -80313,6 +80313,1179 @@
           "Funding details could not be verified from the source",
           "Academic requirement not stated — check the programme page",
           "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_aa61a25dc1bb75a2",
+      "title": "The Office of the High Commissioner for Human Rights (UN OHCHR) Minorities Fellowship Programme 2027 (Fully Funded to Geneva, Switzerland)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "fully_funded",
+      "fundingDetails": "Fully Funded",
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-31",
+        "rawText": "Application Deadline: 31 January 2027 (23:59 Geneva time).",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: 31 January 2027 (23:59 Geneva time). Applications are now open for the 2027 Office of the High Commissioner for Human Rights (UN OHCHR) Minorities Fellowship Programme. Launched in… The post The Office of the High Commissioner for Human Rights (UN OHCHR) Minorities Fellowship Programme 2027 (Fully Funded to Geneva, Switzerland) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-office-of-the-high-commissioner-for-human-rights-un-ohchr-minorities-fellowship-programme-2027/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-office-of-the-high-commissioner-for-human-rights-un-ohchr-minorities-fellowship-programme-2027/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-office-of-the-high-commissioner-for-human-rights-un-ohchr-minorities-fellowship-programme-2027",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-02T18:54:10.409Z",
+      "updatedAt": "2026-12-02T18:54:10.409Z",
+      "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
+      "contentHash": "7b7e1c5ae9405425",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 51,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 17.5,
+            "reason": "Fully funded"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Fully funded",
+          "Africa is one of your preferred destinations",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_86a3fecb85c1dba8",
+      "title": "AmaliTech AWS re/Start Cloud Programme 2027 for Ghanaian tertiary STEM graduates (12-week training programme with Stipends)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [
+        "computer_science",
+        "cloud"
+      ],
+      "level": "non_degree",
+      "type": "funded_training",
+      "fundingType": "fully_funded",
+      "fundingDetails": "fully funded",
+      "eligibilityText": "AmaliTech AWS re/Start Cloud Programme 2027 for Ghanaian tertiary STEM graduates (12-week training programme with Stipends) Application Deadline: December 31, 2026.",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "AmaliTech AWS re/Start Cloud Programme 2027 for Ghanaian tertiary STEM graduates (12-week training programme with Stipends) Application Deadline: December 31, 2026.",
+      "ghanaEligibility": "ghana_eligible",
+      "deadline": {
+        "date": "2026-12-31",
+        "rawText": "Application Deadline: December 31, 2026.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: December 31, 2026. Applications are now open for the 2027 AmaliTech AWS re/Start Cloud Programme. Start a career in cloud computing with this fully funded, 12-week training programme… The post AmaliTech AWS re/Start Cloud Programme 2027 for Ghanaian tertiary STEM graduates (12-week training programme with Stipends) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/amalitech-aws-re-start-cloud-programme-2027-for-ghanaian-tertiary-stem-graduates/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/amalitech-aws-re-start-cloud-programme-2027-for-ghanaian-tertiary-stem-graduates/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/amalitech-aws-re-start-cloud-programme-2027-for-ghanaian-tertiary-stem-graduates",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-02T18:54:10.409Z",
+      "updatedAt": "2026-12-02T18:54:10.409Z",
+      "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
+      "contentHash": "b335d5ecd12b52b3",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 84,
+        "tier": "strong",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 20,
+            "reason": "Ghanaian applicants explicitly eligible"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 17.5,
+            "reason": "Fully funded"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 15,
+            "reason": "Strong field match (2 of your fields)"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 6.5,
+            "reason": "Aligned with your career interests"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Ghanaian applicants explicitly eligible",
+          "Fully funded",
+          "Strong field match (2 of your fields)",
+          "Aligned with your career interests",
+          "Africa is one of your preferred destinations",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Academic requirement not stated — check the programme page",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_d25bad3d136105c6",
+      "title": "The Beit Trust Postgraduate Scholarships 2027/2028 for study in South Africa & the United Kingdom (Fully Funded)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "fully_funded",
+      "fundingDetails": "Fully Funded",
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-02-12",
+        "rawText": "Application Deadline: 12 February 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: 12 February 2027. Applications are now open for the 2027/2028 Beit Trust Postgraduate Scholarships. Beit Trust Scholarships are for postgraduate study only. The next round of Beit Scholarships… The post The Beit Trust Postgraduate Scholarships 2027/2028 for study in South Africa & the United Kingdom (Fully Funded) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/beit-trust-postgraduate-scholarships-2027-2028/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/beit-trust-postgraduate-scholarships-2027-2028/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/beit-trust-postgraduate-scholarships-2027-2028",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-02T18:54:10.409Z",
+      "updatedAt": "2026-12-02T18:54:10.409Z",
+      "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
+      "contentHash": "5fca1e5ff304201a",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 48,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 17.5,
+            "reason": "Fully funded"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Fully funded",
+          "Africa is one of your preferred destinations"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_b990c85912c041b2",
+      "title": "SVRI-Kering Foundation Early Career Research Fellowships 2027 for early-career researchers.",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-15",
+        "rawText": "Application Deadline: 15 January 2027 at 11:59pm (South African Time).",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: 15 January 2027 at 11:59pm (South African Time). Applications are now open for the 2027 SVRI-Kering Foundation Early Career Research Fellowships. The SVRI, with the support of the… The post SVRI-Kering Foundation Early Career Research Fellowships 2027 for early-career researchers. appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/svri-kering-foundation-early-career-research-fellowships-2027-for-early-career-researchers/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/svri-kering-foundation-early-career-research-fellowships-2027-for-early-career-researchers/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/svri-kering-foundation-early-career-research-fellowships-2027-for-early-career-researchers",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-02T18:54:10.409Z",
+      "updatedAt": "2026-12-02T18:54:10.409Z",
+      "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
+      "contentHash": "a6bd59a79d05e1a6",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 33,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Africa is one of your preferred destinations"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_5b808c9e7545161f",
+      "title": "JSPS-UNU Postdoctoral Fellowship Programme 2027 for young scholars and policymakers (Fully Funded)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "fully_funded",
+      "fundingDetails": "Fully Funded",
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-31",
+        "rawText": "Application Deadline: 31 January 2027 (23:59 JST).",
+        "timezone": "Asia/Tokyo"
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: 31 January 2027 (23:59 JST). Applications are now open for the 2027 JSPS-UNU Postdoctoral Fellowship Programme. UNU offers Postdoctoral Fellowships to provide young scholars and policymakers, especially from… The post JSPS-UNU Postdoctoral Fellowship Programme 2027 for young scholars and policymakers (Fully Funded) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/jsps-unu-postdoctoral-fellowship-programme-2027/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/jsps-unu-postdoctoral-fellowship-programme-2027/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/jsps-unu-postdoctoral-fellowship-programme-2027",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-02T18:54:10.409Z",
+      "updatedAt": "2026-12-02T18:54:10.409Z",
+      "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
+      "contentHash": "2bf82605ba61aaa8",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 51,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 17.5,
+            "reason": "Fully funded"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Fully funded",
+          "Africa is one of your preferred destinations",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_5a2d6dac5242c041",
+      "title": "United Nations OHCHR Minorities Fellowship Program 2027 (Funded)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "non_degree",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-31",
+        "rawText": "Deadline: January 31, 2027 Applications are open for the UN OHCHR Minorities Fellowship Program 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 31, 2027 Applications are open for the UN OHCHR Minorities Fellowship Program 2027. Launched in 2005, the Minorities Fellowship Programme (MFP) is OHCHR’s most comprehensive training programme for human rights defenders from national, ethnic, religious, and linguistic minority groups. By the end of the programme, fellows will gain a general understanding of the [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/02/un-ohchr-minorities-fellowship-program-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/02/un-ohchr-minorities-fellowship-program-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/02/un-ohchr-minorities-fellowship-program-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-02T18:54:10.409Z",
+      "updatedAt": "2026-12-02T18:54:10.409Z",
+      "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
+      "contentHash": "244828c572481f08",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 33,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_e845a5195ee8132c",
+      "title": "Royal Society Africa Prize 2027 (£15,000 grant)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-02-19",
+        "rawText": "Deadline: February 19, 2027 Nominations are open for the Royal Society Africa Prize 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: February 19, 2027 Nominations are open for the Royal Society Africa Prize 2027. The Africa Prize is awarded to scientists based in Africa who are making an innovative contribution to the biological or physical sciences which contributes significantly to capacity building in Africa. The Royal Society Africa Prize 2026 is awarded to Professor Clive [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/02/royal-society-africa-prize-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/02/royal-society-africa-prize-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/02/royal-society-africa-prize-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-02T18:54:10.409Z",
+      "updatedAt": "2026-12-02T18:54:10.409Z",
+      "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
+      "contentHash": "7ca7cefc3a199975",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 30,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_399d4665f6cb1916",
+      "title": "Ghent University Special Research Fund – Doctoral Scholarships for Candidates from the Global South 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "phd",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-02-09",
+        "rawText": "Deadline: February 9, 2027 Applications are open for the Ghent University Special Research Fund – Doctoral Scholarships for Candidates from the Global South 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: February 9, 2027 Applications are open for the Ghent University Special Research Fund – Doctoral Scholarships for Candidates from the Global South 2027. With support from its “Special Research Fund” (BOF) Ghent University grants annually 15 PhD “sandwich” scholarships to promising PhD students from Global South countries who wish to carry out half of [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/02/ghent-university-special-research-fund-doctoral-scholarships-for-candidates-from-the-global-south-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/02/ghent-university-special-research-fund-doctoral-scholarships-for-candidates-from-the-global-south-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/02/ghent-university-special-research-fund-doctoral-scholarships-for-candidates-from-the-global-south-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-02T18:54:10.409Z",
+      "updatedAt": "2026-12-02T18:54:10.409Z",
+      "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
+      "contentHash": "58255ecc2caa8cf9",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 30,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_6daf48e9b7783f2e",
+      "title": "TaiwanICDF International Higher Education Scholarship Program 2027 (Fully-funded)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "masters_scholarship",
+      "fundingType": "fully_funded",
+      "fundingDetails": "Fully-funded",
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-03-15",
+        "rawText": "Deadline: March 15, 2027 Applications are open for the TaiwanICDF International Higher Education Scholarship Program 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: March 15, 2027 Applications are open for the TaiwanICDF International Higher Education Scholarship Program 2027. The International Higher Education Scholarship Program, central to the TaiwanICDF, offers full scholarships to outstanding students from partner countries to pursue higher education in Taiwan through collaborations with local universities. The goal is to support the socio-economic growth of [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/02/taiwanicdf-international-higher-education-scholarship-program-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/02/taiwanicdf-international-higher-education-scholarship-program-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/02/taiwanicdf-international-higher-education-scholarship-program-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-02T18:54:10.409Z",
+      "updatedAt": "2026-12-02T18:54:10.409Z",
+      "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
+      "contentHash": "03d2c25eb68e4cb9",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 48,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 17.5,
+            "reason": "Fully funded"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Fully funded",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_16708163dae39a64",
+      "title": "Your Big Year Global Citizens Challenge 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "fully_funded",
+      "fundingDetails": "fully funded",
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": null,
+        "rawText": "Deadline: Unspecified Applications are open for the Your Big Year Global Citizens Challenge 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: Unspecified Applications are open for the Your Big Year Global Citizens Challenge 2027. The Global Citizens Challenge is a fully funded, four-day virtual event held every February. This program is ideal for classroom projects, homework assignments, or independent student enrichment. Since 2020, the GCC has brought global cultures directly to students’ desks through live [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/02/your-big-year-global-citizens-challenge-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/02/your-big-year-global-citizens-challenge-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/02/your-big-year-global-citizens-challenge-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-02T18:54:10.409Z",
+      "updatedAt": "2026-12-02T18:54:10.409Z",
+      "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
+      "contentHash": "1e51d716692dc165",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 43,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 17.5,
+            "reason": "Fully funded"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Deadline not confirmed"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Fully funded"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Deadline could not be verified",
           "Some details need manual review"
         ]
       }
