@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:43:55.993Z",
+  "generatedAt": "2026-12-08T08:53:20.290Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-09-28T19:55:34.733Z",
-      "lastVerifiedAt": "2026-12-08T02:43:14.129Z",
+      "lastVerifiedAt": "2026-12-08T08:52:24.166Z",
       "contentHash": "1fcc997079132c15",
       "verificationStatus": "verified",
       "environmental": false,
@@ -154,7 +154,7 @@
       "updatedAt": "2026-08-17T01:04:01.188Z",
       "lastVerifiedAt": "2026-12-08T02:43:19.648Z",
       "contentHash": "eb1817edc6053e72",
-      "verificationStatus": "verified",
+      "verificationStatus": "source_unavailable",
       "environmental": true,
       "match": {
         "score": 83,
@@ -273,7 +273,7 @@
       "updatedAt": "2026-10-22T17:46:48.909Z",
       "lastVerifiedAt": "2026-12-08T02:43:23.342Z",
       "contentHash": "59e2c2b8ce422569",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 55,
@@ -390,7 +390,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-08T02:43:25.765Z",
+      "lastVerifiedAt": "2026-12-08T08:52:49.669Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -509,7 +509,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-08T02:43:27.818Z",
+      "lastVerifiedAt": "2026-12-08T08:52:51.765Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -627,7 +627,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-20T17:40:04.349Z",
-      "lastVerifiedAt": "2026-12-08T02:43:29.916Z",
+      "lastVerifiedAt": "2026-12-08T08:52:53.812Z",
       "contentHash": "145a288f0e79c3ce",
       "verificationStatus": "verified",
       "environmental": false,
@@ -745,7 +745,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-08T02:43:33.069Z",
+      "lastVerifiedAt": "2026-12-08T08:52:57.827Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -864,7 +864,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-08T02:43:35.696Z",
+      "lastVerifiedAt": "2026-12-08T08:53:00.243Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -984,7 +984,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-12-08T02:43:39.847Z",
+      "lastVerifiedAt": "2026-12-08T08:53:03.599Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1102,7 +1102,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-08T02:43:45.390Z",
+      "lastVerifiedAt": "2026-12-08T08:53:08.692Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -83164,7 +83164,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-04T21:17:19.408Z",
       "updatedAt": "2026-12-04T21:17:19.408Z",
-      "lastVerifiedAt": "2026-12-08T02:43:52.406Z",
+      "lastVerifiedAt": "2026-12-08T08:53:17.030Z",
       "contentHash": "2e51862e7eeeea85",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -83868,7 +83868,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-05T21:03:12.059Z",
       "updatedAt": "2026-12-05T21:03:12.059Z",
-      "lastVerifiedAt": "2026-12-08T02:43:52.404Z",
+      "lastVerifiedAt": "2026-12-08T08:53:17.029Z",
       "contentHash": "7ed3c10d33937ebc",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -83985,7 +83985,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-05T21:03:12.059Z",
       "updatedAt": "2026-12-05T21:03:12.059Z",
-      "lastVerifiedAt": "2026-12-08T02:43:52.405Z",
+      "lastVerifiedAt": "2026-12-08T08:53:17.029Z",
       "contentHash": "35d204145e11c725",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84103,7 +84103,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-05T21:03:12.059Z",
       "updatedAt": "2026-12-05T21:03:12.059Z",
-      "lastVerifiedAt": "2026-12-08T02:43:52.405Z",
+      "lastVerifiedAt": "2026-12-08T08:53:17.030Z",
       "contentHash": "ca0f8cd243185acb",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84220,7 +84220,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-05T21:03:12.059Z",
       "updatedAt": "2026-12-05T21:03:12.059Z",
-      "lastVerifiedAt": "2026-12-08T02:43:52.405Z",
+      "lastVerifiedAt": "2026-12-08T08:53:17.030Z",
       "contentHash": "1e2211917b7e66a0",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84338,7 +84338,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-08T02:43:11.624Z",
+      "lastVerifiedAt": "2026-12-08T08:53:17.028Z",
       "contentHash": "0bbdebcd19fd465a",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84458,7 +84458,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-08T02:43:11.624Z",
+      "lastVerifiedAt": "2026-12-08T08:53:17.029Z",
       "contentHash": "0704e677048f5fca",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84576,7 +84576,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-08T02:43:11.624Z",
+      "lastVerifiedAt": "2026-12-08T08:53:17.029Z",
       "contentHash": "4a995de95b452598",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84696,7 +84696,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-08T02:43:11.624Z",
+      "lastVerifiedAt": "2026-12-08T08:53:20.289Z",
       "contentHash": "0464bc9a9f41eb6b",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -85122,6 +85122,469 @@
         "reasons": [],
         "concerns": [
           "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_ba91e0f34af1a444",
+      "title": "UNDP Seoul Policy Centre Internship – Applied Innovation and Technologies Unit",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2026-12-31",
+        "rawText": "Deadline: December 31, 2026 Applications are open for the UNDP Seoul Policy Centre Internship – Applied Innovation and Technologies Unit.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: December 31, 2026 Applications are open for the UNDP Seoul Policy Centre Internship – Applied Innovation and Technologies Unit. USPC offers a small group of outstanding final-year undergraduate, graduate students, and recent graduates the opportunity to acquire direct exposure to UNDP’s work and gain technical knowledge and experience in international development and multilateral cooperation. [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/08/undp-seoul-policy-centre-internship-applied-innovation-and-technologies-unit/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/08/undp-seoul-policy-centre-internship-applied-innovation-and-technologies-unit/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/08/undp-seoul-policy-centre-internship-applied-innovation-and-technologies-unit",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-08T08:52:21.611Z",
+      "updatedAt": "2026-12-08T08:52:21.611Z",
+      "lastVerifiedAt": "2026-12-08T08:52:21.611Z",
+      "contentHash": "2a76a21467d7c22d",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 36,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "Adjacent discipline with a technology component"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_8495f2018a98049c",
+      "title": "United States Senate Sergeant at Arms Summer Internship 2027 (Paid)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-15",
+        "rawText": "Deadline: January 15, 2027 Applications are open for the United States Senate Sergeant at Arms Summer Internship 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 15, 2027 Applications are open for the United States Senate Sergeant at Arms Summer Internship 2027. The U.S. Senate Sergeant at Arms (SAA) Summer Internship Program, a ten-week paid opportunity for college and technical/trade school students to gain first-hand experience with the operations of the United States Senate and careers that support the Legislative [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/08/us-senate-sergeant-at-arms-summer-internship-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/08/us-senate-sergeant-at-arms-summer-internship-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/08/us-senate-sergeant-at-arms-summer-internship-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-08T08:52:21.611Z",
+      "updatedAt": "2026-12-08T08:52:21.611Z",
+      "lastVerifiedAt": "2026-12-08T08:52:21.611Z",
+      "contentHash": "fe232fe2f15f50d3",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 30,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_7578559e71d84ce5",
+      "title": "IWMF Alicia C. Shepard Legacy Fellowship 2027 (up to $3,500)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-11",
+        "rawText": "Deadline: January 11, 2027 Applications are open for the IWMF Alicia C.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 11, 2027 Applications are open for the IWMF Alicia C. Shepard Legacy Fellowship 2027. Alicia “Lisa” Cobb Shepard believed in asking difficult questions, taking chances, and helping others find their voice. An award-winning journalist, author, educator, and mentor, she devoted her career to examining how journalism serves the public—and how it could do [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/08/iwmf-alicia-c-shepard-legacy-fellowship-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/08/iwmf-alicia-c-shepard-legacy-fellowship-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/08/iwmf-alicia-c-shepard-legacy-fellowship-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-08T08:52:21.611Z",
+      "updatedAt": "2026-12-08T08:52:21.611Z",
+      "lastVerifiedAt": "2026-12-08T08:52:21.611Z",
+      "contentHash": "b1914cba98fc7af3",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 33,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_e1ad676a086315bf",
+      "title": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "masters",
+      "type": "masters_scholarship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": "Developing Solutions is University of Nottingham’s flagship master’s scholarship, founded in 2001, for students from African, South Asian, and other selected Commonwealth countries.",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "Developing Solutions is University of Nottingham’s flagship master’s scholarship, founded in 2001, for students from African, South Asian, and other selected Commonwealth countries.",
+      "ghanaEligibility": "international",
+      "deadline": {
+        "date": "2027-04-14",
+        "rawText": "Deadline: April 14, 2027 Applications are open for the University of Nottingham Developing Solutions Masters Scholarship 2027-2028.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: April 14, 2027 Applications are open for the University of Nottingham Developing Solutions Masters Scholarship 2027-2028. Developing Solutions is University of Nottingham’s flagship master’s scholarship, founded in 2001, for students from African, South Asian, and other selected Commonwealth countries. This scholarship programme is designed for international students who want to make a difference to [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-08T08:52:21.611Z",
+      "updatedAt": "2026-12-08T08:52:21.611Z",
+      "lastVerifiedAt": "2026-12-08T08:52:21.611Z",
+      "contentHash": "4e9a4175e87fbefe",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 43,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 16,
+            "reason": "Open to international applicants"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Open to international applicants",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
           "Funding details could not be verified from the source",
           "Academic requirement not stated — check the programme page",
           "Field relevance to your profile is limited",
