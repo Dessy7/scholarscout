@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:53:20.290Z",
+  "generatedAt": "2026-12-08T23:52:44.647Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-09-28T19:55:34.733Z",
-      "lastVerifiedAt": "2026-12-08T08:52:24.166Z",
+      "lastVerifiedAt": "2026-12-08T23:52:01.701Z",
       "contentHash": "1fcc997079132c15",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,9 +152,9 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-08T02:43:19.648Z",
+      "lastVerifiedAt": "2026-12-08T23:52:08.466Z",
       "contentHash": "eb1817edc6053e72",
-      "verificationStatus": "source_unavailable",
+      "verificationStatus": "verified",
       "environmental": true,
       "match": {
         "score": 83,
@@ -271,9 +271,9 @@
       "sourceName": "DAAD — Development-Related Postgraduate Courses (EPOS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-22T17:46:48.909Z",
-      "lastVerifiedAt": "2026-12-08T02:43:23.342Z",
+      "lastVerifiedAt": "2026-12-08T23:52:12.544Z",
       "contentHash": "59e2c2b8ce422569",
-      "verificationStatus": "source_unavailable",
+      "verificationStatus": "needs_review",
       "environmental": false,
       "match": {
         "score": 55,
@@ -390,7 +390,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-08T08:52:49.669Z",
+      "lastVerifiedAt": "2026-12-08T23:52:15.032Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -509,7 +509,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-08T08:52:51.765Z",
+      "lastVerifiedAt": "2026-12-08T23:52:17.101Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -613,8 +613,8 @@
       "nationalityRequirement": "Purpose: To contribute to development needs of Commonwealth countries by providing training for skilled and qualified professionals and academics who would not otherwise have been able to study in the UK.​ Intended beneficiaries: High-quality postgraduate students from Least Developed and middle-inc",
       "ghanaEligibility": "international",
       "deadline": {
-        "date": "2026-12-08",
-        "rawText": "The closing date for applications is 16:00 GMT on Tuesday 8 December 2026.",
+        "date": "2026-12-10",
+        "rawText": "The closing date for applications has been extended to 16:00 GMT on Thursday 10 December 2026.",
         "timezone": "Etc/GMT"
       },
       "startDate": null,
@@ -626,13 +626,13 @@
       "sourceId": "commonwealth-shared",
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
-      "updatedAt": "2026-10-20T17:40:04.349Z",
-      "lastVerifiedAt": "2026-12-08T08:52:53.812Z",
-      "contentHash": "145a288f0e79c3ce",
+      "updatedAt": "2026-12-08T23:51:59.188Z",
+      "lastVerifiedAt": "2026-12-08T23:51:59.188Z",
+      "contentHash": "d2b895c068a26dc1",
       "verificationStatus": "verified",
       "environmental": false,
       "match": {
-        "score": 53,
+        "score": 54,
         "tier": "fair",
         "breakdown": [
           {
@@ -681,8 +681,8 @@
             "key": "deadline",
             "label": "Deadline urgency",
             "weight": 5,
-            "earned": 2.5,
-            "reason": "Closes today — extremely tight"
+            "earned": 3.5,
+            "reason": "Closes within 3 days — tight timeline"
           },
           {
             "key": "type",
@@ -708,7 +708,7 @@
         "concerns": [
           "Stated academic requirement is above a 2:2",
           "Field relevance to your profile is limited",
-          "Closes today — extremely tight"
+          "Closes within 3 days — tight timeline"
         ]
       }
     },
@@ -745,7 +745,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-08T08:52:57.827Z",
+      "lastVerifiedAt": "2026-12-08T23:52:22.534Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -864,7 +864,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-08T08:53:00.243Z",
+      "lastVerifiedAt": "2026-12-08T23:52:25.073Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -984,7 +984,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-12-08T08:53:03.599Z",
+      "lastVerifiedAt": "2026-12-08T23:52:28.914Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1102,7 +1102,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-08T08:53:08.692Z",
+      "lastVerifiedAt": "2026-12-08T23:52:33.820Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -83868,7 +83868,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-05T21:03:12.059Z",
       "updatedAt": "2026-12-05T21:03:12.059Z",
-      "lastVerifiedAt": "2026-12-08T08:53:17.029Z",
+      "lastVerifiedAt": "2026-12-08T23:52:41.384Z",
       "contentHash": "7ed3c10d33937ebc",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -83985,7 +83985,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-05T21:03:12.059Z",
       "updatedAt": "2026-12-05T21:03:12.059Z",
-      "lastVerifiedAt": "2026-12-08T08:53:17.029Z",
+      "lastVerifiedAt": "2026-12-08T23:52:41.385Z",
       "contentHash": "35d204145e11c725",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84103,7 +84103,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-05T21:03:12.059Z",
       "updatedAt": "2026-12-05T21:03:12.059Z",
-      "lastVerifiedAt": "2026-12-08T08:53:17.030Z",
+      "lastVerifiedAt": "2026-12-08T23:52:41.385Z",
       "contentHash": "ca0f8cd243185acb",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84220,7 +84220,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-05T21:03:12.059Z",
       "updatedAt": "2026-12-05T21:03:12.059Z",
-      "lastVerifiedAt": "2026-12-08T08:53:17.030Z",
+      "lastVerifiedAt": "2026-12-08T23:52:41.385Z",
       "contentHash": "1e2211917b7e66a0",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84338,7 +84338,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-08T08:53:17.028Z",
+      "lastVerifiedAt": "2026-12-08T23:52:41.383Z",
       "contentHash": "0bbdebcd19fd465a",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84458,7 +84458,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-08T08:53:17.029Z",
+      "lastVerifiedAt": "2026-12-08T23:52:41.384Z",
       "contentHash": "0704e677048f5fca",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84576,7 +84576,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-08T08:53:17.029Z",
+      "lastVerifiedAt": "2026-12-08T23:52:41.384Z",
       "contentHash": "4a995de95b452598",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84696,7 +84696,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-08T08:53:20.289Z",
+      "lastVerifiedAt": "2026-12-08T23:52:44.646Z",
       "contentHash": "0464bc9a9f41eb6b",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -85162,7 +85162,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-08T08:52:21.611Z",
       "updatedAt": "2026-12-08T08:52:21.611Z",
-      "lastVerifiedAt": "2026-12-08T08:52:21.611Z",
+      "lastVerifiedAt": "2026-12-08T23:52:44.643Z",
       "contentHash": "2a76a21467d7c22d",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -85276,7 +85276,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-08T08:52:21.611Z",
       "updatedAt": "2026-12-08T08:52:21.611Z",
-      "lastVerifiedAt": "2026-12-08T08:52:21.611Z",
+      "lastVerifiedAt": "2026-12-08T23:52:44.646Z",
       "contentHash": "fe232fe2f15f50d3",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -85391,7 +85391,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-08T08:52:21.611Z",
       "updatedAt": "2026-12-08T08:52:21.611Z",
-      "lastVerifiedAt": "2026-12-08T08:52:21.611Z",
+      "lastVerifiedAt": "2026-12-08T23:52:44.646Z",
       "contentHash": "b1914cba98fc7af3",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -85508,7 +85508,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-08T08:52:21.611Z",
       "updatedAt": "2026-12-08T08:52:21.611Z",
-      "lastVerifiedAt": "2026-12-08T08:52:21.611Z",
+      "lastVerifiedAt": "2026-12-08T23:52:44.646Z",
       "contentHash": "4e9a4175e87fbefe",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -85594,6 +85594,18 @@
     }
   ],
   "changes": [
+    {
+      "opportunityId": "opp_4641d158050a9423",
+      "changedAt": "2026-12-08T23:52:19.298Z",
+      "runId": "run_1796773919188",
+      "changedFields": [
+        {
+          "field": "deadline",
+          "from": "2026-12-08",
+          "to": "2026-12-10"
+        }
+      ]
+    },
     {
       "opportunityId": "opp_6ce1d671aba049c4",
       "changedAt": "2026-10-28T18:36:05.065Z",
