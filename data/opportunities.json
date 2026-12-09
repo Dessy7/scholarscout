@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:52:44.647Z",
+  "generatedAt": "2026-12-09T08:19:20.700Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-09-28T19:55:34.733Z",
-      "lastVerifiedAt": "2026-12-08T23:52:01.701Z",
+      "lastVerifiedAt": "2026-12-09T08:18:35.988Z",
       "contentHash": "1fcc997079132c15",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-08T23:52:08.466Z",
+      "lastVerifiedAt": "2026-12-09T08:18:41.459Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -271,7 +271,7 @@
       "sourceName": "DAAD — Development-Related Postgraduate Courses (EPOS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-22T17:46:48.909Z",
-      "lastVerifiedAt": "2026-12-08T23:52:12.544Z",
+      "lastVerifiedAt": "2026-12-09T08:18:46.141Z",
       "contentHash": "59e2c2b8ce422569",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -390,7 +390,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-08T23:52:15.032Z",
+      "lastVerifiedAt": "2026-12-09T08:18:49.284Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -509,7 +509,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-08T23:52:17.101Z",
+      "lastVerifiedAt": "2026-12-09T08:18:51.394Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -627,7 +627,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-08T23:51:59.188Z",
-      "lastVerifiedAt": "2026-12-08T23:51:59.188Z",
+      "lastVerifiedAt": "2026-12-09T08:18:54.533Z",
       "contentHash": "d2b895c068a26dc1",
       "verificationStatus": "verified",
       "environmental": false,
@@ -745,7 +745,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-08T23:52:22.534Z",
+      "lastVerifiedAt": "2026-12-09T08:18:59.236Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -864,7 +864,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-08T23:52:25.073Z",
+      "lastVerifiedAt": "2026-12-09T08:19:01.638Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -984,7 +984,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-12-08T23:52:28.914Z",
+      "lastVerifiedAt": "2026-12-09T08:19:05.180Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1102,7 +1102,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-08T23:52:33.820Z",
+      "lastVerifiedAt": "2026-12-09T08:19:10.040Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -83868,7 +83868,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-05T21:03:12.059Z",
       "updatedAt": "2026-12-05T21:03:12.059Z",
-      "lastVerifiedAt": "2026-12-08T23:52:41.384Z",
+      "lastVerifiedAt": "2026-12-09T08:19:17.171Z",
       "contentHash": "7ed3c10d33937ebc",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -83985,7 +83985,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-05T21:03:12.059Z",
       "updatedAt": "2026-12-05T21:03:12.059Z",
-      "lastVerifiedAt": "2026-12-08T23:52:41.385Z",
+      "lastVerifiedAt": "2026-12-09T08:19:17.171Z",
       "contentHash": "35d204145e11c725",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84103,7 +84103,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-05T21:03:12.059Z",
       "updatedAt": "2026-12-05T21:03:12.059Z",
-      "lastVerifiedAt": "2026-12-08T23:52:41.385Z",
+      "lastVerifiedAt": "2026-12-09T08:19:17.171Z",
       "contentHash": "ca0f8cd243185acb",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84220,7 +84220,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-05T21:03:12.059Z",
       "updatedAt": "2026-12-05T21:03:12.059Z",
-      "lastVerifiedAt": "2026-12-08T23:52:41.385Z",
+      "lastVerifiedAt": "2026-12-09T08:19:17.172Z",
       "contentHash": "1e2211917b7e66a0",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84338,7 +84338,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-08T23:52:41.383Z",
+      "lastVerifiedAt": "2026-12-09T08:19:17.169Z",
       "contentHash": "0bbdebcd19fd465a",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84458,7 +84458,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-08T23:52:41.384Z",
+      "lastVerifiedAt": "2026-12-09T08:19:17.169Z",
       "contentHash": "0704e677048f5fca",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84576,12 +84576,12 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-08T23:52:41.384Z",
+      "lastVerifiedAt": "2026-12-09T08:19:17.170Z",
       "contentHash": "4a995de95b452598",
       "verificationStatus": "needs_review",
       "environmental": false,
       "match": {
-        "score": 51,
+        "score": 52,
         "tier": "fair",
         "breakdown": [
           {
@@ -84630,8 +84630,8 @@
             "key": "deadline",
             "label": "Deadline urgency",
             "weight": 5,
-            "earned": 4.3,
-            "reason": "Deadline is comfortably in the future"
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
           },
           {
             "key": "type",
@@ -85162,7 +85162,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-08T08:52:21.611Z",
       "updatedAt": "2026-12-08T08:52:21.611Z",
-      "lastVerifiedAt": "2026-12-08T23:52:44.643Z",
+      "lastVerifiedAt": "2026-12-09T08:19:20.699Z",
       "contentHash": "2a76a21467d7c22d",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -85276,7 +85276,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-08T08:52:21.611Z",
       "updatedAt": "2026-12-08T08:52:21.611Z",
-      "lastVerifiedAt": "2026-12-08T23:52:44.646Z",
+      "lastVerifiedAt": "2026-12-09T08:19:20.699Z",
       "contentHash": "fe232fe2f15f50d3",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -85391,7 +85391,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-08T08:52:21.611Z",
       "updatedAt": "2026-12-08T08:52:21.611Z",
-      "lastVerifiedAt": "2026-12-08T23:52:44.646Z",
+      "lastVerifiedAt": "2026-12-09T08:19:20.699Z",
       "contentHash": "b1914cba98fc7af3",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -85585,6 +85585,475 @@
           "Matches your target opportunity types"
         ],
         "concerns": [
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_50b2c4acd4480c49",
+      "title": "Apply to be a Synapse Youth Facilitator",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [
+        "climate_tech"
+      ],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-15",
+        "rawText": "Deadline: January 15, 2027 Apply to be trained as a Youth Facilitator in Systems Thinking and lead virtual exchanges that connect young people across Africa and Europe.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 15, 2027 Apply to be trained as a Youth Facilitator in Systems Thinking and lead virtual exchanges that connect young people across Africa and Europe. Climate change, youth unemployment, digital exclusion: the challenges young people face do not have a single cause, and they do not stop at borders. Systems Thinking is the [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/09/synapse-youth-facilitator/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/09/synapse-youth-facilitator/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/09/synapse-youth-facilitator",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-09T08:18:33.387Z",
+      "updatedAt": "2026-12-09T08:18:33.387Z",
+      "lastVerifiedAt": "2026-12-09T08:18:33.387Z",
+      "contentHash": "327ea38245d3bb63",
+      "verificationStatus": "needs_review",
+      "environmental": true,
+      "match": {
+        "score": 50,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 12.8,
+            "reason": "Matches one of your priority fields"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 10,
+            "reason": "Aligned with your career interests"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches one of your priority fields",
+          "Aligned with your career interests"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_7376da41341ece52",
+      "title": "Joseph P. Kennedy, Jr. Foundation Public Policy Fellowship 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-15",
+        "rawText": "Deadline: January 15, 2027 Applications are open for the Joseph P.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 15, 2027 Applications are open for the Joseph P. Kennedy, Jr. Foundation Public Policy Fellowship 2027. The Joseph P. Kennedy, Jr. Foundation Public Policy Fellowship is a one-year, full-time, intensive experience in Washington, D.C. They seek exemplary professionals and/or a person with a disability, or a family member of someone with intellectual or [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/09/joseph-p-kennedy-jr-foundation-public-policy-fellowship-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/09/joseph-p-kennedy-jr-foundation-public-policy-fellowship-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/09/joseph-p-kennedy-jr-foundation-public-policy-fellowship-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-09T08:18:33.387Z",
+      "updatedAt": "2026-12-09T08:18:33.387Z",
+      "lastVerifiedAt": "2026-12-09T08:18:33.387Z",
+      "contentHash": "65101c9faddb3af6",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 33,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_e2b132b852e882f3",
+      "title": "United Nations DESA Fellowships Programme for Technical Cooperation Capacity Building & Human Resources Development 2026",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": "This round of the Programme offers a total of 42 positions: 40 for Italian nationals and 2 for nationals from developing countries.",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "This round of the Programme offers a total of 42 positions: 40 for Italian nationals and 2 for nationals from developing countries.",
+      "ghanaEligibility": "international",
+      "deadline": {
+        "date": "2027-01-07",
+        "rawText": "Deadline: January 7, 2027 The Call for Applications for the UN DESA Fellowships Programme for Technical Cooperation Capacity Building and Human Resources Development 2026 edition is now open.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 7, 2027 The Call for Applications for the UN DESA Fellowships Programme for Technical Cooperation Capacity Building and Human Resources Development 2026 edition is now open. This round of the Programme offers a total of 42 positions: 40 for Italian nationals and 2 for nationals from developing countries. The Programme is an initiative [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-09T08:18:33.387Z",
+      "updatedAt": "2026-12-09T08:18:33.387Z",
+      "lastVerifiedAt": "2026-12-09T08:18:33.387Z",
+      "contentHash": "8c492a0004314789",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 41,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 16,
+            "reason": "Open to international applicants"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Open to international applicants"
+        ],
+        "concerns": [
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_32f7f2f4e3aa8d27",
+      "title": "King Center on Global Development Predoctoral Research Fellows Program 2027-2028",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-04",
+        "rawText": "Deadline: January 4, 2027 Applications are open for the King Center on Global Development’s Predoctoral Research Fellows Program 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 4, 2027 Applications are open for the King Center on Global Development’s Predoctoral Research Fellows Program 2027. The King Center on Global Development’s Predoctoral Research Fellows program is a two-year, full-time research fellowship that prepares recent college graduates for careers in academic research focused on global development and poverty alleviation. Fellows are appointed [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/09/king-center-on-global-development-predoctoral-research-fellows-program-2027-2028/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/09/king-center-on-global-development-predoctoral-research-fellows-program-2027-2028/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/09/king-center-on-global-development-predoctoral-research-fellows-program-2027-2028",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-09T08:18:33.387Z",
+      "updatedAt": "2026-12-09T08:18:33.387Z",
+      "lastVerifiedAt": "2026-12-09T08:18:33.387Z",
+      "contentHash": "6ba65216fc8e2419",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 34,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
           "Funding details could not be verified from the source",
           "Academic requirement not stated — check the programme page",
           "Field relevance to your profile is limited",
