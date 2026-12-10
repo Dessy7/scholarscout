@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:51:57.340Z",
+  "generatedAt": "2026-12-10T11:52:32.312Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-09-28T19:55:34.733Z",
-      "lastVerifiedAt": "2026-12-10T03:51:13.414Z",
+      "lastVerifiedAt": "2026-12-10T11:51:33.745Z",
       "contentHash": "1fcc997079132c15",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-10T03:51:20.214Z",
+      "lastVerifiedAt": "2026-12-10T11:51:39.482Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -273,7 +273,7 @@
       "updatedAt": "2026-10-22T17:46:48.909Z",
       "lastVerifiedAt": "2026-12-10T03:51:23.979Z",
       "contentHash": "59e2c2b8ce422569",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 55,
@@ -390,7 +390,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-10T03:51:26.370Z",
+      "lastVerifiedAt": "2026-12-10T11:52:02.970Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -509,7 +509,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-10T03:51:28.488Z",
+      "lastVerifiedAt": "2026-12-10T11:52:05.088Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -627,7 +627,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-08T23:51:59.188Z",
-      "lastVerifiedAt": "2026-12-10T03:51:31.098Z",
+      "lastVerifiedAt": "2026-12-10T11:52:07.125Z",
       "contentHash": "d2b895c068a26dc1",
       "verificationStatus": "verified",
       "environmental": false,
@@ -745,7 +745,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-10T03:51:34.359Z",
+      "lastVerifiedAt": "2026-12-10T11:52:11.418Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -864,7 +864,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-10T03:51:36.521Z",
+      "lastVerifiedAt": "2026-12-10T11:52:13.536Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -984,7 +984,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-12-10T03:51:40.218Z",
+      "lastVerifiedAt": "2026-12-10T11:52:16.640Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1102,7 +1102,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-10T03:51:46.256Z",
+      "lastVerifiedAt": "2026-12-10T11:52:21.547Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -83868,7 +83868,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-05T21:03:12.059Z",
       "updatedAt": "2026-12-05T21:03:12.059Z",
-      "lastVerifiedAt": "2026-12-10T03:51:53.990Z",
+      "lastVerifiedAt": "2026-12-10T11:52:29.397Z",
       "contentHash": "7ed3c10d33937ebc",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84338,7 +84338,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-10T03:51:53.990Z",
+      "lastVerifiedAt": "2026-12-10T11:52:29.396Z",
       "contentHash": "0bbdebcd19fd465a",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84458,7 +84458,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-10T03:51:53.990Z",
+      "lastVerifiedAt": "2026-12-10T11:52:29.397Z",
       "contentHash": "0704e677048f5fca",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84576,7 +84576,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-10T03:51:53.990Z",
+      "lastVerifiedAt": "2026-12-10T11:52:29.397Z",
       "contentHash": "4a995de95b452598",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -86094,7 +86094,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-10T03:51:10.913Z",
       "updatedAt": "2026-12-10T03:51:10.913Z",
-      "lastVerifiedAt": "2026-12-10T03:51:10.913Z",
+      "lastVerifiedAt": "2026-12-10T11:52:29.395Z",
       "contentHash": "7e4dd306ad675985",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -86212,7 +86212,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-10T03:51:10.913Z",
       "updatedAt": "2026-12-10T03:51:10.913Z",
-      "lastVerifiedAt": "2026-12-10T03:51:10.913Z",
+      "lastVerifiedAt": "2026-12-10T11:52:32.311Z",
       "contentHash": "f90b25de23408a55",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -86329,7 +86329,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-10T03:51:10.913Z",
       "updatedAt": "2026-12-10T03:51:10.913Z",
-      "lastVerifiedAt": "2026-12-10T03:51:10.913Z",
+      "lastVerifiedAt": "2026-12-10T11:52:32.311Z",
       "contentHash": "031cfa4dd35dbf54",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -86447,7 +86447,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-10T03:51:10.913Z",
       "updatedAt": "2026-12-10T03:51:10.913Z",
-      "lastVerifiedAt": "2026-12-10T03:51:10.913Z",
+      "lastVerifiedAt": "2026-12-10T11:52:32.311Z",
       "contentHash": "d1f5dfe24406af23",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -86527,6 +86527,357 @@
           "Ghanaian eligibility not confirmed — verify on the official page",
           "Funding details could not be verified from the source",
           "Academic requirement not stated — check the programme page",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_66b433495d6675fe",
+      "title": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-22",
+        "rawText": "Deadline: January 22, 2027 Applications are open for the CJF Indigenous Health Journalism Fellowship 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 22, 2027 Applications are open for the CJF Indigenous Health Journalism Fellowship 2027. The CJF Indigenous Health Journalism Fellowship, in partnership with CMA, is aimed at fostering expert reporting on critical health issues affecting Indigenous communities in Canada. Fellows and their national media partners will collaborate to produce impactful stories in one or [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-10T11:51:31.181Z",
+      "updatedAt": "2026-12-10T11:51:31.181Z",
+      "lastVerifiedAt": "2026-12-10T11:51:31.181Z",
+      "contentHash": "397aeb47f67f59a2",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 33,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_171fbc5fbe52d51a",
+      "title": "CJF Black Journalism Fellowships 2027 (up to $35,000)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-22",
+        "rawText": "Deadline: January 22, 2027 Applications are invited for the Canadian Journalism Foundation (CJF) Black Journalism Fellowships 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 22, 2027 Applications are invited for the Canadian Journalism Foundation (CJF) Black Journalism Fellowships 2027. The fellowships aim to amplify Black voices, improve coverage of Black issues in the news and cultivate future Black media leaders. Each fellowship provides a unique opportunity for an early-career Black journalist—with one-to-five years’ experience—to be hosted for [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-10T11:51:31.181Z",
+      "updatedAt": "2026-12-10T11:51:31.181Z",
+      "lastVerifiedAt": "2026-12-10T11:51:31.181Z",
+      "contentHash": "b4112b6e7d37a57b",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 33,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_9f0d9b66ba15bcf5",
+      "title": "Allbritton Journalism Institute (AJI) Fellowship 2027-2029 (up to $60,000)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-31",
+        "rawText": "Deadline: January 31, 2027 Applications are open for the Allbritton Journalism Institute (AJI) Fellowship 2027-2029.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 31, 2027 Applications are open for the Allbritton Journalism Institute (AJI) Fellowship 2027-2029. Every September, AJI welcomes a cohort of early-career reporters to D.C. for a two-year fellowship. The program begins with a four-week immersion course in the practical application of journalism skills, from ethics and newsgathering to writing and distribution. After four [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/10/aji-fellowship-2027-2029/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/10/aji-fellowship-2027-2029/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/10/aji-fellowship-2027-2029",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-10T11:51:31.181Z",
+      "updatedAt": "2026-12-10T11:51:31.181Z",
+      "lastVerifiedAt": "2026-12-10T11:51:31.181Z",
+      "contentHash": "c7bf228480c611d5",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 33,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
           "Some details need manual review"
         ]
       }
