@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:19:26.259Z",
+  "generatedAt": "2026-12-11T12:36:12.215Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-09-28T19:55:34.733Z",
-      "lastVerifiedAt": "2026-12-11T06:18:43.029Z",
+      "lastVerifiedAt": "2026-12-11T12:35:31.242Z",
       "contentHash": "1fcc997079132c15",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-11T06:18:49.144Z",
+      "lastVerifiedAt": "2026-12-11T12:35:35.810Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -271,7 +271,7 @@
       "sourceName": "DAAD — Development-Related Postgraduate Courses (EPOS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-22T17:46:48.909Z",
-      "lastVerifiedAt": "2026-12-11T06:18:53.165Z",
+      "lastVerifiedAt": "2026-12-11T12:35:39.376Z",
       "contentHash": "59e2c2b8ce422569",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -390,7 +390,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-11T06:18:55.595Z",
+      "lastVerifiedAt": "2026-12-11T12:35:41.575Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -509,7 +509,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-11T06:18:57.684Z",
+      "lastVerifiedAt": "2026-12-11T12:35:43.631Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -614,7 +614,7 @@
       "ghanaEligibility": "international",
       "deadline": {
         "date": "2026-12-10",
-        "rawText": "The closing date for applications has been extended to 16:00 GMT on Thursday 10 December 2026.",
+        "rawText": "The closing date for applications was 16:00 GMT on Thursday 10 December 2026.",
         "timezone": "Etc/GMT"
       },
       "startDate": null,
@@ -626,9 +626,9 @@
       "sourceId": "commonwealth-shared",
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
-      "updatedAt": "2026-12-08T23:51:59.188Z",
-      "lastVerifiedAt": "2026-12-11T06:18:59.856Z",
-      "contentHash": "d2b895c068a26dc1",
+      "updatedAt": "2026-12-11T12:35:28.774Z",
+      "lastVerifiedAt": "2026-12-11T12:35:28.774Z",
+      "contentHash": "44d1be19d26917da",
       "verificationStatus": "verified",
       "environmental": false,
       "match": {
@@ -744,7 +744,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-11T06:19:04.956Z",
+      "lastVerifiedAt": "2026-12-11T12:35:49.784Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -863,7 +863,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-11T06:19:07.113Z",
+      "lastVerifiedAt": "2026-12-11T12:35:51.957Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -983,7 +983,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-12-11T06:19:10.944Z",
+      "lastVerifiedAt": "2026-12-11T12:35:56.058Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1101,7 +1101,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-11T06:19:15.990Z",
+      "lastVerifiedAt": "2026-12-11T12:36:00.915Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -86093,7 +86093,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-10T03:51:10.913Z",
       "updatedAt": "2026-12-10T03:51:10.913Z",
-      "lastVerifiedAt": "2026-12-11T06:19:22.938Z",
+      "lastVerifiedAt": "2026-12-11T12:36:08.984Z",
       "contentHash": "7e4dd306ad675985",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -86914,7 +86914,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-11T06:18:40.495Z",
       "updatedAt": "2026-12-11T06:18:40.495Z",
-      "lastVerifiedAt": "2026-12-11T06:18:40.495Z",
+      "lastVerifiedAt": "2026-12-11T12:36:08.984Z",
       "contentHash": "ebb65aaee88988e5",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -87031,7 +87031,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-11T06:18:40.495Z",
       "updatedAt": "2026-12-11T06:18:40.495Z",
-      "lastVerifiedAt": "2026-12-11T06:18:40.495Z",
+      "lastVerifiedAt": "2026-12-11T12:36:08.984Z",
       "contentHash": "4525ff2843c09eaf",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -87149,7 +87149,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-11T06:18:40.495Z",
       "updatedAt": "2026-12-11T06:18:40.495Z",
-      "lastVerifiedAt": "2026-12-11T06:18:40.495Z",
+      "lastVerifiedAt": "2026-12-11T12:36:12.213Z",
       "contentHash": "a034793d96b8f328",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -87266,7 +87266,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-11T06:18:40.495Z",
       "updatedAt": "2026-12-11T06:18:40.495Z",
-      "lastVerifiedAt": "2026-12-11T06:18:40.495Z",
+      "lastVerifiedAt": "2026-12-11T12:36:12.214Z",
       "contentHash": "c986142f98b8829c",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -87382,7 +87382,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-11T06:18:40.495Z",
       "updatedAt": "2026-12-11T06:18:40.495Z",
-      "lastVerifiedAt": "2026-12-11T06:18:40.495Z",
+      "lastVerifiedAt": "2026-12-11T12:36:12.214Z",
       "contentHash": "c65cfed6997d6eeb",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -87463,6 +87463,360 @@
           "Academic requirement not stated — check the programme page",
           "Field relevance to your profile is limited",
           "Deadline could not be verified",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_162150b780e4c13a",
+      "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "fully_funded",
+      "fundingDetails": "Fully Funded",
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2026-12-22",
+        "rawText": "Application Deadline: December 22nd, 2026 Applications are now open for the 2027 Acumen Green RISE West Africa Fellowship.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: December 22nd, 2026 Applications are now open for the 2027 Acumen Green RISE West Africa Fellowship. The Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship delivered by… The post The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-11T12:35:28.774Z",
+      "updatedAt": "2026-12-11T12:35:28.774Z",
+      "lastVerifiedAt": "2026-12-11T12:35:28.774Z",
+      "contentHash": "65824c477db3ce48",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 52,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 17.5,
+            "reason": "Fully funded"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Fully funded",
+          "Africa is one of your preferred destinations",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_b5e98190a9c31515",
+      "title": "The Petroleum Authority of Uganda (PAU) Internship Programme 2027 for Ugandan University Students.",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2026-12-14",
+        "rawText": "Application Deadline: December 14, 2026, at 11:59 PM.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: December 14, 2026, at 11:59 PM. Applications are now open for the 2027 Petroleum Authority of Uganda (PAU) Internship Programme. Applications are now open for the 2027 Petroleum… The post The Petroleum Authority of Uganda (PAU) Internship Programme 2027 for Ugandan University Students. appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-petroleum-authority-of-uganda-pau-internship-programme-2027/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-petroleum-authority-of-uganda-pau-internship-programme-2027/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-petroleum-authority-of-uganda-pau-internship-programme-2027",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-11T12:35:28.774Z",
+      "updatedAt": "2026-12-11T12:35:28.774Z",
+      "lastVerifiedAt": "2026-12-11T12:35:28.774Z",
+      "contentHash": "006626dd9874f236",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 32,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 3.5,
+            "reason": "Closes within 3 days — tight timeline"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Africa is one of your preferred destinations"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Closes within 3 days — tight timeline",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_1e4cede42a0114f7",
+      "title": "The Vienna BioCenter Summer School 2027 Talents for Future Program for Young Scientists from Developing Countries (Fully Funded to Vienna, Austria)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "non_degree",
+      "type": "summer_school",
+      "fundingType": "fully_funded",
+      "fundingDetails": "Fully Funded",
+      "eligibilityText": "The Vienna BioCenter Summer School 2027 Talents for Future Program for Young Scientists from Developing Countries (Fully Funded to Vienna, Austria) Application Deadline: January 11, 2027, 11:00 PM CET Applications are now open for the 2027 Vienna BioCenter Summer School.",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "The Vienna BioCenter Summer School 2027 Talents for Future Program for Young Scientists from Developing Countries (Fully Funded to Vienna, Austria) Application Deadline: January 11, 2027, 11:00 PM CET Applications are now open for the 2027 Vienna BioCenter Summer School.",
+      "ghanaEligibility": "international",
+      "deadline": {
+        "date": "2027-01-11",
+        "rawText": "Application Deadline: January 11, 2027, 11:00 PM CET Applications are now open for the 2027 Vienna BioCenter Summer School.",
+        "timezone": "Europe/Paris"
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: January 11, 2027, 11:00 PM CET Applications are now open for the 2027 Vienna BioCenter Summer School. Talents for Future fellows join the Vienna BioCenter for three months… The post The Vienna BioCenter Summer School 2027 Talents for Future Program for Young Scientists from Developing Countries (Fully Funded to Vienna, Austria) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-vienna-biocenter-summer-school-2027-talents-for-future-program/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-vienna-biocenter-summer-school-2027-talents-for-future-program/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-vienna-biocenter-summer-school-2027-talents-for-future-program",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-11T12:35:28.774Z",
+      "updatedAt": "2026-12-11T12:35:28.774Z",
+      "lastVerifiedAt": "2026-12-11T12:35:28.774Z",
+      "contentHash": "1cb05b5a6240466b",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 61,
+        "tier": "good",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 16,
+            "reason": "Open to international applicants"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 17.5,
+            "reason": "Fully funded"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Open to international applicants",
+          "Fully funded",
+          "Africa is one of your preferred destinations",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
           "Some details need manual review"
         ]
       }
