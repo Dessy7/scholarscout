@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:52:32.312Z",
+  "generatedAt": "2026-12-11T06:19:26.259Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-09-28T19:55:34.733Z",
-      "lastVerifiedAt": "2026-12-10T11:51:33.745Z",
+      "lastVerifiedAt": "2026-12-11T06:18:43.029Z",
       "contentHash": "1fcc997079132c15",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-10T11:51:39.482Z",
+      "lastVerifiedAt": "2026-12-11T06:18:49.144Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -271,9 +271,9 @@
       "sourceName": "DAAD — Development-Related Postgraduate Courses (EPOS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-22T17:46:48.909Z",
-      "lastVerifiedAt": "2026-12-10T03:51:23.979Z",
+      "lastVerifiedAt": "2026-12-11T06:18:53.165Z",
       "contentHash": "59e2c2b8ce422569",
-      "verificationStatus": "source_unavailable",
+      "verificationStatus": "needs_review",
       "environmental": false,
       "match": {
         "score": 55,
@@ -390,7 +390,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-10T11:52:02.970Z",
+      "lastVerifiedAt": "2026-12-11T06:18:55.595Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -509,7 +509,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-10T11:52:05.088Z",
+      "lastVerifiedAt": "2026-12-11T06:18:57.684Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -627,12 +627,12 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-08T23:51:59.188Z",
-      "lastVerifiedAt": "2026-12-10T11:52:07.125Z",
+      "lastVerifiedAt": "2026-12-11T06:18:59.856Z",
       "contentHash": "d2b895c068a26dc1",
       "verificationStatus": "verified",
       "environmental": false,
       "match": {
-        "score": 53,
+        "score": 51,
         "tier": "fair",
         "breakdown": [
           {
@@ -681,8 +681,8 @@
             "key": "deadline",
             "label": "Deadline urgency",
             "weight": 5,
-            "earned": 2.5,
-            "reason": "Closes today — extremely tight"
+            "earned": 0,
+            "reason": "Deadline has passed"
           },
           {
             "key": "type",
@@ -707,8 +707,7 @@
         ],
         "concerns": [
           "Stated academic requirement is above a 2:2",
-          "Field relevance to your profile is limited",
-          "Closes today — extremely tight"
+          "Field relevance to your profile is limited"
         ]
       }
     },
@@ -745,7 +744,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-10T11:52:11.418Z",
+      "lastVerifiedAt": "2026-12-11T06:19:04.956Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -864,7 +863,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-10T11:52:13.536Z",
+      "lastVerifiedAt": "2026-12-11T06:19:07.113Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -984,7 +983,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-12-10T11:52:16.640Z",
+      "lastVerifiedAt": "2026-12-11T06:19:10.944Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1102,7 +1101,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-10T11:52:21.547Z",
+      "lastVerifiedAt": "2026-12-11T06:19:15.990Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -84338,7 +84337,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-08T02:43:11.624Z",
       "updatedAt": "2026-12-08T02:43:11.624Z",
-      "lastVerifiedAt": "2026-12-10T11:52:29.396Z",
+      "lastVerifiedAt": "2026-12-11T06:19:22.939Z",
       "contentHash": "0bbdebcd19fd465a",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -86094,7 +86093,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-10T03:51:10.913Z",
       "updatedAt": "2026-12-10T03:51:10.913Z",
-      "lastVerifiedAt": "2026-12-10T11:52:29.395Z",
+      "lastVerifiedAt": "2026-12-11T06:19:22.938Z",
       "contentHash": "7e4dd306ad675985",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -86878,6 +86877,592 @@
           "Funding details could not be verified from the source",
           "Academic requirement not stated — check the programme page",
           "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_e9b8cd3ca3306b33",
+      "title": "The TechLeaders: Critical Emerging Technologies Exchange Programme 2027 for Emerging Technology Professionals (Fully Funded to the United States)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "fully_funded",
+      "fundingDetails": "Fully Funded",
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-02-02",
+        "rawText": "Application Deadline: February 2, 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: February 2, 2027. Applications are now open for the 2027 TechLeaders Professional Exchange Programme. TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a U.S. Department of State exchange program… The post The TechLeaders: Critical Emerging Technologies Exchange Programme 2027 for Emerging Technology Professionals (Fully Funded to the United States) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-techleaders-critical-emerging-technologies-exchange-programme-2027/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-techleaders-critical-emerging-technologies-exchange-programme-2027/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-techleaders-critical-emerging-technologies-exchange-programme-2027",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-11T06:18:40.495Z",
+      "updatedAt": "2026-12-11T06:18:40.495Z",
+      "lastVerifiedAt": "2026-12-11T06:18:40.495Z",
+      "contentHash": "ebb65aaee88988e5",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 48,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 17.5,
+            "reason": "Fully funded"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Fully funded",
+          "Africa is one of your preferred destinations"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_a634db1f16bebc36",
+      "title": "The TWAS-FAPESP Postdoctoral Fellowship Programme 2027 for Developing Countries",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": "The TWAS-FAPESP Postdoctoral Fellowship Programme 2027 for Developing Countries Application Deadline: 01 April 2027 Applications are now open for the 2027 TWAS-FAPESP Postdoctoral Fellowship Programme.",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "The TWAS-FAPESP Postdoctoral Fellowship Programme 2027 for Developing Countries Application Deadline: 01 April 2027 Applications are now open for the 2027 TWAS-FAPESP Postdoctoral Fellowship Programme.",
+      "ghanaEligibility": "international",
+      "deadline": {
+        "date": "2027-04-01",
+        "rawText": "Application Deadline: 01 April 2027 Applications are now open for the 2027 TWAS-FAPESP Postdoctoral Fellowship Programme.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: 01 April 2027 Applications are now open for the 2027 TWAS-FAPESP Postdoctoral Fellowship Programme. The Research Support Foundation of the State of São Paulo (FAPESP) in Brazil and… The post The TWAS-FAPESP Postdoctoral Fellowship Programme 2027 for Developing Countries appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-11T06:18:40.495Z",
+      "updatedAt": "2026-12-11T06:18:40.495Z",
+      "lastVerifiedAt": "2026-12-11T06:18:40.495Z",
+      "contentHash": "4525ff2843c09eaf",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 46,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 16,
+            "reason": "Open to international applicants"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Open to international applicants",
+          "Africa is one of your preferred destinations",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_4ad8218937d74e12",
+      "title": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2026-12-31",
+        "rawText": "Deadline: December 31, 2026 Applications are open for the Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: December 31, 2026 Applications are open for the Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027. The Institute for International and Comparative Law in Africa (ICLA) in the Faculty of Law at the University of Pretoria invites applications from suitably qualified candidates for a postdoctoral research fellowship under the [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-11T06:18:40.495Z",
+      "updatedAt": "2026-12-11T06:18:40.495Z",
+      "lastVerifiedAt": "2026-12-11T06:18:40.495Z",
+      "contentHash": "a034793d96b8f328",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 34,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_8c8dd1637bc20b0c",
+      "title": "TechLeaders: Critical Emerging Technologies Exchange 2027 (Fully-funded)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "fully_funded",
+      "fundingDetails": "Fully-funded",
+      "eligibilityText": "The TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a professional development exchange program for emerging tech professionals from eligible countries across Sub-Saharan Africa, East Asia, and the Pacific, Europe and Eurasia, the Middle East and North Africa, South and Central",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "The TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a professional development exchange program for emerging tech professionals from eligible countries across Sub-Saharan Africa, East Asia, and the Pacific, Europe and Eurasia, the Middle East and North Africa, South and Central",
+      "ghanaEligibility": "africa_eligible",
+      "deadline": {
+        "date": "2027-02-02",
+        "rawText": "Deadline: February 2, 2027 Applications are open for the TechLeaders: Critical Emerging Technologies Exchange 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: February 2, 2027 Applications are open for the TechLeaders: Critical Emerging Technologies Exchange 2027. The TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a professional development exchange program for emerging tech professionals from eligible countries across Sub-Saharan Africa, East Asia, and the Pacific, Europe and Eurasia, the Middle East and North Africa, South and Central Asia, and [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-11T06:18:40.495Z",
+      "updatedAt": "2026-12-11T06:18:40.495Z",
+      "lastVerifiedAt": "2026-12-11T06:18:40.495Z",
+      "contentHash": "c986142f98b8829c",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 57,
+        "tier": "good",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 18,
+            "reason": "African applicants (including Ghana) eligible"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 17.5,
+            "reason": "Fully funded"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "African applicants (including Ghana) eligible",
+          "Fully funded"
+        ],
+        "concerns": [
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_8a30eed5db718bd6",
+      "title": "10 Scholarship Opportunities Currently Open – December 10, 2026",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "masters",
+      "type": "masters_scholarship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who want to pursue a full-time master’s degree in the United Kingdom",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who want to pursue a full-time master’s degree in the United Kingdom",
+      "ghanaEligibility": "africa_eligible",
+      "deadline": {
+        "date": null,
+        "rawText": null,
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who want to pursue a full-time master’s degree in the United Kingdom and contribute to the development of their home countries. The scholarship covers either 50% or 100% of [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-11T06:18:40.495Z",
+      "updatedAt": "2026-12-11T06:18:40.495Z",
+      "lastVerifiedAt": "2026-12-11T06:18:40.495Z",
+      "contentHash": "c65cfed6997d6eeb",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 43,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 18,
+            "reason": "African applicants (including Ghana) eligible"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Deadline not confirmed"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "African applicants (including Ghana) eligible",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Deadline could not be verified",
           "Some details need manual review"
         ]
       }
