@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:59:06.759Z",
+  "generatedAt": "2026-12-18T17:58:35.555Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-09-28T19:55:34.733Z",
-      "lastVerifiedAt": "2026-12-18T02:58:28.262Z",
+      "lastVerifiedAt": "2026-12-18T17:56:55.680Z",
       "contentHash": "1fcc997079132c15",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-18T02:58:32.805Z",
+      "lastVerifiedAt": "2026-12-18T17:57:07.497Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -390,7 +390,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-18T02:58:37.420Z",
+      "lastVerifiedAt": "2026-12-18T17:57:30.605Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -509,7 +509,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-18T02:58:39.481Z",
+      "lastVerifiedAt": "2026-12-18T17:57:32.642Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -627,7 +627,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-11T12:35:28.774Z",
-      "lastVerifiedAt": "2026-12-18T02:58:41.720Z",
+      "lastVerifiedAt": "2026-12-18T17:57:35.276Z",
       "contentHash": "44d1be19d26917da",
       "verificationStatus": "verified",
       "environmental": false,
@@ -744,7 +744,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-18T02:58:45.059Z",
+      "lastVerifiedAt": "2026-12-18T17:57:38.501Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -863,7 +863,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-18T02:58:47.688Z",
+      "lastVerifiedAt": "2026-12-18T17:57:40.668Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -985,7 +985,7 @@
       "updatedAt": "2026-10-21T02:18:05.762Z",
       "lastVerifiedAt": "2026-12-18T02:58:51.778Z",
       "contentHash": "29207abf72ebfb82",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 52,
@@ -1101,7 +1101,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-18T02:58:56.822Z",
+      "lastVerifiedAt": "2026-12-18T17:58:06.555Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -66290,7 +66290,7 @@
       "updatedAt": "2026-11-14T03:51:37.636Z",
       "lastVerifiedAt": "2026-11-16T03:31:52.021Z",
       "contentHash": "030607f9e4bbc5b0",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 48,
@@ -66407,7 +66407,7 @@
       "updatedAt": "2026-11-14T03:51:37.636Z",
       "lastVerifiedAt": "2026-11-16T03:31:52.021Z",
       "contentHash": "0d1e3375a3fd62cc",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -66989,7 +66989,7 @@
       "updatedAt": "2026-11-14T18:36:44.251Z",
       "lastVerifiedAt": "2026-11-16T03:31:52.020Z",
       "contentHash": "e9c28549b1a55e3e",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -67107,7 +67107,7 @@
       "updatedAt": "2026-11-14T18:36:44.251Z",
       "lastVerifiedAt": "2026-11-16T03:31:52.020Z",
       "contentHash": "3e3c5f65f85c7752",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 38,
@@ -67694,7 +67694,7 @@
       "updatedAt": "2026-11-16T22:40:40.278Z",
       "lastVerifiedAt": "2026-11-18T04:56:54.644Z",
       "contentHash": "7db4c8bc6f54cd09",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -67811,7 +67811,7 @@
       "updatedAt": "2026-11-16T22:40:40.278Z",
       "lastVerifiedAt": "2026-11-17T05:30:47.165Z",
       "contentHash": "2a41a233c09a911a",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 31,
@@ -67926,7 +67926,7 @@
       "updatedAt": "2026-11-16T22:40:40.278Z",
       "lastVerifiedAt": "2026-11-17T05:30:47.167Z",
       "contentHash": "cd030b4a86652b3f",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 41,
@@ -68042,7 +68042,7 @@
       "updatedAt": "2026-11-16T22:40:40.278Z",
       "lastVerifiedAt": "2026-11-17T05:30:47.168Z",
       "contentHash": "12bfc82a8b7cb2f1",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 39,
@@ -68980,7 +68980,7 @@
       "updatedAt": "2026-11-17T21:27:44.200Z",
       "lastVerifiedAt": "2026-11-19T04:50:30.848Z",
       "contentHash": "5311c4bbba8adcca",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 31,
@@ -69100,7 +69100,7 @@
       "updatedAt": "2026-11-17T21:27:44.200Z",
       "lastVerifiedAt": "2026-11-19T04:50:30.848Z",
       "contentHash": "ef3cb7ee1378a313",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 44,
@@ -69218,7 +69218,7 @@
       "updatedAt": "2026-11-17T21:27:44.200Z",
       "lastVerifiedAt": "2026-11-18T04:56:54.644Z",
       "contentHash": "4ee70e28d1edb7ad",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 45,
@@ -69573,7 +69573,7 @@
       "updatedAt": "2026-11-18T21:01:15.847Z",
       "lastVerifiedAt": "2026-11-19T04:50:30.846Z",
       "contentHash": "c621d2d020cf7d3d",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 46,
@@ -69689,7 +69689,7 @@
       "updatedAt": "2026-11-18T21:01:15.847Z",
       "lastVerifiedAt": "2026-11-19T04:50:30.847Z",
       "contentHash": "a6ed228f2baff628",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -69804,7 +69804,7 @@
       "updatedAt": "2026-11-18T21:01:15.847Z",
       "lastVerifiedAt": "2026-11-19T04:50:30.847Z",
       "contentHash": "be2223d538997498",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -69921,7 +69921,7 @@
       "updatedAt": "2026-11-18T21:01:15.847Z",
       "lastVerifiedAt": "2026-11-19T04:50:30.848Z",
       "contentHash": "e017e43a210043df",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 39,
@@ -70039,7 +70039,7 @@
       "updatedAt": "2026-11-18T21:01:15.847Z",
       "lastVerifiedAt": "2026-11-19T04:50:30.848Z",
       "contentHash": "0315cebf9eccfed8",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 44,
@@ -70743,7 +70743,7 @@
       "updatedAt": "2026-11-19T21:05:50.216Z",
       "lastVerifiedAt": "2026-11-21T04:35:56.071Z",
       "contentHash": "05f72bf741f09f2a",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 49,
@@ -70860,7 +70860,7 @@
       "updatedAt": "2026-11-19T21:05:50.216Z",
       "lastVerifiedAt": "2026-11-21T04:35:56.071Z",
       "contentHash": "cf706dd8cf86ca23",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -70977,7 +70977,7 @@
       "updatedAt": "2026-11-19T21:05:50.216Z",
       "lastVerifiedAt": "2026-11-21T04:35:56.071Z",
       "contentHash": "710429e0e61e00e1",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 31,
@@ -71092,7 +71092,7 @@
       "updatedAt": "2026-11-19T21:05:50.216Z",
       "lastVerifiedAt": "2026-11-21T04:35:56.072Z",
       "contentHash": "7b43182cc58165dd",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 28,
@@ -71208,7 +71208,7 @@
       "updatedAt": "2026-11-19T21:05:50.216Z",
       "lastVerifiedAt": "2026-11-20T04:41:30.049Z",
       "contentHash": "9f43a67e1166228d",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 31,
@@ -71326,7 +71326,7 @@
       "updatedAt": "2026-11-19T21:05:50.216Z",
       "lastVerifiedAt": "2026-11-20T04:41:30.049Z",
       "contentHash": "eeeb242289f9b829",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -71443,7 +71443,7 @@
       "updatedAt": "2026-11-19T21:05:50.216Z",
       "lastVerifiedAt": "2026-11-19T21:05:50.216Z",
       "contentHash": "8bef3ee4e7b3787d",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 36,
@@ -71557,7 +71557,7 @@
       "updatedAt": "2026-11-19T21:05:50.216Z",
       "lastVerifiedAt": "2026-11-19T21:05:50.216Z",
       "contentHash": "8cd2295a68556a85",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -71674,7 +71674,7 @@
       "updatedAt": "2026-11-20T04:40:12.442Z",
       "lastVerifiedAt": "2026-11-23T04:28:31.221Z",
       "contentHash": "41dfb3c35b3e7ea0",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 31,
@@ -71789,7 +71789,7 @@
       "updatedAt": "2026-11-20T04:40:12.442Z",
       "lastVerifiedAt": "2026-11-21T04:35:56.071Z",
       "contentHash": "62c9393d52659f06",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 28,
@@ -72142,7 +72142,7 @@
       "updatedAt": "2026-11-20T20:51:50.558Z",
       "lastVerifiedAt": "2026-11-23T04:28:31.220Z",
       "contentHash": "a596a34883fa4a37",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": true,
       "match": {
         "score": 50,
@@ -72259,7 +72259,7 @@
       "updatedAt": "2026-11-20T20:51:50.558Z",
       "lastVerifiedAt": "2026-11-23T04:28:31.220Z",
       "contentHash": "7e97feec3cc75707",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 30,
@@ -72493,7 +72493,7 @@
       "updatedAt": "2026-11-21T19:53:35.943Z",
       "lastVerifiedAt": "2026-11-24T07:23:11.869Z",
       "contentHash": "58985bb15ce14d04",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -72610,7 +72610,7 @@
       "updatedAt": "2026-11-21T19:53:35.943Z",
       "lastVerifiedAt": "2026-11-24T07:23:11.869Z",
       "contentHash": "99ee5057170ebae6",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -72727,7 +72727,7 @@
       "updatedAt": "2026-11-21T19:53:35.943Z",
       "lastVerifiedAt": "2026-11-24T07:23:11.869Z",
       "contentHash": "bc9c1fad6d0fc0b4",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -72844,7 +72844,7 @@
       "updatedAt": "2026-11-21T19:53:35.943Z",
       "lastVerifiedAt": "2026-11-23T04:28:31.219Z",
       "contentHash": "31339cbd1508eeec",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -73432,7 +73432,7 @@
       "updatedAt": "2026-11-24T00:30:21.698Z",
       "lastVerifiedAt": "2026-11-25T05:54:24.387Z",
       "contentHash": "58a75547167ef6b8",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -73549,7 +73549,7 @@
       "updatedAt": "2026-11-24T00:30:21.698Z",
       "lastVerifiedAt": "2026-11-24T07:23:11.869Z",
       "contentHash": "3336f01ba4441dd0",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -73666,7 +73666,7 @@
       "updatedAt": "2026-11-24T00:30:21.698Z",
       "lastVerifiedAt": "2026-11-24T07:23:11.869Z",
       "contentHash": "91f2e2c15a073d4a",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -74253,7 +74253,7 @@
       "updatedAt": "2026-11-24T22:51:36.610Z",
       "lastVerifiedAt": "2026-11-25T05:54:24.386Z",
       "contentHash": "cf4d0b27919350ec",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -74370,7 +74370,7 @@
       "updatedAt": "2026-11-24T22:51:36.610Z",
       "lastVerifiedAt": "2026-11-25T05:54:24.387Z",
       "contentHash": "d96b6ba84270e389",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -74487,7 +74487,7 @@
       "updatedAt": "2026-11-24T22:51:36.610Z",
       "lastVerifiedAt": "2026-11-25T05:54:24.387Z",
       "contentHash": "746788dab2f7128b",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 30,
@@ -74602,7 +74602,7 @@
       "updatedAt": "2026-11-24T22:51:36.610Z",
       "lastVerifiedAt": "2026-11-25T05:54:24.387Z",
       "contentHash": "560624ee2fdd53ef",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -74719,7 +74719,7 @@
       "updatedAt": "2026-11-24T22:51:36.610Z",
       "lastVerifiedAt": "2026-11-25T05:54:24.387Z",
       "contentHash": "5118c619315a2cf6",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 45,
@@ -75306,7 +75306,7 @@
       "updatedAt": "2026-11-25T22:04:21.358Z",
       "lastVerifiedAt": "2026-11-28T05:18:46.549Z",
       "contentHash": "d3aecb7ee3cd9c97",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 41,
@@ -75424,7 +75424,7 @@
       "updatedAt": "2026-11-25T22:04:21.358Z",
       "lastVerifiedAt": "2026-11-28T05:18:46.550Z",
       "contentHash": "e65d9c69fffe0514",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -75541,7 +75541,7 @@
       "updatedAt": "2026-11-25T22:04:21.358Z",
       "lastVerifiedAt": "2026-11-26T22:03:06.988Z",
       "contentHash": "d63bc5e49e8103b9",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 35,
@@ -75656,7 +75656,7 @@
       "updatedAt": "2026-11-25T22:04:21.358Z",
       "lastVerifiedAt": "2026-11-26T05:45:54.377Z",
       "contentHash": "37ee413c5f98c093",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 49,
@@ -76245,7 +76245,7 @@
       "updatedAt": "2026-11-26T22:02:21.202Z",
       "lastVerifiedAt": "2026-11-28T05:18:46.549Z",
       "contentHash": "8079ec8ddd5ec544",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -76362,7 +76362,7 @@
       "updatedAt": "2026-11-27T05:39:47.301Z",
       "lastVerifiedAt": "2026-11-30T04:52:02.741Z",
       "contentHash": "977a88a3bb253530",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 28,
@@ -76951,7 +76951,7 @@
       "updatedAt": "2026-11-27T21:45:13.540Z",
       "lastVerifiedAt": "2026-11-30T04:52:02.740Z",
       "contentHash": "6e1b91bf57b7ad26",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 39,
@@ -77068,7 +77068,7 @@
       "updatedAt": "2026-11-27T21:45:13.540Z",
       "lastVerifiedAt": "2026-11-30T04:52:02.741Z",
       "contentHash": "d3251524959478a7",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 48,
@@ -77185,7 +77185,7 @@
       "updatedAt": "2026-11-28T20:40:45.040Z",
       "lastVerifiedAt": "2026-12-01T03:25:16.844Z",
       "contentHash": "07b4924d252712d4",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 42,
@@ -77303,7 +77303,7 @@
       "updatedAt": "2026-11-28T20:40:45.040Z",
       "lastVerifiedAt": "2026-12-01T03:25:16.844Z",
       "contentHash": "642df2a8b98f502d",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": true,
       "match": {
         "score": 48,
@@ -77421,7 +77421,7 @@
       "updatedAt": "2026-11-28T20:40:45.040Z",
       "lastVerifiedAt": "2026-12-01T03:25:16.845Z",
       "contentHash": "39f23e499051a306",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -78363,7 +78363,7 @@
       "updatedAt": "2026-12-01T03:24:34.400Z",
       "lastVerifiedAt": "2026-12-01T12:44:08.732Z",
       "contentHash": "b185fdfbbb77e0ba",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -78480,7 +78480,7 @@
       "updatedAt": "2026-12-01T03:24:34.400Z",
       "lastVerifiedAt": "2026-12-01T12:44:08.732Z",
       "contentHash": "91c4496917a1521c",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 32,
@@ -78596,7 +78596,7 @@
       "updatedAt": "2026-12-01T03:24:34.400Z",
       "lastVerifiedAt": "2026-12-01T12:44:08.732Z",
       "contentHash": "48436f106b20c773",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 31,
@@ -78711,7 +78711,7 @@
       "updatedAt": "2026-12-01T03:24:34.400Z",
       "lastVerifiedAt": "2026-12-01T12:44:08.732Z",
       "contentHash": "a37c50d1a0665b14",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -78946,7 +78946,7 @@
       "updatedAt": "2026-12-01T12:43:25.096Z",
       "lastVerifiedAt": "2026-12-02T11:30:02.373Z",
       "contentHash": "142da785ef41ec42",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 45,
@@ -79064,7 +79064,7 @@
       "updatedAt": "2026-12-01T12:43:25.096Z",
       "lastVerifiedAt": "2026-12-02T11:30:02.373Z",
       "contentHash": "a5491a570c3f5ec0",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": true,
       "match": {
         "score": 48,
@@ -79182,7 +79182,7 @@
       "updatedAt": "2026-12-01T12:43:25.096Z",
       "lastVerifiedAt": "2026-12-02T11:30:02.373Z",
       "contentHash": "967890a9d2690fca",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -79652,7 +79652,7 @@
       "updatedAt": "2026-12-02T11:29:08.751Z",
       "lastVerifiedAt": "2026-12-02T18:54:56.588Z",
       "contentHash": "0f3706e3518c675c",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 43,
@@ -79768,7 +79768,7 @@
       "updatedAt": "2026-12-02T11:29:08.751Z",
       "lastVerifiedAt": "2026-12-02T18:54:56.588Z",
       "contentHash": "8832192f41089eca",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 45,
@@ -79885,7 +79885,7 @@
       "updatedAt": "2026-12-02T11:29:08.751Z",
       "lastVerifiedAt": "2026-12-02T18:54:56.588Z",
       "contentHash": "dc3887b968e9adf4",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 31,
@@ -80000,7 +80000,7 @@
       "updatedAt": "2026-12-02T11:29:08.751Z",
       "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
       "contentHash": "d776a7c083414973",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -80119,7 +80119,7 @@
       "updatedAt": "2026-12-02T11:29:08.751Z",
       "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
       "contentHash": "22011ca417b87207",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 43,
@@ -80235,7 +80235,7 @@
       "updatedAt": "2026-12-02T11:29:08.751Z",
       "lastVerifiedAt": "2026-12-02T11:29:08.751Z",
       "contentHash": "8e0d82ff96e0de58",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 43,
@@ -80944,7 +80944,7 @@
       "updatedAt": "2026-12-02T18:54:10.409Z",
       "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
       "contentHash": "244828c572481f08",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -81061,7 +81061,7 @@
       "updatedAt": "2026-12-02T18:54:10.409Z",
       "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
       "contentHash": "7ca7cefc3a199975",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 30,
@@ -81176,7 +81176,7 @@
       "updatedAt": "2026-12-02T18:54:10.409Z",
       "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
       "contentHash": "58255ecc2caa8cf9",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 30,
@@ -81291,7 +81291,7 @@
       "updatedAt": "2026-12-02T18:54:10.409Z",
       "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
       "contentHash": "03d2c25eb68e4cb9",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 48,
@@ -81408,7 +81408,7 @@
       "updatedAt": "2026-12-02T18:54:10.409Z",
       "lastVerifiedAt": "2026-12-02T18:54:10.409Z",
       "contentHash": "1e51d716692dc165",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 43,
@@ -81762,7 +81762,7 @@
       "updatedAt": "2026-12-03T15:26:54.342Z",
       "lastVerifiedAt": "2026-12-04T11:53:46.057Z",
       "contentHash": "2f21bd8fc8e861f6",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 41,
@@ -81879,7 +81879,7 @@
       "updatedAt": "2026-12-03T15:26:54.342Z",
       "lastVerifiedAt": "2026-12-04T11:53:46.057Z",
       "contentHash": "4219e19703667b58",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -81997,7 +81997,7 @@
       "updatedAt": "2026-12-03T15:26:54.342Z",
       "lastVerifiedAt": "2026-12-04T11:53:46.057Z",
       "contentHash": "7403d362baf63f6d",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 65,
@@ -82114,7 +82114,7 @@
       "updatedAt": "2026-12-03T15:26:54.342Z",
       "lastVerifiedAt": "2026-12-04T11:53:46.058Z",
       "contentHash": "fe3794c1506c01c8",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -82231,7 +82231,7 @@
       "updatedAt": "2026-12-03T15:26:54.342Z",
       "lastVerifiedAt": "2026-12-03T22:36:52.336Z",
       "contentHash": "4341426989fdaba4",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -82348,7 +82348,7 @@
       "updatedAt": "2026-12-03T15:26:54.342Z",
       "lastVerifiedAt": "2026-12-03T22:36:52.336Z",
       "contentHash": "3144c151172201de",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 30,
@@ -82463,7 +82463,7 @@
       "updatedAt": "2026-12-03T15:26:54.342Z",
       "lastVerifiedAt": "2026-12-03T15:26:54.342Z",
       "contentHash": "8821f41c3cdc9585",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 45,
@@ -83049,7 +83049,7 @@
       "updatedAt": "2026-12-03T22:36:10.488Z",
       "lastVerifiedAt": "2026-12-07T04:56:54.565Z",
       "contentHash": "aeab50546c1e025f",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 28,
@@ -83517,7 +83517,7 @@
       "updatedAt": "2026-12-04T21:17:19.408Z",
       "lastVerifiedAt": "2026-12-07T04:56:54.565Z",
       "contentHash": "dc71633e88c0920d",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -83636,7 +83636,7 @@
       "updatedAt": "2026-12-04T21:17:19.408Z",
       "lastVerifiedAt": "2026-12-07T04:56:54.565Z",
       "contentHash": "693a809d98cac778",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 44,
@@ -83754,7 +83754,7 @@
       "updatedAt": "2026-12-04T21:17:19.408Z",
       "lastVerifiedAt": "2026-12-07T04:56:54.565Z",
       "contentHash": "f3e43a9305b5f1fe",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 30,
@@ -84697,7 +84697,7 @@
       "updatedAt": "2026-12-08T02:43:11.624Z",
       "lastVerifiedAt": "2026-12-08T23:52:44.646Z",
       "contentHash": "0464bc9a9f41eb6b",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 46,
@@ -84816,7 +84816,7 @@
       "updatedAt": "2026-12-08T02:43:11.624Z",
       "lastVerifiedAt": "2026-12-08T02:43:11.624Z",
       "contentHash": "c9745deee48795a1",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 47,
@@ -84933,7 +84933,7 @@
       "updatedAt": "2026-12-08T02:43:11.624Z",
       "lastVerifiedAt": "2026-12-08T02:43:11.624Z",
       "contentHash": "ef89d489d1f2116e",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 30,
@@ -85048,7 +85048,7 @@
       "updatedAt": "2026-12-08T02:43:11.624Z",
       "lastVerifiedAt": "2026-12-08T02:43:11.624Z",
       "contentHash": "284b555b97c85aa8",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 31,
@@ -85163,7 +85163,7 @@
       "updatedAt": "2026-12-08T08:52:21.611Z",
       "lastVerifiedAt": "2026-12-09T08:19:20.699Z",
       "contentHash": "2a76a21467d7c22d",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 36,
@@ -85277,7 +85277,7 @@
       "updatedAt": "2026-12-08T08:52:21.611Z",
       "lastVerifiedAt": "2026-12-09T08:19:20.699Z",
       "contentHash": "fe232fe2f15f50d3",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 30,
@@ -85392,7 +85392,7 @@
       "updatedAt": "2026-12-08T08:52:21.611Z",
       "lastVerifiedAt": "2026-12-09T08:19:20.699Z",
       "contentHash": "b1914cba98fc7af3",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -85509,7 +85509,7 @@
       "updatedAt": "2026-12-08T08:52:21.611Z",
       "lastVerifiedAt": "2026-12-08T23:52:44.646Z",
       "contentHash": "4e9a4175e87fbefe",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 43,
@@ -85628,7 +85628,7 @@
       "updatedAt": "2026-12-09T08:18:33.387Z",
       "lastVerifiedAt": "2026-12-10T03:51:57.339Z",
       "contentHash": "327ea38245d3bb63",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": true,
       "match": {
         "score": 50,
@@ -85745,7 +85745,7 @@
       "updatedAt": "2026-12-09T08:18:33.387Z",
       "lastVerifiedAt": "2026-12-10T03:51:57.339Z",
       "contentHash": "65101c9faddb3af6",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -85862,7 +85862,7 @@
       "updatedAt": "2026-12-09T08:18:33.387Z",
       "lastVerifiedAt": "2026-12-09T08:18:33.387Z",
       "contentHash": "8c492a0004314789",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 41,
@@ -85978,7 +85978,7 @@
       "updatedAt": "2026-12-09T08:18:33.387Z",
       "lastVerifiedAt": "2026-12-09T08:18:33.387Z",
       "contentHash": "6ba65216fc8e2419",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -86213,7 +86213,7 @@
       "updatedAt": "2026-12-10T03:51:10.913Z",
       "lastVerifiedAt": "2026-12-10T11:52:32.311Z",
       "contentHash": "f90b25de23408a55",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -86330,7 +86330,7 @@
       "updatedAt": "2026-12-10T03:51:10.913Z",
       "lastVerifiedAt": "2026-12-10T11:52:32.311Z",
       "contentHash": "031cfa4dd35dbf54",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 39,
@@ -86448,7 +86448,7 @@
       "updatedAt": "2026-12-10T03:51:10.913Z",
       "lastVerifiedAt": "2026-12-10T11:52:32.311Z",
       "contentHash": "d1f5dfe24406af23",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 47,
@@ -86565,7 +86565,7 @@
       "updatedAt": "2026-12-10T11:51:31.181Z",
       "lastVerifiedAt": "2026-12-10T11:51:31.181Z",
       "contentHash": "397aeb47f67f59a2",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -86682,7 +86682,7 @@
       "updatedAt": "2026-12-10T11:51:31.181Z",
       "lastVerifiedAt": "2026-12-10T11:51:31.181Z",
       "contentHash": "b4112b6e7d37a57b",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -86799,7 +86799,7 @@
       "updatedAt": "2026-12-10T11:51:31.181Z",
       "lastVerifiedAt": "2026-12-10T11:51:31.181Z",
       "contentHash": "c7bf228480c611d5",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -87151,7 +87151,7 @@
       "updatedAt": "2026-12-11T06:18:40.495Z",
       "lastVerifiedAt": "2026-12-14T11:19:51.950Z",
       "contentHash": "a034793d96b8f328",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -87268,7 +87268,7 @@
       "updatedAt": "2026-12-11T06:18:40.495Z",
       "lastVerifiedAt": "2026-12-14T11:19:51.950Z",
       "contentHash": "c986142f98b8829c",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 57,
@@ -87384,7 +87384,7 @@
       "updatedAt": "2026-12-11T06:18:40.495Z",
       "lastVerifiedAt": "2026-12-12T06:17:32.116Z",
       "contentHash": "c65cfed6997d6eeb",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 43,
@@ -88209,7 +88209,7 @@
       "updatedAt": "2026-12-12T12:45:10.102Z",
       "lastVerifiedAt": "2026-12-14T11:19:51.949Z",
       "contentHash": "be5c671546791866",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 30,
@@ -88324,7 +88324,7 @@
       "updatedAt": "2026-12-12T12:45:10.102Z",
       "lastVerifiedAt": "2026-12-14T11:19:51.949Z",
       "contentHash": "1b011167ea95244a",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -88441,7 +88441,7 @@
       "updatedAt": "2026-12-12T12:45:10.102Z",
       "lastVerifiedAt": "2026-12-14T11:19:51.949Z",
       "contentHash": "74333e6cef972c25",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 30,
@@ -88673,7 +88673,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-15T10:27:01.759Z",
       "updatedAt": "2026-12-15T10:27:01.759Z",
-      "lastVerifiedAt": "2026-12-18T02:59:03.562Z",
+      "lastVerifiedAt": "2026-12-18T17:58:13.552Z",
       "contentHash": "06b112c4620dee89",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -88795,7 +88795,7 @@
       "updatedAt": "2026-12-15T10:27:01.759Z",
       "lastVerifiedAt": "2026-12-15T17:22:48.617Z",
       "contentHash": "89d27c75b4c130a0",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": true,
       "match": {
         "score": 51,
@@ -88912,7 +88912,7 @@
       "updatedAt": "2026-12-15T10:27:01.759Z",
       "lastVerifiedAt": "2026-12-15T17:22:48.620Z",
       "contentHash": "35ca7a6b8fd86478",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 41,
@@ -89030,7 +89030,7 @@
       "updatedAt": "2026-12-15T10:27:01.759Z",
       "lastVerifiedAt": "2026-12-15T17:22:48.620Z",
       "contentHash": "d77999c23d8ae39f",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 31,
@@ -89148,7 +89148,7 @@
       "updatedAt": "2026-12-15T10:27:01.759Z",
       "lastVerifiedAt": "2026-12-15T17:22:48.620Z",
       "contentHash": "b8cb0c8bcf60d73c",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 31,
@@ -89266,7 +89266,7 @@
       "updatedAt": "2026-12-15T10:27:01.759Z",
       "lastVerifiedAt": "2026-12-15T10:27:01.759Z",
       "contentHash": "c8e9875bee440b8a",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -89383,7 +89383,7 @@
       "updatedAt": "2026-12-15T17:21:57.595Z",
       "lastVerifiedAt": "2026-12-17T03:45:47.199Z",
       "contentHash": "01e7aedefb6fe341",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 28,
@@ -89499,7 +89499,7 @@
       "updatedAt": "2026-12-16T06:14:19.607Z",
       "lastVerifiedAt": "2026-12-17T03:45:47.199Z",
       "contentHash": "136ada862b0248ab",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 30,
@@ -89614,7 +89614,7 @@
       "updatedAt": "2026-12-16T06:14:19.607Z",
       "lastVerifiedAt": "2026-12-17T03:45:47.199Z",
       "contentHash": "8e8db4e4b61abe37",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -89731,7 +89731,7 @@
       "updatedAt": "2026-12-16T06:14:19.607Z",
       "lastVerifiedAt": "2026-12-17T03:45:47.199Z",
       "contentHash": "491deaf860608b0b",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 31,
@@ -89846,7 +89846,7 @@
       "updatedAt": "2026-12-16T06:14:19.607Z",
       "lastVerifiedAt": "2026-12-17T03:45:47.199Z",
       "contentHash": "fa8aa1546dd447bf",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -89963,7 +89963,7 @@
       "updatedAt": "2026-12-16T06:14:19.607Z",
       "lastVerifiedAt": "2026-12-17T03:45:47.199Z",
       "contentHash": "23ee29dfa25f70a2",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -90078,7 +90078,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-16T21:28:58.710Z",
       "updatedAt": "2026-12-16T21:28:58.710Z",
-      "lastVerifiedAt": "2026-12-18T02:59:03.560Z",
+      "lastVerifiedAt": "2026-12-18T17:58:13.552Z",
       "contentHash": "830b1cdc3aeeb81f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -90195,7 +90195,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-17T18:09:22.594Z",
       "updatedAt": "2026-12-17T18:09:22.594Z",
-      "lastVerifiedAt": "2026-12-18T02:59:03.560Z",
+      "lastVerifiedAt": "2026-12-18T17:58:13.551Z",
       "contentHash": "b1ebf08cb4297e9b",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -90317,7 +90317,7 @@
       "updatedAt": "2026-12-17T18:09:22.594Z",
       "lastVerifiedAt": "2026-12-18T02:59:06.757Z",
       "contentHash": "9f25b0f6214f34c5",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 44,
@@ -90435,7 +90435,7 @@
       "updatedAt": "2026-12-17T18:09:22.594Z",
       "lastVerifiedAt": "2026-12-18T02:59:06.758Z",
       "contentHash": "a399b6a01b84a369",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 31,
@@ -90550,7 +90550,7 @@
       "updatedAt": "2026-12-17T18:09:22.594Z",
       "lastVerifiedAt": "2026-12-18T02:59:06.758Z",
       "contentHash": "2f183fd646736d81",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 51,
@@ -90667,7 +90667,7 @@
       "updatedAt": "2026-12-17T18:09:22.594Z",
       "lastVerifiedAt": "2026-12-18T02:59:06.758Z",
       "contentHash": "04e4a04cd4d47545",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 33,
@@ -90784,7 +90784,7 @@
       "updatedAt": "2026-12-17T18:09:22.594Z",
       "lastVerifiedAt": "2026-12-18T02:59:06.759Z",
       "contentHash": "0efe5d0e9f43f585",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -90862,6 +90862,125 @@
           "Funding details could not be verified from the source",
           "Academic requirement not stated — check the programme page",
           "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_c688abde16598349",
+      "title": "The Cassava Technologies/AISCA Africa AiPreneur Prize 2027 for African AI Entrepreneurs (US$330,000 cash prize)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [
+        "ai"
+      ],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-22",
+        "rawText": "Application Deadline: 22 January 2027 Applications are now open for the 2027 Cassava Technologies/AISCA Africa AiPreneur Prize.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: 22 January 2027 Applications are now open for the 2027 Cassava Technologies/AISCA Africa AiPreneur Prize. The Africa AiPreneur Prize is a flagship annual competition powered by Cassava Technologies… The post The Cassava Technologies/AISCA Africa AiPreneur Prize 2027 for African AI Entrepreneurs (US$330,000 cash prize) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-18T17:56:53.244Z",
+      "updatedAt": "2026-12-18T17:56:53.244Z",
+      "lastVerifiedAt": "2026-12-18T17:56:53.244Z",
+      "contentHash": "9bdff38c6415aa1b",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 46,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 12.8,
+            "reason": "Matches one of your priority fields"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 3,
+            "reason": "Related to your technical direction"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches one of your priority fields",
+          "Africa is one of your preferred destinations"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
           "Some details need manual review"
         ]
       }

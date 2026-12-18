@@ -30,8 +30,8 @@
         "foreign"
       ],
       "notes": "Official Ghanaian government scholarship body (scholarships.gov.gh). Ghana-specific by definition.",
-      "lastChecked": "2026-12-18T02:58:25.792Z",
-      "lastSuccess": "2026-12-18T02:58:28.254Z",
+      "lastChecked": "2026-12-18T17:56:53.271Z",
+      "lastSuccess": "2026-12-18T17:56:55.675Z",
       "failureCount": 0,
       "robotsStatus": "allowed"
     },
@@ -61,8 +61,8 @@
         ]
       },
       "notes": "Ghana-specific page. Requires 2 years (2,800 hours) work experience.",
-      "lastChecked": "2026-12-18T02:58:28.262Z",
-      "lastSuccess": "2026-12-18T02:58:32.804Z",
+      "lastChecked": "2026-12-18T17:56:55.680Z",
+      "lastSuccess": "2026-12-18T17:57:07.496Z",
       "failureCount": 0,
       "robotsStatus": "allowed"
     },
@@ -92,9 +92,9 @@
         ]
       },
       "notes": "Official DAAD scholarship-database entry for EPOS (English). Typically requires ~2 years professional experience; degrees \"far above average\" — extract exact wording per course.",
-      "lastChecked": "2026-12-18T02:58:32.805Z",
+      "lastChecked": "2026-12-18T17:57:07.497Z",
       "lastSuccess": "2026-12-17T18:09:35.327Z",
-      "failureCount": 1,
+      "failureCount": 2,
       "robotsStatus": "unknown"
     },
     {
@@ -127,8 +127,8 @@
         ]
       },
       "notes": "Each consortium sets its own academic entry requirements — many accept a good second-class degree. Apply directly to programmes in the EMJM catalogue.",
-      "lastChecked": "2026-12-18T02:58:35.210Z",
-      "lastSuccess": "2026-12-18T02:58:37.415Z",
+      "lastChecked": "2026-12-18T17:57:28.450Z",
+      "lastSuccess": "2026-12-18T17:57:30.602Z",
       "failureCount": 0,
       "robotsStatus": "allowed"
     },
@@ -158,8 +158,8 @@
         ]
       },
       "notes": "Usually requires at least an upper second (2:1); extract exact wording each cycle — some development themes have flexibility.",
-      "lastChecked": "2026-12-18T02:58:37.420Z",
-      "lastSuccess": "2026-12-18T02:58:39.476Z",
+      "lastChecked": "2026-12-18T17:57:30.605Z",
+      "lastSuccess": "2026-12-18T17:57:32.638Z",
       "failureCount": 0,
       "robotsStatus": "allowed"
     },
@@ -187,8 +187,8 @@
         ]
       },
       "notes": null,
-      "lastChecked": "2026-12-18T02:58:39.482Z",
-      "lastSuccess": "2026-12-18T02:58:41.715Z",
+      "lastChecked": "2026-12-18T17:57:32.642Z",
+      "lastSuccess": "2026-12-18T17:57:35.273Z",
       "failureCount": 0,
       "robotsStatus": "allowed"
     },
@@ -217,8 +217,8 @@
         ]
       },
       "notes": "Official Australia Awards Africa programme site. Verify Ghana inclusion in the current intake each cycle — never assume.",
-      "lastChecked": "2026-12-18T02:58:41.720Z",
-      "lastSuccess": "2026-12-18T02:58:45.058Z",
+      "lastChecked": "2026-12-18T17:57:35.276Z",
+      "lastSuccess": "2026-12-18T17:57:38.501Z",
       "failureCount": 0,
       "robotsStatus": "allowed"
     },
@@ -247,8 +247,8 @@
         ]
       },
       "notes": "Embassy track for Ghana usually opens around April–May each year.",
-      "lastChecked": "2026-12-18T02:58:45.059Z",
-      "lastSuccess": "2026-12-18T02:58:47.687Z",
+      "lastChecked": "2026-12-18T17:57:38.501Z",
+      "lastSuccess": "2026-12-18T17:57:40.668Z",
       "failureCount": 0,
       "robotsStatus": "unknown"
     },
@@ -277,10 +277,10 @@
         ]
       },
       "notes": "Official Study in Korea portal; GKS notices under K-Scholarship > GKS Notice. GKS typically requires CGPA >= 80% of the scale — extract exact wording; verify against KNUST conversion.",
-      "lastChecked": "2026-12-18T02:58:47.688Z",
+      "lastChecked": "2026-12-18T17:57:40.668Z",
       "lastSuccess": "2026-12-18T02:58:51.777Z",
-      "failureCount": 0,
-      "robotsStatus": "allowed"
+      "failureCount": 1,
+      "robotsStatus": "unknown"
     },
     {
       "id": "csc-china",
@@ -306,9 +306,9 @@
         ]
       },
       "notes": "campuschina.org intermittently blocks automated requests (HTTP 412). Failures are recorded and skipped; the Ghana Scholarships Authority bilateral track also covers CSC awards.",
-      "lastChecked": "2026-12-18T02:58:51.778Z",
+      "lastChecked": "2026-12-18T17:58:01.652Z",
       "lastSuccess": "2026-12-13T04:59:22.548Z",
-      "failureCount": 11,
+      "failureCount": 12,
       "robotsStatus": "unknown"
     },
     {
@@ -336,8 +336,8 @@
         ]
       },
       "notes": "Application is per partner university (e.g., KNUST, Ashesi, EPFL, McGill, Edinburgh).",
-      "lastChecked": "2026-12-18T02:58:54.768Z",
-      "lastSuccess": "2026-12-18T02:58:56.820Z",
+      "lastChecked": "2026-12-18T17:58:04.444Z",
+      "lastSuccess": "2026-12-18T17:58:06.553Z",
       "failureCount": 0,
       "robotsStatus": "allowed"
     },
@@ -372,8 +372,8 @@
         "grant"
       ],
       "notes": "Clean-air philanthropy active in Accra. List parser scans news for open calls.",
-      "lastChecked": "2026-12-18T02:58:56.822Z",
-      "lastSuccess": "2026-12-18T02:58:59.009Z",
+      "lastChecked": "2026-12-18T17:58:06.555Z",
+      "lastSuccess": "2026-12-18T17:58:09.222Z",
       "failureCount": 0,
       "robotsStatus": "allowed"
     },
@@ -400,9 +400,9 @@
         ]
       },
       "notes": "UN Environment Programme engagement page; scanned for open programmes.",
-      "lastChecked": "2026-12-18T02:58:59.009Z",
+      "lastChecked": "2026-12-18T17:58:09.222Z",
       "lastSuccess": "2026-10-14T02:27:59.581Z",
-      "failureCount": 129,
+      "failureCount": 130,
       "robotsStatus": "allowed"
     },
     {
@@ -429,8 +429,8 @@
         "tech"
       ],
       "notes": "Reputable aggregator for African opportunities. Every item still links to and is verified against its own page; used for discovery, not as ground truth.",
-      "lastChecked": "2026-12-18T02:59:01.217Z",
-      "lastSuccess": "2026-12-18T02:59:03.559Z",
+      "lastChecked": "2026-12-18T17:58:11.243Z",
+      "lastSuccess": "2026-12-18T17:58:13.548Z",
       "failureCount": 0,
       "robotsStatus": "allowed"
     },
@@ -459,9 +459,9 @@
         "tech"
       ],
       "notes": "Reputable global opportunity aggregator used for discovery only.",
-      "lastChecked": "2026-12-18T02:59:03.562Z",
+      "lastChecked": "2026-12-18T17:58:13.552Z",
       "lastSuccess": "2026-12-18T02:59:06.754Z",
-      "failureCount": 0,
+      "failureCount": 1,
       "robotsStatus": "allowed"
     },
     {
