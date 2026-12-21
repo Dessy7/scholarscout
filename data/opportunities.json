@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:56:16.062Z",
+  "generatedAt": "2026-12-21T21:24:05.214Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -20,8 +20,8 @@
       "nationalityRequirement": "Ghana Scholarships Authority — Foreign Scholarships for Ghanaian Students Official Ghana Scholarships Authority portal for government-funded local and foreign scholarships, application guidance, public notices, and scholar support.",
       "ghanaEligibility": "ghana_eligible",
       "deadline": {
-        "date": "2026-10-28",
-        "rawText": "Deadline: Oct 28, 2026",
+        "date": "2027-01-16",
+        "rawText": "Deadline: Jan 16, 2027",
         "timezone": null
       },
       "startDate": null,
@@ -33,14 +33,14 @@
       "sourceId": "ghana-scholarships-authority",
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
-      "updatedAt": "2026-09-28T19:55:34.733Z",
-      "lastVerifiedAt": "2026-12-21T02:55:37.497Z",
-      "contentHash": "1fcc997079132c15",
+      "updatedAt": "2026-12-21T21:23:21.984Z",
+      "lastVerifiedAt": "2026-12-21T21:23:21.984Z",
+      "contentHash": "ea6d6affd134ec5e",
       "verificationStatus": "verified",
       "environmental": false,
       "match": {
-        "score": 53,
-        "tier": "fair",
+        "score": 58,
+        "tier": "good",
         "breakdown": [
           {
             "key": "nationality",
@@ -88,8 +88,8 @@
             "key": "deadline",
             "label": "Deadline urgency",
             "weight": 5,
-            "earned": 0,
-            "reason": "Deadline has passed"
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
           },
           {
             "key": "type",
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-21T02:55:43.066Z",
+      "lastVerifiedAt": "2026-12-21T21:23:29.414Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -390,7 +390,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-21T02:55:47.957Z",
+      "lastVerifiedAt": "2026-12-21T21:23:34.896Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -509,7 +509,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-21T02:55:50.022Z",
+      "lastVerifiedAt": "2026-12-21T21:23:37.399Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -627,7 +627,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-11T12:35:28.774Z",
-      "lastVerifiedAt": "2026-12-21T02:55:52.310Z",
+      "lastVerifiedAt": "2026-12-21T21:23:40.516Z",
       "contentHash": "44d1be19d26917da",
       "verificationStatus": "verified",
       "environmental": false,
@@ -744,7 +744,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-21T02:55:55.544Z",
+      "lastVerifiedAt": "2026-12-21T21:23:44.063Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -863,7 +863,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-21T02:55:57.693Z",
+      "lastVerifiedAt": "2026-12-21T21:23:46.541Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -983,7 +983,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-12-21T02:56:01.180Z",
+      "lastVerifiedAt": "2026-12-21T21:23:50.087Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1101,7 +1101,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-21T02:56:05.719Z",
+      "lastVerifiedAt": "2026-12-21T21:23:55.071Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -88673,7 +88673,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-15T10:27:01.759Z",
       "updatedAt": "2026-12-15T10:27:01.759Z",
-      "lastVerifiedAt": "2026-12-21T02:56:12.861Z",
+      "lastVerifiedAt": "2026-12-21T21:24:02.912Z",
       "contentHash": "06b112c4620dee89",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -90078,7 +90078,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-16T21:28:58.710Z",
       "updatedAt": "2026-12-16T21:28:58.710Z",
-      "lastVerifiedAt": "2026-12-21T02:56:12.861Z",
+      "lastVerifiedAt": "2026-12-21T21:24:02.911Z",
       "contentHash": "830b1cdc3aeeb81f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -90195,7 +90195,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-17T18:09:22.594Z",
       "updatedAt": "2026-12-17T18:09:22.594Z",
-      "lastVerifiedAt": "2026-12-21T02:56:12.861Z",
+      "lastVerifiedAt": "2026-12-21T21:24:02.911Z",
       "contentHash": "b1ebf08cb4297e9b",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -90900,7 +90900,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-18T17:56:53.244Z",
       "updatedAt": "2026-12-18T17:56:53.244Z",
-      "lastVerifiedAt": "2026-12-21T02:56:12.860Z",
+      "lastVerifiedAt": "2026-12-21T21:24:02.910Z",
       "contentHash": "9bdff38c6415aa1b",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -91603,7 +91603,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-20T17:34:08.749Z",
       "updatedAt": "2026-12-20T17:34:08.749Z",
-      "lastVerifiedAt": "2026-12-21T02:56:16.058Z",
+      "lastVerifiedAt": "2026-12-21T21:24:05.213Z",
       "contentHash": "f7d1ecf3a7c22f40",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -91805,9 +91805,489 @@
           "Some details need manual review"
         ]
       }
+    },
+    {
+      "id": "opp_7da84b1ad6b9a139",
+      "title": "Thriving Girls Fellowship Program 2027 ($5,000 grant)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-11",
+        "rawText": "Deadline: January 11, 2027 Applications are open for the Thriving Girls Fellowship Program 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 11, 2027 Applications are open for the Thriving Girls Fellowship Program 2027. The Thriving Girls Fellowship program was established to support knowledge generation around critical themes identified by the AMPLIFY Girls Network through its collective experience of working with adolescent girls across Africa. Reaching over 350,000+ adolescent girls annually, the network has accumulated [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-21T21:23:21.984Z",
+      "updatedAt": "2026-12-21T21:23:21.984Z",
+      "lastVerifiedAt": "2026-12-21T21:23:21.984Z",
+      "contentHash": "72d9cbb7b73f0d4a",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 34,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_ac812a8becc873a4",
+      "title": "Public AI Policy Fellowship 2027 (up to $1,000)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [
+        "ai"
+      ],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-15",
+        "rawText": "Deadline: January 15, 2027 Applications are open for the Public AI Policy Fellowship 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 15, 2027 Applications are open for the Public AI Policy Fellowship 2027. Public AI has a lot of builders and not many people translating what they need into policy. The Public AI Policy Fellowship is a 2027 pilot for a small cohort of policy fellows who do that work: map where policy is [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-21T21:23:21.984Z",
+      "updatedAt": "2026-12-21T21:23:21.984Z",
+      "lastVerifiedAt": "2026-12-21T21:23:21.984Z",
+      "contentHash": "c20a722de4630578",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 47,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 12.8,
+            "reason": "Matches one of your priority fields"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 3,
+            "reason": "Related to your technical direction"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches one of your priority fields",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_57bda7310faa6b2c",
+      "title": "Columbia SPS CUNY Fellowship 2027 (Funded)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-07",
+        "rawText": "Deadline: January 7, 2027 Applications are open for the Columbia SPS CUNY Fellowship 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 7, 2027 Applications are open for the Columbia SPS CUNY Fellowship 2027. Building on the success of the Columbia HBCU Fellowship, this program at SPS aims to provide high-achieving recent CUNY graduates access to Columbia’s vast academic, professional, and community resources. The Columbia CUNY Fellowship Program was created to prepare talented, high-performing CUNY graduates [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/21/columbia-sps-cuny-fellowship-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/21/columbia-sps-cuny-fellowship-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/21/columbia-sps-cuny-fellowship-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-21T21:23:21.984Z",
+      "updatedAt": "2026-12-21T21:23:21.984Z",
+      "lastVerifiedAt": "2026-12-21T21:23:21.984Z",
+      "contentHash": "0ef30c2cf2cc98b9",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 34,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_994b11b8ffdf1213",
+      "title": "Rosalynn Carter Fellowships for Mental Health Journalism 2027-2028 ($10,000 stipend)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-03-01",
+        "rawText": "Deadline: March 1, 2027 Applications are open for the Rosalynn Carter Fellowships for Mental Health Journalism 2027-2028.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: March 1, 2027 Applications are open for the Rosalynn Carter Fellowships for Mental Health Journalism 2027-2028. Founded in 1996, the highly-competitive Rosalynn Carter Fellowships for Mental Health Journalism awards year-long, non-residential fellowships to journalists from the United States, Ireland, Qatar, and the United Arab Emirates to report on a mental health topic of their [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/21/rosalynn-carter-fellowships-for-mental-health-journalism-2027-2028/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/21/rosalynn-carter-fellowships-for-mental-health-journalism-2027-2028/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/21/rosalynn-carter-fellowships-for-mental-health-journalism-2027-2028",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-21T21:23:21.984Z",
+      "updatedAt": "2026-12-21T21:23:21.984Z",
+      "lastVerifiedAt": "2026-12-21T21:23:21.984Z",
+      "contentHash": "533bd9de204fe379",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 30,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
     }
   ],
   "changes": [
+    {
+      "opportunityId": "opp_67c03977ff0eafbe",
+      "changedAt": "2026-12-21T21:23:24.552Z",
+      "runId": "run_1797888201984",
+      "changedFields": [
+        {
+          "field": "deadline",
+          "from": "2026-10-28",
+          "to": "2027-01-16"
+        }
+      ]
+    },
     {
       "opportunityId": "opp_4641d158050a9423",
       "changedAt": "2026-12-08T23:52:19.298Z",
