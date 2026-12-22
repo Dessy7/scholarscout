@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:24:05.214Z",
+  "generatedAt": "2026-12-22T04:40:52.638Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-21T21:23:21.984Z",
-      "lastVerifiedAt": "2026-12-21T21:23:21.984Z",
+      "lastVerifiedAt": "2026-12-22T04:40:13.639Z",
       "contentHash": "ea6d6affd134ec5e",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-21T21:23:29.414Z",
+      "lastVerifiedAt": "2026-12-22T04:40:20.190Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -246,19 +246,21 @@
       "country": "Germany",
       "city": null,
       "region": "europe",
-      "fields": [],
+      "fields": [
+        "information_technology"
+      ],
       "level": "masters",
       "type": "masters_scholarship",
       "fundingType": "unknown",
       "fundingDetails": null,
-      "eligibilityText": "Ghana",
+      "eligibilityText": null,
       "academicRequirement": null,
       "academicFit": "unknown",
-      "nationalityRequirement": "Ghana",
-      "ghanaEligibility": "ghana_eligible",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
       "deadline": {
         "date": null,
-        "rawText": "Individual scholarships exclusively for Postgraduate courses in Germany that are listed on the List of all Postgraduate courses with application deadlines 2027/2028.",
+        "rawText": null,
         "timezone": null
       },
       "startDate": null,
@@ -270,21 +272,21 @@
       "sourceId": "daad-epos",
       "sourceName": "DAAD — Development-Related Postgraduate Courses (EPOS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
-      "updatedAt": "2026-10-22T17:46:48.909Z",
-      "lastVerifiedAt": "2026-12-17T18:09:35.329Z",
-      "contentHash": "59e2c2b8ce422569",
-      "verificationStatus": "source_unavailable",
+      "updatedAt": "2026-12-22T04:40:11.180Z",
+      "lastVerifiedAt": "2026-12-22T04:40:11.180Z",
+      "contentHash": "46eac17016e6f8cd",
+      "verificationStatus": "needs_review",
       "environmental": false,
       "match": {
-        "score": 55,
-        "tier": "good",
+        "score": 46,
+        "tier": "fair",
         "breakdown": [
           {
             "key": "nationality",
             "label": "Nationality eligibility",
             "weight": 20,
-            "earned": 20,
-            "reason": "Ghanaian applicants explicitly eligible"
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
           },
           {
             "key": "funding",
@@ -304,15 +306,15 @@
             "key": "field",
             "label": "Field relevance",
             "weight": 15,
-            "earned": 10.5,
-            "reason": "Open to all fields of study (your field qualifies)"
+            "earned": 12.8,
+            "reason": "Matches one of your priority fields"
           },
           {
             "key": "career",
             "label": "Career & interest fit",
             "weight": 10,
-            "earned": 0,
-            "reason": "Limited career-interest signal"
+            "earned": 3,
+            "reason": "Related to your technical direction"
           },
           {
             "key": "geography",
@@ -344,12 +346,12 @@
           }
         ],
         "reasons": [
-          "Ghanaian applicants explicitly eligible",
-          "Open to all fields of study (your field qualifies)",
+          "Matches one of your priority fields",
           "Europe is one of your preferred destinations",
           "Matches your target opportunity types"
         ],
         "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
           "Funding details could not be verified from the source",
           "Academic requirement not stated — check the programme page",
           "Deadline could not be verified",
@@ -390,7 +392,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-21T21:23:34.896Z",
+      "lastVerifiedAt": "2026-12-22T04:40:24.761Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -509,7 +511,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-21T21:23:37.399Z",
+      "lastVerifiedAt": "2026-12-22T04:40:26.806Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -627,7 +629,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-11T12:35:28.774Z",
-      "lastVerifiedAt": "2026-12-21T21:23:40.516Z",
+      "lastVerifiedAt": "2026-12-22T04:40:29.363Z",
       "contentHash": "44d1be19d26917da",
       "verificationStatus": "verified",
       "environmental": false,
@@ -744,7 +746,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-21T21:23:44.063Z",
+      "lastVerifiedAt": "2026-12-22T04:40:32.485Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -863,7 +865,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-21T21:23:46.541Z",
+      "lastVerifiedAt": "2026-12-22T04:40:34.802Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -983,7 +985,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-12-21T21:23:50.087Z",
+      "lastVerifiedAt": "2026-12-22T04:40:38.805Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1101,7 +1103,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-21T21:23:55.071Z",
+      "lastVerifiedAt": "2026-12-22T04:40:43.562Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -90195,7 +90197,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-17T18:09:22.594Z",
       "updatedAt": "2026-12-17T18:09:22.594Z",
-      "lastVerifiedAt": "2026-12-21T21:24:02.911Z",
+      "lastVerifiedAt": "2026-12-22T04:40:50.400Z",
       "contentHash": "b1ebf08cb4297e9b",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -90900,7 +90902,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-18T17:56:53.244Z",
       "updatedAt": "2026-12-18T17:56:53.244Z",
-      "lastVerifiedAt": "2026-12-21T21:24:02.910Z",
+      "lastVerifiedAt": "2026-12-22T04:40:50.399Z",
       "contentHash": "9bdff38c6415aa1b",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -91603,7 +91605,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-20T17:34:08.749Z",
       "updatedAt": "2026-12-20T17:34:08.749Z",
-      "lastVerifiedAt": "2026-12-21T21:24:05.213Z",
+      "lastVerifiedAt": "2026-12-22T04:40:52.637Z",
       "contentHash": "f7d1ecf3a7c22f40",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -91839,7 +91841,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-21T21:23:21.984Z",
       "updatedAt": "2026-12-21T21:23:21.984Z",
-      "lastVerifiedAt": "2026-12-21T21:23:21.984Z",
+      "lastVerifiedAt": "2026-12-22T04:40:52.636Z",
       "contentHash": "72d9cbb7b73f0d4a",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -91958,7 +91960,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-21T21:23:21.984Z",
       "updatedAt": "2026-12-21T21:23:21.984Z",
-      "lastVerifiedAt": "2026-12-21T21:23:21.984Z",
+      "lastVerifiedAt": "2026-12-22T04:40:52.636Z",
       "contentHash": "c20a722de4630578",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -92075,7 +92077,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-21T21:23:21.984Z",
       "updatedAt": "2026-12-21T21:23:21.984Z",
-      "lastVerifiedAt": "2026-12-21T21:23:21.984Z",
+      "lastVerifiedAt": "2026-12-22T04:40:52.636Z",
       "contentHash": "0ef30c2cf2cc98b9",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -92192,7 +92194,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-21T21:23:21.984Z",
       "updatedAt": "2026-12-21T21:23:21.984Z",
-      "lastVerifiedAt": "2026-12-21T21:23:21.984Z",
+      "lastVerifiedAt": "2026-12-22T04:40:52.637Z",
       "contentHash": "533bd9de204fe379",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -92273,9 +92275,375 @@
           "Some details need manual review"
         ]
       }
+    },
+    {
+      "id": "opp_4459cd70a82c76ff",
+      "title": "The UNIDIR Women in AI Bootcamp 2027: Nairobi edition for women diplomats and government representatives.",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [
+        "ai"
+      ],
+      "level": "non_degree",
+      "type": "bootcamp",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-20",
+        "rawText": "Application Deadline: 20 January, 2027 Applications are now open for the 2027 UNIDIR Women in AI Bootcamp.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: 20 January, 2027 Applications are now open for the 2027 UNIDIR Women in AI Bootcamp. UNIDIR and the Ministry of Defence of Kenya are pleased to announce a… The post The UNIDIR Women in AI Bootcamp 2027: Nairobi edition for women diplomats and government representatives. appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-unidir-women-in-ai-bootcamp-2027/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-unidir-women-in-ai-bootcamp-2027/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-unidir-women-in-ai-bootcamp-2027",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-22T04:40:11.180Z",
+      "updatedAt": "2026-12-22T04:40:11.180Z",
+      "lastVerifiedAt": "2026-12-22T04:40:11.180Z",
+      "contentHash": "715e56e9adc0edae",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 49,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 12.8,
+            "reason": "Matches one of your priority fields"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 3,
+            "reason": "Related to your technical direction"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches one of your priority fields",
+          "Africa is one of your preferred destinations",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_1dc4982e698183e1",
+      "title": "The IOM/CMARN-NAMAN Africa Climate Mobility Academy 2027 for Early-Career African Researchers (Moshi, Tanzania)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-02",
+        "rawText": "Application Deadline: January 2, 2027, at 6 PM.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: January 2, 2027, at 6 PM. Applications are now open for the 2027 IOM/CMARN-NAMAN Africa Climate Mobility Academy. Applications are now open for the 2027 Africa Climate Mobility… The post The IOM/CMARN-NAMAN Africa Climate Mobility Academy 2027 for Early-Career African Researchers (Moshi, Tanzania) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-iom-cmarn-naman-africa-climate-mobility-academy-2027-for-early-career-african-researchers-moshi-tanzania/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-iom-cmarn-naman-africa-climate-mobility-academy-2027-for-early-career-african-researchers-moshi-tanzania/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-iom-cmarn-naman-africa-climate-mobility-academy-2027-for-early-career-african-researchers-moshi-tanzania",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-22T04:40:11.180Z",
+      "updatedAt": "2026-12-22T04:40:11.180Z",
+      "lastVerifiedAt": "2026-12-22T04:40:11.180Z",
+      "contentHash": "83e279e72215a6f2",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 37,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 3.5,
+            "reason": "Aligned with your career interests"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Africa is one of your preferred destinations"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_c292517c30ddd8f3",
+      "title": "The Africa Centre for Energy Policy (ACEP) Next Generation Resource Governance Leaders Program Cohort 12 for young Africans (Fully Funded to Accra)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "fully_funded",
+      "fundingDetails": "Fully Funded",
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-18",
+        "rawText": "Application Deadline: 18 January 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: 18 January 2027. Applications are now open for the Africa Centre for Energy Policy (ACEP) Next Generation Resource Governance Leaders Program. The Next Generation Resource Governance Leaders Program… The post The Africa Centre for Energy Policy (ACEP) Next Generation Resource Governance Leaders Program Cohort 12 for young Africans (Fully Funded to Accra) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-africa-centre-for-energy-policy-acep-next-generation-resource-governance-leaders-program-cohort-12/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-africa-centre-for-energy-policy-acep-next-generation-resource-governance-leaders-program-cohort-12/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-africa-centre-for-energy-policy-acep-next-generation-resource-governance-leaders-program-cohort-12",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-22T04:40:11.180Z",
+      "updatedAt": "2026-12-22T04:40:11.180Z",
+      "lastVerifiedAt": "2026-12-22T04:40:11.180Z",
+      "contentHash": "5ec30cbf8ba3f964",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 49,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 17.5,
+            "reason": "Fully funded"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Fully funded",
+          "Africa is one of your preferred destinations"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
     }
   ],
   "changes": [
+    {
+      "opportunityId": "opp_87a017f958448a52",
+      "changedAt": "2026-12-22T04:40:22.548Z",
+      "runId": "run_1797914411180",
+      "changedFields": [
+        {
+          "field": "eligibilityText",
+          "from": "Ghana",
+          "to": null
+        }
+      ]
+    },
     {
       "opportunityId": "opp_67c03977ff0eafbe",
       "changedAt": "2026-12-21T21:23:24.552Z",
