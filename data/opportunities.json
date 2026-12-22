@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:40:52.638Z",
+  "generatedAt": "2026-12-22T19:46:54.591Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-21T21:23:21.984Z",
-      "lastVerifiedAt": "2026-12-22T04:40:13.639Z",
+      "lastVerifiedAt": "2026-12-22T19:45:54.291Z",
       "contentHash": "ea6d6affd134ec5e",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-22T04:40:20.190Z",
+      "lastVerifiedAt": "2026-12-22T19:45:59.861Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -273,7 +273,7 @@
       "sourceName": "DAAD — Development-Related Postgraduate Courses (EPOS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-22T04:40:11.180Z",
-      "lastVerifiedAt": "2026-12-22T04:40:11.180Z",
+      "lastVerifiedAt": "2026-12-22T19:46:02.515Z",
       "contentHash": "46eac17016e6f8cd",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -392,7 +392,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-22T04:40:24.761Z",
+      "lastVerifiedAt": "2026-12-22T19:46:04.950Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -511,7 +511,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-22T04:40:26.806Z",
+      "lastVerifiedAt": "2026-12-22T19:46:07.065Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -629,7 +629,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-11T12:35:28.774Z",
-      "lastVerifiedAt": "2026-12-22T04:40:29.363Z",
+      "lastVerifiedAt": "2026-12-22T19:46:10.581Z",
       "contentHash": "44d1be19d26917da",
       "verificationStatus": "verified",
       "environmental": false,
@@ -746,7 +746,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-22T04:40:32.485Z",
+      "lastVerifiedAt": "2026-12-22T19:46:13.987Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -865,7 +865,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-22T04:40:34.802Z",
+      "lastVerifiedAt": "2026-12-22T19:46:16.460Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -985,7 +985,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-12-22T04:40:38.805Z",
+      "lastVerifiedAt": "2026-12-22T19:46:20.008Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1103,7 +1103,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-22T04:40:43.562Z",
+      "lastVerifiedAt": "2026-12-22T19:46:24.840Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -90319,7 +90319,7 @@
       "updatedAt": "2026-12-17T18:09:22.594Z",
       "lastVerifiedAt": "2026-12-21T02:56:16.061Z",
       "contentHash": "9f25b0f6214f34c5",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 42,
@@ -90436,7 +90436,7 @@
       "updatedAt": "2026-12-17T18:09:22.594Z",
       "lastVerifiedAt": "2026-12-20T02:40:14.256Z",
       "contentHash": "a399b6a01b84a369",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 31,
@@ -91023,7 +91023,7 @@
       "updatedAt": "2026-12-19T02:54:59.167Z",
       "lastVerifiedAt": "2026-12-21T02:56:16.058Z",
       "contentHash": "ff4a236c549cdd9f",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 43,
@@ -91139,7 +91139,7 @@
       "updatedAt": "2026-12-19T02:54:59.167Z",
       "lastVerifiedAt": "2026-12-21T02:56:16.058Z",
       "contentHash": "c1abd2b3ef721950",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -91256,7 +91256,7 @@
       "updatedAt": "2026-12-19T02:54:59.167Z",
       "lastVerifiedAt": "2026-12-21T02:56:16.061Z",
       "contentHash": "065daa14fbbabec3",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 35,
@@ -91370,7 +91370,7 @@
       "updatedAt": "2026-12-19T02:54:59.167Z",
       "lastVerifiedAt": "2026-12-21T02:56:16.061Z",
       "contentHash": "8f23427624260901",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -91489,7 +91489,7 @@
       "updatedAt": "2026-12-19T02:54:59.167Z",
       "lastVerifiedAt": "2026-12-21T02:56:16.061Z",
       "contentHash": "25e42a491277389a",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 44,
@@ -91607,7 +91607,7 @@
       "updatedAt": "2026-12-20T17:34:08.749Z",
       "lastVerifiedAt": "2026-12-22T04:40:52.637Z",
       "contentHash": "f7d1ecf3a7c22f40",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 43,
@@ -91725,7 +91725,7 @@
       "updatedAt": "2026-12-20T17:34:08.749Z",
       "lastVerifiedAt": "2026-12-21T02:56:16.058Z",
       "contentHash": "ce4b0ca2e2524e41",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 31,
@@ -91843,7 +91843,7 @@
       "updatedAt": "2026-12-21T21:23:21.984Z",
       "lastVerifiedAt": "2026-12-22T04:40:52.636Z",
       "contentHash": "72d9cbb7b73f0d4a",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -91962,7 +91962,7 @@
       "updatedAt": "2026-12-21T21:23:21.984Z",
       "lastVerifiedAt": "2026-12-22T04:40:52.636Z",
       "contentHash": "c20a722de4630578",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 47,
@@ -92079,7 +92079,7 @@
       "updatedAt": "2026-12-21T21:23:21.984Z",
       "lastVerifiedAt": "2026-12-22T04:40:52.636Z",
       "contentHash": "0ef30c2cf2cc98b9",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 34,
@@ -92196,7 +92196,7 @@
       "updatedAt": "2026-12-21T21:23:21.984Z",
       "lastVerifiedAt": "2026-12-22T04:40:52.637Z",
       "contentHash": "533bd9de204fe379",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 30,
@@ -92311,7 +92311,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-22T04:40:11.180Z",
       "updatedAt": "2026-12-22T04:40:11.180Z",
-      "lastVerifiedAt": "2026-12-22T04:40:11.180Z",
+      "lastVerifiedAt": "2026-12-22T19:46:32.586Z",
       "contentHash": "715e56e9adc0edae",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -92429,7 +92429,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-22T04:40:11.180Z",
       "updatedAt": "2026-12-22T04:40:11.180Z",
-      "lastVerifiedAt": "2026-12-22T04:40:11.180Z",
+      "lastVerifiedAt": "2026-12-22T19:46:32.587Z",
       "contentHash": "83e279e72215a6f2",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -92546,7 +92546,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-22T04:40:11.180Z",
       "updatedAt": "2026-12-22T04:40:11.180Z",
-      "lastVerifiedAt": "2026-12-22T04:40:11.180Z",
+      "lastVerifiedAt": "2026-12-22T19:46:32.587Z",
       "contentHash": "5ec30cbf8ba3f964",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -92624,6 +92624,241 @@
         ],
         "concerns": [
           "Ghanaian eligibility not confirmed — verify on the official page",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_bb9ba5daadd9336f",
+      "title": "The Access Bank Entry-Level Graduate Trainee Program (ELTP Retail) 2027 for young Nigerian graduates.",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "non_degree",
+      "type": "funded_training",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2026-12-27",
+        "rawText": "Application Deadline: December 27, 2026 Applications are now open for the 2027 Access Bank Entry-Level Graduate Trainee Program.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: December 27, 2026 Applications are now open for the 2027 Access Bank Entry-Level Graduate Trainee Program. The Entry Level Training Program (ELTP) is your gateway to that journey.… The post The Access Bank Entry-Level Graduate Trainee Program (ELTP Retail) 2027 for young Nigerian graduates. appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-access-bank-entry-level-graduate-trainee-program-eltp-retail-2027/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-access-bank-entry-level-graduate-trainee-program-eltp-retail-2027/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-access-bank-entry-level-graduate-trainee-program-eltp-retail-2027",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-22T19:45:51.711Z",
+      "updatedAt": "2026-12-22T19:45:51.711Z",
+      "lastVerifiedAt": "2026-12-22T19:45:51.711Z",
+      "contentHash": "12645036da094aff",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 37,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 7 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Africa is one of your preferred destinations",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_8f43341fbc3dbdfa",
+      "title": "The National Treasury Graduate Internship Programme 2027 for Young South African graduates (24 months)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-15",
+        "rawText": "Application Deadline: 15 January 2027 Applications are now open for the 2027 National Treasury Internship Programme.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: 15 January 2027 Applications are now open for the 2027 National Treasury Internship Programme. The National Treasury 24-month Internship Programme offers graduates opportunities to enhance skills and… The post The National Treasury Graduate Internship Programme 2027 for Young South African graduates (24 months) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/national-treasury-internship-programme-2027/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/national-treasury-internship-programme-2027/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/national-treasury-internship-programme-2027",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-22T19:45:51.711Z",
+      "updatedAt": "2026-12-22T19:45:51.711Z",
+      "lastVerifiedAt": "2026-12-22T19:45:51.711Z",
+      "contentHash": "f77e00773fa991d2",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 34,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Africa is one of your preferred destinations"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
           "Academic requirement not stated — check the programme page",
           "Field relevance to your profile is limited",
           "Some details need manual review"
