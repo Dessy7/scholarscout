@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:25:59.630Z",
+  "generatedAt": "2026-12-24T03:57:29.655Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-21T21:23:21.984Z",
-      "lastVerifiedAt": "2026-12-23T19:25:02.751Z",
+      "lastVerifiedAt": "2026-12-24T03:56:14.660Z",
       "contentHash": "ea6d6affd134ec5e",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-23T19:25:16.204Z",
+      "lastVerifiedAt": "2026-12-24T03:56:19.728Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -392,7 +392,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-23T19:25:21.055Z",
+      "lastVerifiedAt": "2026-12-24T03:56:43.231Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -511,7 +511,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-23T19:25:23.116Z",
+      "lastVerifiedAt": "2026-12-24T03:56:45.321Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -629,7 +629,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-11T12:35:28.774Z",
-      "lastVerifiedAt": "2026-12-23T19:25:25.662Z",
+      "lastVerifiedAt": "2026-12-24T03:56:47.887Z",
       "contentHash": "44d1be19d26917da",
       "verificationStatus": "verified",
       "environmental": false,
@@ -746,7 +746,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-23T19:25:29.044Z",
+      "lastVerifiedAt": "2026-12-24T03:56:51.846Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -865,7 +865,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-23T19:25:31.661Z",
+      "lastVerifiedAt": "2026-12-24T03:56:53.959Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -987,7 +987,7 @@
       "updatedAt": "2026-10-21T02:18:05.762Z",
       "lastVerifiedAt": "2026-12-23T19:25:35.515Z",
       "contentHash": "29207abf72ebfb82",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 52,
@@ -1103,7 +1103,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-23T19:25:40.244Z",
+      "lastVerifiedAt": "2026-12-24T03:57:19.392Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -92311,7 +92311,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-22T04:40:11.180Z",
       "updatedAt": "2026-12-22T04:40:11.180Z",
-      "lastVerifiedAt": "2026-12-23T19:25:57.076Z",
+      "lastVerifiedAt": "2026-12-24T03:57:26.793Z",
       "contentHash": "715e56e9adc0edae",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -92429,7 +92429,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-22T04:40:11.180Z",
       "updatedAt": "2026-12-22T04:40:11.180Z",
-      "lastVerifiedAt": "2026-12-23T19:25:57.077Z",
+      "lastVerifiedAt": "2026-12-24T03:57:26.794Z",
       "contentHash": "83e279e72215a6f2",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -92546,7 +92546,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-22T04:40:11.180Z",
       "updatedAt": "2026-12-22T04:40:11.180Z",
-      "lastVerifiedAt": "2026-12-23T19:25:57.077Z",
+      "lastVerifiedAt": "2026-12-24T03:57:26.794Z",
       "contentHash": "5ec30cbf8ba3f964",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -92663,12 +92663,12 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-22T19:45:51.711Z",
       "updatedAt": "2026-12-22T19:45:51.711Z",
-      "lastVerifiedAt": "2026-12-23T19:25:57.075Z",
+      "lastVerifiedAt": "2026-12-24T03:57:26.792Z",
       "contentHash": "12645036da094aff",
       "verificationStatus": "needs_review",
       "environmental": false,
       "match": {
-        "score": 37,
+        "score": 35,
         "tier": "weak",
         "breakdown": [
           {
@@ -92717,8 +92717,8 @@
             "key": "deadline",
             "label": "Deadline urgency",
             "weight": 5,
-            "earned": 5,
-            "reason": "Healthy application window (≤ 7 days)"
+            "earned": 3.5,
+            "reason": "Closes within 3 days — tight timeline"
           },
           {
             "key": "type",
@@ -92744,6 +92744,7 @@
           "Funding details could not be verified from the source",
           "Academic requirement not stated — check the programme page",
           "Field relevance to your profile is limited",
+          "Closes within 3 days — tight timeline",
           "Some details need manual review"
         ]
       }
@@ -92781,7 +92782,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-22T19:45:51.711Z",
       "updatedAt": "2026-12-22T19:45:51.711Z",
-      "lastVerifiedAt": "2026-12-23T19:25:57.076Z",
+      "lastVerifiedAt": "2026-12-24T03:57:26.793Z",
       "contentHash": "f77e00773fa991d2",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -92856,6 +92857,359 @@
         "reasons": [
           "Africa is one of your preferred destinations"
         ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_ae736fcbdb2eaa56",
+      "title": "QS ImpACT Awards 2027 (£5,000 Prize Pool)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [
+        "climate_tech"
+      ],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-08-15",
+        "rawText": "Deadline: August 15, 2027 Applications are open for the QS ImpACT Awards 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: August 15, 2027 Applications are open for the QS ImpACT Awards 2027. The QS ImpACT Awards recognise outstanding individuals, universities and organisations driving meaningful progress towards a more sustainable, inclusive and equitable future. Across the world, individuals, universities and organisations are developing solutions to some of our most pressing challenges. From advancing climate action [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/24/qs-impact-awards-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/24/qs-impact-awards-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/24/qs-impact-awards-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-24T03:56:12.077Z",
+      "updatedAt": "2026-12-24T03:56:12.077Z",
+      "lastVerifiedAt": "2026-12-24T03:56:12.077Z",
+      "contentHash": "3feb66f47af371b9",
+      "verificationStatus": "needs_review",
+      "environmental": true,
+      "match": {
+        "score": 50,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 12.8,
+            "reason": "Matches one of your priority fields"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 10,
+            "reason": "Aligned with your career interests"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches one of your priority fields",
+          "Aligned with your career interests"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_6402ea8a85fc2d0d",
+      "title": "UNIDIR Women in AI Bootcamp 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [
+        "ai"
+      ],
+      "level": "non_degree",
+      "type": "bootcamp",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-20",
+        "rawText": "Deadline: January 20, 2027 Applications are open for the UNIDIR Women in AI Bootcamp 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 20, 2027 Applications are open for the UNIDIR Women in AI Bootcamp 2027. The bootcamp will take place in Nairobi, Kenya, from Sunday 11 to Tuesday 13 April 2027, ahead of the REAIM Summit 2027 hosted by Kenya. The bootcamp is a condensed and mobile version of UNIDIR Women in AI Fellowship. AI [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/24/unidir-women-in-ai-bootcamp-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/24/unidir-women-in-ai-bootcamp-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/24/unidir-women-in-ai-bootcamp-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-24T03:56:12.077Z",
+      "updatedAt": "2026-12-24T03:56:12.077Z",
+      "lastVerifiedAt": "2026-12-24T03:56:12.077Z",
+      "contentHash": "b686376f18364180",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 47,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 12.8,
+            "reason": "Matches one of your priority fields"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 3,
+            "reason": "Related to your technical direction"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches one of your priority fields",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_fa832d2039142be5",
+      "title": "UNESCO Kalinga Prize for the Popularization of Science 2027 ($40,000 prize)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-31",
+        "rawText": "Deadline: January 31, 2027 Applications are open for the UNESCO Kalinga Prize for the Popularization of Science 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 31, 2027 Applications are open for the UNESCO Kalinga Prize for the Popularization of Science 2027. The UNESCO Kalinga Prize for the Popularization of Science aims to reward the outstanding contributions of individuals, institutions, other entities, or non-governmental organizations that have devoted their careers or activities to interpreting science, research, and technology for [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/24/unesco-kalinga-prize-for-the-popularization-of-science-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/24/unesco-kalinga-prize-for-the-popularization-of-science-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/24/unesco-kalinga-prize-for-the-popularization-of-science-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-24T03:56:12.077Z",
+      "updatedAt": "2026-12-24T03:56:12.077Z",
+      "lastVerifiedAt": "2026-12-24T03:56:12.077Z",
+      "contentHash": "7eccdcc8a6d97d7f",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 30,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [],
         "concerns": [
           "Ghanaian eligibility not confirmed — verify on the official page",
           "Funding details could not be verified from the source",
