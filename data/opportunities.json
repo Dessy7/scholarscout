@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:39:59.331Z",
+  "generatedAt": "2026-12-26T17:54:19.802Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-21T21:23:21.984Z",
-      "lastVerifiedAt": "2026-12-26T03:39:21.396Z",
+      "lastVerifiedAt": "2026-12-26T17:53:37.827Z",
       "contentHash": "ea6d6affd134ec5e",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-26T03:39:25.605Z",
+      "lastVerifiedAt": "2026-12-26T17:53:44.952Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -273,7 +273,7 @@
       "sourceName": "DAAD — Development-Related Postgraduate Courses (EPOS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-22T04:40:11.180Z",
-      "lastVerifiedAt": "2026-12-26T03:39:28.052Z",
+      "lastVerifiedAt": "2026-12-26T17:53:47.662Z",
       "contentHash": "46eac17016e6f8cd",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -392,7 +392,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-26T03:39:30.488Z",
+      "lastVerifiedAt": "2026-12-26T17:53:50.237Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -511,7 +511,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-26T03:39:32.551Z",
+      "lastVerifiedAt": "2026-12-26T17:53:52.468Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -629,7 +629,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-11T12:35:28.774Z",
-      "lastVerifiedAt": "2026-12-26T03:39:35.086Z",
+      "lastVerifiedAt": "2026-12-26T17:53:55.024Z",
       "contentHash": "44d1be19d26917da",
       "verificationStatus": "verified",
       "environmental": false,
@@ -746,7 +746,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-26T03:39:38.265Z",
+      "lastVerifiedAt": "2026-12-26T17:53:58.791Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -865,7 +865,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-26T03:39:40.413Z",
+      "lastVerifiedAt": "2026-12-26T17:54:00.908Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -985,7 +985,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-12-26T03:39:44.327Z",
+      "lastVerifiedAt": "2026-12-26T17:54:04.436Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1103,7 +1103,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-26T03:39:49.060Z",
+      "lastVerifiedAt": "2026-12-26T17:54:09.724Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -92663,7 +92663,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-22T19:45:51.711Z",
       "updatedAt": "2026-12-22T19:45:51.711Z",
-      "lastVerifiedAt": "2026-12-26T03:39:56.567Z",
+      "lastVerifiedAt": "2026-12-26T17:54:16.863Z",
       "contentHash": "12645036da094aff",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -92782,7 +92782,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-22T19:45:51.711Z",
       "updatedAt": "2026-12-22T19:45:51.711Z",
-      "lastVerifiedAt": "2026-12-26T03:39:56.568Z",
+      "lastVerifiedAt": "2026-12-26T17:54:16.863Z",
       "contentHash": "f77e00773fa991d2",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -93252,7 +93252,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-25T03:41:41.563Z",
       "updatedAt": "2026-12-25T03:41:41.563Z",
-      "lastVerifiedAt": "2026-12-26T03:39:59.326Z",
+      "lastVerifiedAt": "2026-12-26T17:54:19.798Z",
       "contentHash": "b89b28f6594fa953",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -93372,7 +93372,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-25T03:41:41.563Z",
       "updatedAt": "2026-12-25T03:41:41.563Z",
-      "lastVerifiedAt": "2026-12-26T03:39:59.329Z",
+      "lastVerifiedAt": "2026-12-26T17:54:19.800Z",
       "contentHash": "44ce309a4dca1c13",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -93492,7 +93492,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-25T03:41:41.563Z",
       "updatedAt": "2026-12-25T03:41:41.563Z",
-      "lastVerifiedAt": "2026-12-26T03:39:59.330Z",
+      "lastVerifiedAt": "2026-12-26T17:54:19.801Z",
       "contentHash": "b75bc64d889f67be",
       "verificationStatus": "needs_review",
       "environmental": true,
@@ -93610,7 +93610,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-25T03:41:41.563Z",
       "updatedAt": "2026-12-25T03:41:41.563Z",
-      "lastVerifiedAt": "2026-12-26T03:39:59.330Z",
+      "lastVerifiedAt": "2026-12-26T17:54:19.801Z",
       "contentHash": "ddfbbd19be0c5474",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -93728,7 +93728,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-25T03:41:41.563Z",
       "updatedAt": "2026-12-25T03:41:41.563Z",
-      "lastVerifiedAt": "2026-12-26T03:39:59.330Z",
+      "lastVerifiedAt": "2026-12-26T17:54:19.802Z",
       "contentHash": "da46d57a7cbe9c03",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -93960,7 +93960,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-25T19:08:13.933Z",
       "updatedAt": "2026-12-25T19:08:13.933Z",
-      "lastVerifiedAt": "2026-12-26T03:39:59.326Z",
+      "lastVerifiedAt": "2026-12-26T17:54:19.797Z",
       "contentHash": "3229f09905ec44bc",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -94037,6 +94037,360 @@
           "Ghanaian eligibility not confirmed — verify on the official page",
           "Funding details could not be verified from the source",
           "Academic requirement not stated — check the programme page",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_75b3187a3a2ca75b",
+      "title": "The British Council Study UK GREAT Scholarships 2027/2028 for postgraduate study in the United Kingdom (£10,000 towards their tuition fee)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": null,
+        "rawText": "Application Deadline: Varying by Institutions Applications are now open for the 2027/2028 British Council Study UK GREAT Scholarships.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: Varying by Institutions Applications are now open for the 2027/2028 British Council Study UK GREAT Scholarships. GREAT Scholarships offer students from 19 countries the opportunity to have at… The post The British Council Study UK GREAT Scholarships 2027/2028 for postgraduate study in the United Kingdom (£10,000 towards their tuition fee) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-british-council-study-uk-great-scholarships-2027-2028/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-british-council-study-uk-great-scholarships-2027-2028/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-british-council-study-uk-great-scholarships-2027-2028",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-26T17:53:35.237Z",
+      "updatedAt": "2026-12-26T17:53:35.237Z",
+      "lastVerifiedAt": "2026-12-26T17:53:35.237Z",
+      "contentHash": "282b47d8cd13ec05",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 31,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Deadline not confirmed"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Africa is one of your preferred destinations"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Deadline could not be verified",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_19f228fd480af534",
+      "title": "The West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training Program 2027 for mid-career public health professionals.",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "non_degree",
+      "type": "funded_training",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-31",
+        "rawText": "Application Deadline: January 31st, 2027 Applications are now open for the 2027 West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training Program.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: January 31st, 2027 Applications are now open for the 2027 West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training Program. The program is designed for mid-career public… The post The West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training Program 2027 for mid-career public health professionals. appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-west-africa-regional-public-health-emergency-management-phem-intermediate-training-program-2027/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-west-africa-regional-public-health-emergency-management-phem-intermediate-training-program-2027/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-west-africa-regional-public-health-emergency-management-phem-intermediate-training-program-2027",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-26T17:53:35.237Z",
+      "updatedAt": "2026-12-26T17:53:35.237Z",
+      "lastVerifiedAt": "2026-12-26T17:53:35.237Z",
+      "contentHash": "522c49234a6771f0",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 36,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Africa is one of your preferred destinations",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_9cce4945ba6e60ec",
+      "title": "The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "non_degree",
+      "type": "fellowship",
+      "fundingType": "fully_funded",
+      "fundingDetails": "Fully Funded",
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-31",
+        "rawText": "Application Deadline: 31 January 2027 Applications are now open for the 2027 Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: 31 January 2027 Applications are now open for the 2027 Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program. The PHEPRR Fellowship is a 6-month training program… The post The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program-2027/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program-2027/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program-2027",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-26T17:53:35.237Z",
+      "updatedAt": "2026-12-26T17:53:35.237Z",
+      "lastVerifiedAt": "2026-12-26T17:53:35.237Z",
+      "contentHash": "6912ba8f6e450bb0",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 51,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 17.5,
+            "reason": "Fully funded"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Fully funded",
+          "Africa is one of your preferred destinations",
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
           "Some details need manual review"
         ]
       }
