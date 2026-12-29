@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:08:20.729Z",
+  "generatedAt": "2026-12-29T20:35:01.741Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-21T21:23:21.984Z",
-      "lastVerifiedAt": "2026-12-29T05:07:35.528Z",
+      "lastVerifiedAt": "2026-12-29T20:34:24.443Z",
       "contentHash": "ea6d6affd134ec5e",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-29T05:07:47.095Z",
+      "lastVerifiedAt": "2026-12-29T20:34:28.041Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -275,7 +275,7 @@
       "updatedAt": "2026-12-22T04:40:11.180Z",
       "lastVerifiedAt": "2026-12-29T05:07:49.541Z",
       "contentHash": "46eac17016e6f8cd",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 46,
@@ -392,7 +392,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-29T05:07:51.724Z",
+      "lastVerifiedAt": "2026-12-29T20:34:32.775Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -511,7 +511,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2026-12-29T05:07:53.767Z",
+      "lastVerifiedAt": "2026-12-29T20:34:34.962Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -629,7 +629,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-11T12:35:28.774Z",
-      "lastVerifiedAt": "2026-12-29T05:07:56.636Z",
+      "lastVerifiedAt": "2026-12-29T20:34:37.533Z",
       "contentHash": "44d1be19d26917da",
       "verificationStatus": "verified",
       "environmental": false,
@@ -746,7 +746,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-29T05:08:00.051Z",
+      "lastVerifiedAt": "2026-12-29T20:34:40.644Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -865,7 +865,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-29T05:08:02.199Z",
+      "lastVerifiedAt": "2026-12-29T20:34:42.828Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -985,7 +985,7 @@
       "sourceName": "Global Korea Scholarship (GKS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T02:18:05.762Z",
-      "lastVerifiedAt": "2026-12-29T05:08:06.115Z",
+      "lastVerifiedAt": "2026-12-29T20:34:46.816Z",
       "contentHash": "29207abf72ebfb82",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -1103,7 +1103,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2026-12-29T05:08:10.580Z",
+      "lastVerifiedAt": "2026-12-29T20:34:51.552Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -94073,7 +94073,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-26T17:53:35.237Z",
       "updatedAt": "2026-12-26T17:53:35.237Z",
-      "lastVerifiedAt": "2026-12-29T05:08:17.619Z",
+      "lastVerifiedAt": "2026-12-29T20:34:58.962Z",
       "contentHash": "282b47d8cd13ec05",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -94191,7 +94191,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-26T17:53:35.237Z",
       "updatedAt": "2026-12-26T17:53:35.237Z",
-      "lastVerifiedAt": "2026-12-29T05:08:17.620Z",
+      "lastVerifiedAt": "2026-12-29T20:34:58.962Z",
       "contentHash": "522c49234a6771f0",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -94309,7 +94309,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-26T17:53:35.237Z",
       "updatedAt": "2026-12-26T17:53:35.237Z",
-      "lastVerifiedAt": "2026-12-29T05:08:17.620Z",
+      "lastVerifiedAt": "2026-12-29T20:34:58.963Z",
       "contentHash": "6912ba8f6e450bb0",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -94427,7 +94427,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-28T23:08:09.975Z",
       "updatedAt": "2026-12-28T23:08:09.975Z",
-      "lastVerifiedAt": "2026-12-29T05:08:17.618Z",
+      "lastVerifiedAt": "2026-12-29T20:34:58.962Z",
       "contentHash": "df44a53632cfdaad",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -94544,7 +94544,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-28T23:08:09.975Z",
       "updatedAt": "2026-12-28T23:08:09.975Z",
-      "lastVerifiedAt": "2026-12-29T05:08:20.727Z",
+      "lastVerifiedAt": "2026-12-29T20:35:01.740Z",
       "contentHash": "f478618c0a8d3b61",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -94778,6 +94778,821 @@
       "updatedAt": "2026-12-28T23:08:09.975Z",
       "lastVerifiedAt": "2026-12-29T05:08:20.727Z",
       "contentHash": "a1f08b53ed9ad99e",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 31,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_e8ee6eae65b205cb",
+      "title": "Hyundai Motor Group Scholarships 2027/2028 for young Africans to study at SOAS University of London (Funded Study plus Annual stipend)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": "Hyundai Motor Group is offering multiple scholarships intended to nurture talent from Africa at… The post Hyundai Motor Group Scholarships 2027/2028 for young Africans to study at SOAS University of London (Funded Study plus Annual stipend) appeared first on Opportunities For Africans.",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "Hyundai Motor Group is offering multiple scholarships intended to nurture talent from Africa at… The post Hyundai Motor Group Scholarships 2027/2028 for young Africans to study at SOAS University of London (Funded Study plus Annual stipend) appeared first on Opportunities For Africans.",
+      "ghanaEligibility": "africa_eligible",
+      "deadline": {
+        "date": "2027-03-05",
+        "rawText": "Application Deadline: 5 March 2027 Applications are now open for the 2027/2028 Hyundai Motor Group Scholarships.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: 5 March 2027 Applications are now open for the 2027/2028 Hyundai Motor Group Scholarships. Hyundai Motor Group is offering multiple scholarships intended to nurture talent from Africa at… The post Hyundai Motor Group Scholarships 2027/2028 for young Africans to study at SOAS University of London (Funded Study plus Annual stipend) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/hyundai-motor-group-scholarships-2027-2028-for-young-africans-to-study-at-soas-university-of-london/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/hyundai-motor-group-scholarships-2027-2028-for-young-africans-to-study-at-soas-university-of-london/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/hyundai-motor-group-scholarships-2027-2028-for-young-africans-to-study-at-soas-university-of-london",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-29T20:34:21.925Z",
+      "updatedAt": "2026-12-29T20:34:21.925Z",
+      "lastVerifiedAt": "2026-12-29T20:34:21.925Z",
+      "contentHash": "4036d0412814813e",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 45,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 18,
+            "reason": "African applicants (including Ghana) eligible"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "African applicants (including Ghana) eligible",
+          "Africa is one of your preferred destinations"
+        ],
+        "concerns": [
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_b8e22798c641d389",
+      "title": "The iDICE Founders Lab Cohort 3 for Young Nigerian Tech Innovators (₦10 Million in non-equity funding)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": null,
+        "rawText": "Application Deadline: Ongoing Applications are now open for the iDICE Founders Lab Cohort 3.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: Ongoing Applications are now open for the iDICE Founders Lab Cohort 3. iDICE Startup Bridge – Founders Lab is a 12-week capacity-building programme under the iDICE Startup Bridge… The post The iDICE Founders Lab Cohort 3 for Young Nigerian Tech Innovators (₦10 Million in non-equity funding) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-idice-founders-lab-cohort-3/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-idice-founders-lab-cohort-3/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-idice-founders-lab-cohort-3",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2026-12-29T20:34:21.925Z",
+      "updatedAt": "2026-12-29T20:34:21.925Z",
+      "lastVerifiedAt": "2026-12-29T20:34:21.925Z",
+      "contentHash": "9d12f61d7e1fc822",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 31,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Deadline not confirmed"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Africa is one of your preferred destinations"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Deadline could not be verified",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_a923829c95aacea3",
+      "title": "What Scholarship Applications Don’t Always Capture: The Value of Community Leadership Through Sports",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "masters_scholarship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": null,
+        "rawText": null,
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Scholarship applications often focus on academic achievements, extracurricular activities, athletic performance, and personal accomplishments. Students spend years improving their grades, participating in competitions, and building impressive résumés to increase their chances of receiving financial support for higher education. However, some of the most meaningful experiences cannot be fully captured through a list of achievements. Leadership, [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/29/what-scholarship-applications-dont-always-capture-the-value-of-community-leadership-through-sports/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/29/what-scholarship-applications-dont-always-capture-the-value-of-community-leadership-through-sports/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/29/what-scholarship-applications-dont-always-capture-the-value-of-community-leadership-through-sports",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-29T20:34:21.925Z",
+      "updatedAt": "2026-12-29T20:34:21.925Z",
+      "lastVerifiedAt": "2026-12-29T20:34:21.925Z",
+      "contentHash": "359bf23128f21c3a",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 31,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Deadline not confirmed"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Deadline could not be verified",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_c41baf1a2da467fd",
+      "title": "Commonwealth Young Leaders Fellowship 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-05",
+        "rawText": "Deadline: January 5, 2027 Applications are open for the Commonwealth Young Leaders Fellowship 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 5, 2027 Applications are open for the Commonwealth Young Leaders Fellowship 2027. The Fellowship is the flagship leadership programme of the Commonwealth Leaders Academy. It equips emerging leaders with the skills, international exposure and collaborative networks to address complex challenges and contribute to sustainable development. 2027 Project Themes include: Costs Support Available Eligibility [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-29T20:34:21.925Z",
+      "updatedAt": "2026-12-29T20:34:21.925Z",
+      "lastVerifiedAt": "2026-12-29T20:34:21.925Z",
+      "contentHash": "63284dd0f7719ae7",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 34,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 7 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_3da571fc3dd45e1f",
+      "title": "Eisenhower Fellowships Innovative Entrepreneurs Program 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-02-12",
+        "rawText": "Deadline: February 12, 2027 Applications are invited for the Eisenhower Fellowships Innovative Entrepreneurs Program 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: February 12, 2027 Applications are invited for the Eisenhower Fellowships Innovative Entrepreneurs Program 2027. The Eisenhower Fellowships will select ascendant, innovative international entrepreneurs, ages 32–45, who have demonstrated success in leading for-profit enterprises that generate positive social impact. These Fellows will spend nearly six weeks in the United States in October and November 2027. [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-29T20:34:21.925Z",
+      "updatedAt": "2026-12-29T20:34:21.925Z",
+      "lastVerifiedAt": "2026-12-29T20:34:21.925Z",
+      "contentHash": "5001c09ad1299ac9",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 30,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_22f778b1eb1988e8",
+      "title": "Eisenhower Fellowships USA Program 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-03-01",
+        "rawText": "Deadline: March 1, 2027 Applications are open for the Eisenhower Fellowships USA Program 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: March 1, 2027 Applications are open for the Eisenhower Fellowships USA Program 2027. In fall 2027, Eisenhower Fellowships will assemble a diverse group of visionaries from across the country and invite them for a unique four- or five-week program with both in-person and virtual components. The USA Program sends 10 – 12 outstanding mid-career [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-usa-program-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-usa-program-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-usa-program-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-29T20:34:21.925Z",
+      "updatedAt": "2026-12-29T20:34:21.925Z",
+      "lastVerifiedAt": "2026-12-29T20:34:21.925Z",
+      "contentHash": "cabff449014d7490",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 30,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_bf5cef03b4b51506",
+      "title": "Renaissance Africa Energy Internship 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-17",
+        "rawText": "Deadline: January 17, 2027 Applications are open for the Renaissance Africa Energy Internship 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 17, 2027 Applications are open for the Renaissance Africa Energy Internship 2027. The Renaissance Internship programme reflects Renaissance’s commitment to corporate social responsibility and support for the Student Industrial Work Experience Scheme (SIWES). This programme offers Nigerian students hands-on internship experience across multiple disciplines, fostering technical and professional growth. Renaissance Africa Energy Company [...]",
+      "applicationUrl": "https://opportunitydesk.org/2026/12/29/renaissance-africa-energy-internship-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2026/12/29/renaissance-africa-energy-internship-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2026/12/29/renaissance-africa-energy-internship-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2026-12-29T20:34:21.925Z",
+      "updatedAt": "2026-12-29T20:34:21.925Z",
+      "lastVerifiedAt": "2026-12-29T20:34:21.925Z",
+      "contentHash": "2b4b72e130cab05a",
       "verificationStatus": "needs_review",
       "environmental": false,
       "match": {
