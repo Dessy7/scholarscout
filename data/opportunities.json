@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:24:33.617Z",
+  "generatedAt": "2027-01-01T20:39:21.248Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-21T21:23:21.984Z",
-      "lastVerifiedAt": "2027-01-01T04:23:56.115Z",
+      "lastVerifiedAt": "2027-01-01T20:38:08.231Z",
       "contentHash": "ea6d6affd134ec5e",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2027-01-01T04:24:00.575Z",
+      "lastVerifiedAt": "2027-01-01T20:38:12.800Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -392,7 +392,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2027-01-01T04:24:05.259Z",
+      "lastVerifiedAt": "2027-01-01T20:38:35.937Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -511,7 +511,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2027-01-01T04:24:07.314Z",
+      "lastVerifiedAt": "2027-01-01T20:38:37.982Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -629,7 +629,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-11T12:35:28.774Z",
-      "lastVerifiedAt": "2027-01-01T04:24:09.579Z",
+      "lastVerifiedAt": "2027-01-01T20:38:40.397Z",
       "contentHash": "44d1be19d26917da",
       "verificationStatus": "verified",
       "environmental": false,
@@ -746,7 +746,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2027-01-01T04:24:12.944Z",
+      "lastVerifiedAt": "2027-01-01T20:38:43.691Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -865,7 +865,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2027-01-01T04:24:15.109Z",
+      "lastVerifiedAt": "2027-01-01T20:38:45.859Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -987,7 +987,7 @@
       "updatedAt": "2026-10-21T02:18:05.762Z",
       "lastVerifiedAt": "2027-01-01T04:24:19.091Z",
       "contentHash": "29207abf72ebfb82",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 52,
@@ -1103,7 +1103,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2027-01-01T04:24:23.957Z",
+      "lastVerifiedAt": "2027-01-01T20:39:11.609Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -94891,7 +94891,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-29T20:34:21.925Z",
       "updatedAt": "2026-12-29T20:34:21.925Z",
-      "lastVerifiedAt": "2027-01-01T04:24:30.816Z",
+      "lastVerifiedAt": "2027-01-01T20:39:18.556Z",
       "contentHash": "4036d0412814813e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -95706,7 +95706,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-30T23:40:41.235Z",
       "updatedAt": "2026-12-30T23:40:41.235Z",
-      "lastVerifiedAt": "2027-01-01T04:24:30.815Z",
+      "lastVerifiedAt": "2027-01-01T20:39:18.555Z",
       "contentHash": "c8fdb2f91a3ed078",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -95824,7 +95824,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-30T23:40:41.235Z",
       "updatedAt": "2026-12-30T23:40:41.235Z",
-      "lastVerifiedAt": "2027-01-01T04:24:30.816Z",
+      "lastVerifiedAt": "2027-01-01T20:39:18.555Z",
       "contentHash": "67105ea2a740bb63",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -96524,7 +96524,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-31T20:20:37.499Z",
       "updatedAt": "2026-12-31T20:20:37.499Z",
-      "lastVerifiedAt": "2027-01-01T04:24:30.814Z",
+      "lastVerifiedAt": "2027-01-01T20:39:18.553Z",
       "contentHash": "44f80420b04dc3a3",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -96640,7 +96640,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-31T20:20:37.499Z",
       "updatedAt": "2026-12-31T20:20:37.499Z",
-      "lastVerifiedAt": "2027-01-01T04:24:30.815Z",
+      "lastVerifiedAt": "2027-01-01T20:39:18.554Z",
       "contentHash": "f5aa8ff18989154e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -96758,7 +96758,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-31T20:20:37.499Z",
       "updatedAt": "2026-12-31T20:20:37.499Z",
-      "lastVerifiedAt": "2027-01-01T04:24:30.815Z",
+      "lastVerifiedAt": "2027-01-01T20:39:18.555Z",
       "contentHash": "edf21c151459f008",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -96878,7 +96878,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2026-12-31T20:20:37.499Z",
       "updatedAt": "2026-12-31T20:20:37.499Z",
-      "lastVerifiedAt": "2027-01-01T04:24:33.611Z",
+      "lastVerifiedAt": "2027-01-01T20:39:21.248Z",
       "contentHash": "d8fee91a7b1d4e43",
       "verificationStatus": "needs_review",
       "environmental": true,
@@ -97544,6 +97544,236 @@
           "Ghanaian eligibility not confirmed — verify on the official page",
           "Funding details could not be verified from the source",
           "Academic requirement not stated — check the programme page",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_d3f88032452483e3",
+      "title": "AfricaTech Prize 2027 for African Startups",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-02-10",
+        "rawText": "Deadline: February 10, 2027 Applications are open for the AfricaTech Prize 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: February 10, 2027 Applications are open for the AfricaTech Prize 2027. The AfricaTech Prize recognizes African startups that use technology to address major economic, social, and environmental challenges across the continent. Since 2022, this Prize has highlighted Africa’s entrepreneurial talent and connected high-potential startups with investors, partners, and a global audience. For the first [...]",
+      "applicationUrl": "https://opportunitydesk.org/2027/01/01/africatech-prize-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2027/01/01/africatech-prize-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2027/01/01/africatech-prize-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2027-01-01T20:38:05.787Z",
+      "updatedAt": "2027-01-01T20:38:05.787Z",
+      "lastVerifiedAt": "2027-01-01T20:38:05.787Z",
+      "contentHash": "ed0c9f48bff92fa3",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 30,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_ab01729bbb155aec",
+      "title": "African Skills Hubs Competition 2027 ($10,000 award)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "non_degree",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-02-28",
+        "rawText": "Deadline: February 28, 2027 Applications are open for the African Skills Hubs Competition 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: February 28, 2027 Applications are open for the African Skills Hubs Competition 2027. The African Skills Hubs Competition is a joint initiative of the International Labour Organization (ILO), the United Nations Industrial Development Organization (UNIDO) and Humana People to People, with the financial support of the Humana People to People Education & Training Foundation. [...]",
+      "applicationUrl": "https://opportunitydesk.org/2027/01/01/african-skills-hubs-competition-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2027/01/01/african-skills-hubs-competition-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2027/01/01/african-skills-hubs-competition-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2027-01-01T20:38:05.787Z",
+      "updatedAt": "2027-01-01T20:38:05.787Z",
+      "lastVerifiedAt": "2027-01-01T20:38:05.787Z",
+      "contentHash": "4631dd41ab474332",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 30,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
           "Some details need manual review"
         ]
       }
