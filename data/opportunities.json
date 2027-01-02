@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:55:05.043Z",
+  "generatedAt": "2027-01-02T18:49:41.624Z",
   "opportunities": [
     {
       "id": "opp_67c03977ff0eafbe",
@@ -34,7 +34,7 @@
       "sourceName": "Ghana Scholarships Authority",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-21T21:23:21.984Z",
-      "lastVerifiedAt": "2027-01-02T03:54:22.069Z",
+      "lastVerifiedAt": "2027-01-02T18:48:44.681Z",
       "contentHash": "ea6d6affd134ec5e",
       "verificationStatus": "verified",
       "environmental": false,
@@ -152,7 +152,7 @@
       "sourceName": "Chevening Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2027-01-02T03:54:31.416Z",
+      "lastVerifiedAt": "2027-01-02T18:48:49.750Z",
       "contentHash": "eb1817edc6053e72",
       "verificationStatus": "verified",
       "environmental": true,
@@ -273,9 +273,9 @@
       "sourceName": "DAAD — Development-Related Postgraduate Courses (EPOS)",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-22T04:40:11.180Z",
-      "lastVerifiedAt": "2026-12-31T04:06:27.066Z",
+      "lastVerifiedAt": "2027-01-02T18:48:52.291Z",
       "contentHash": "46eac17016e6f8cd",
-      "verificationStatus": "source_unavailable",
+      "verificationStatus": "needs_review",
       "environmental": false,
       "match": {
         "score": 46,
@@ -392,7 +392,7 @@
       "sourceName": "Erasmus Mundus Joint Masters",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2027-01-02T03:54:36.495Z",
+      "lastVerifiedAt": "2027-01-02T18:48:54.960Z",
       "contentHash": "e672aaf958a61888",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -511,7 +511,7 @@
       "sourceName": "Commonwealth Master's Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-10-21T17:48:02.345Z",
-      "lastVerifiedAt": "2027-01-02T03:54:38.585Z",
+      "lastVerifiedAt": "2027-01-02T18:48:57.032Z",
       "contentHash": "b25edb4a4cff289f",
       "verificationStatus": "verified",
       "environmental": false,
@@ -629,7 +629,7 @@
       "sourceName": "Commonwealth Shared Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-12-11T12:35:28.774Z",
-      "lastVerifiedAt": "2027-01-02T03:54:40.875Z",
+      "lastVerifiedAt": "2027-01-02T18:48:59.639Z",
       "contentHash": "44d1be19d26917da",
       "verificationStatus": "verified",
       "environmental": false,
@@ -746,7 +746,7 @@
       "sourceName": "Australia Awards Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2027-01-02T03:54:44.654Z",
+      "lastVerifiedAt": "2027-01-02T18:49:02.856Z",
       "contentHash": "773b9b687c7b5c65",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -865,7 +865,7 @@
       "sourceName": "MEXT Japanese Government Scholarships",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2027-01-02T03:54:46.774Z",
+      "lastVerifiedAt": "2027-01-02T18:49:05.403Z",
       "contentHash": "64ad2dacebd2ec4f",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -987,7 +987,7 @@
       "updatedAt": "2026-10-21T02:18:05.762Z",
       "lastVerifiedAt": "2027-01-02T03:54:50.192Z",
       "contentHash": "29207abf72ebfb82",
-      "verificationStatus": "needs_review",
+      "verificationStatus": "source_unavailable",
       "environmental": false,
       "match": {
         "score": 52,
@@ -1103,7 +1103,7 @@
       "sourceName": "Mastercard Foundation Scholars Program",
       "discoveredAt": "2026-08-17T01:04:01.188Z",
       "updatedAt": "2026-08-17T01:04:01.188Z",
-      "lastVerifiedAt": "2027-01-02T03:54:54.611Z",
+      "lastVerifiedAt": "2027-01-02T18:49:31.263Z",
       "contentHash": "e5160a474c3bc47e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -95706,7 +95706,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-30T23:40:41.235Z",
       "updatedAt": "2026-12-30T23:40:41.235Z",
-      "lastVerifiedAt": "2027-01-02T03:55:02.213Z",
+      "lastVerifiedAt": "2027-01-02T18:49:38.729Z",
       "contentHash": "c8fdb2f91a3ed078",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -95824,7 +95824,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-30T23:40:41.235Z",
       "updatedAt": "2026-12-30T23:40:41.235Z",
-      "lastVerifiedAt": "2027-01-02T03:55:02.214Z",
+      "lastVerifiedAt": "2027-01-02T18:49:38.730Z",
       "contentHash": "67105ea2a740bb63",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -96524,7 +96524,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-31T20:20:37.499Z",
       "updatedAt": "2026-12-31T20:20:37.499Z",
-      "lastVerifiedAt": "2027-01-02T03:55:02.211Z",
+      "lastVerifiedAt": "2027-01-02T18:49:38.728Z",
       "contentHash": "44f80420b04dc3a3",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -96640,7 +96640,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-31T20:20:37.499Z",
       "updatedAt": "2026-12-31T20:20:37.499Z",
-      "lastVerifiedAt": "2027-01-02T03:55:02.212Z",
+      "lastVerifiedAt": "2027-01-02T18:49:38.729Z",
       "contentHash": "f5aa8ff18989154e",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -96758,7 +96758,7 @@
       "sourceName": "Opportunities for Africans (RSS)",
       "discoveredAt": "2026-12-31T20:20:37.499Z",
       "updatedAt": "2026-12-31T20:20:37.499Z",
-      "lastVerifiedAt": "2027-01-02T03:55:02.213Z",
+      "lastVerifiedAt": "2027-01-02T18:49:38.729Z",
       "contentHash": "edf21c151459f008",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -97581,7 +97581,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2027-01-01T20:38:05.787Z",
       "updatedAt": "2027-01-01T20:38:05.787Z",
-      "lastVerifiedAt": "2027-01-02T03:55:05.039Z",
+      "lastVerifiedAt": "2027-01-02T18:49:41.623Z",
       "contentHash": "ed0c9f48bff92fa3",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -97696,7 +97696,7 @@
       "sourceName": "Opportunity Desk (RSS)",
       "discoveredAt": "2027-01-01T20:38:05.787Z",
       "updatedAt": "2027-01-01T20:38:05.787Z",
-      "lastVerifiedAt": "2027-01-02T03:55:05.042Z",
+      "lastVerifiedAt": "2027-01-02T18:49:41.623Z",
       "contentHash": "4631dd41ab474332",
       "verificationStatus": "needs_review",
       "environmental": false,
@@ -97771,6 +97771,476 @@
         "reasons": [],
         "concerns": [
           "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_f180a9b063bfbbf1",
+      "title": "The AWS Student Builder Group Leaders Program 2027 for post-secondary students worldwide ( Lead Campus Tech Communities, Build Cloud and AI Skills, and Connect with AWS Professionals)",
+      "organization": "Opportunities for Africans (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": "africa",
+      "fields": [
+        "cloud",
+        "ai"
+      ],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": "The AWS Student Builder Group Leaders Program 2027 for post-secondary students worldwide ( Lead Campus Tech Communities, Build Cloud and AI Skills, and Connect with AWS Professionals) Application Deadline: January 24, 2027, at 11:59 PM PT Applications are now open for the 2027 AWS Student Builder Gr",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "The AWS Student Builder Group Leaders Program 2027 for post-secondary students worldwide ( Lead Campus Tech Communities, Build Cloud and AI Skills, and Connect with AWS Professionals) Application Deadline: January 24, 2027, at 11:59 PM PT Applications are now open for the 2027 AWS Student Builder Gr",
+      "ghanaEligibility": "international",
+      "deadline": {
+        "date": "2027-01-24",
+        "rawText": "Application Deadline: January 24, 2027, at 11:59 PM PT Applications are now open for the 2027 AWS Student Builder Group Leaders Program.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Application Deadline: January 24, 2027, at 11:59 PM PT Applications are now open for the 2027 AWS Student Builder Group Leaders Program. As a Student Builder Group Leader, you’ll spend… The post The AWS Student Builder Group Leaders Program 2027 for post-secondary students worldwide ( Lead Campus Tech Communities, Build Cloud and AI Skills, and Connect with AWS Professionals) appeared first on Opportunities For Africans.",
+      "applicationUrl": "https://www.opportunitiesforafricans.com/the-aws-student-builder-group-leaders-program-2027-for-post-secondary-students-worldwiide/",
+      "sourceUrl": "https://www.opportunitiesforafricans.com/the-aws-student-builder-group-leaders-program-2027-for-post-secondary-students-worldwiide/",
+      "canonicalUrl": "https://opportunitiesforafricans.com/the-aws-student-builder-group-leaders-program-2027-for-post-secondary-students-worldwiide",
+      "sourceId": "opportunities-for-africans",
+      "sourceName": "Opportunities for Africans (RSS)",
+      "discoveredAt": "2027-01-02T18:48:42.157Z",
+      "updatedAt": "2027-01-02T18:48:42.157Z",
+      "lastVerifiedAt": "2027-01-02T18:48:42.157Z",
+      "contentHash": "da6e1fd4a6cc3b2b",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 62,
+        "tier": "good",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 16,
+            "reason": "Open to international applicants"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 15,
+            "reason": "Strong field match (2 of your fields)"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 6.5,
+            "reason": "Aligned with your career interests"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Africa is one of your preferred destinations"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Open to international applicants",
+          "Strong field match (2 of your fields)",
+          "Aligned with your career interests",
+          "Africa is one of your preferred destinations"
+        ],
+        "concerns": [
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_c1a34a7574fe6ad8",
+      "title": "PEN America Emerging Voices Fellowship 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "fellowship",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": null,
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": null,
+      "ghanaEligibility": "unknown",
+      "deadline": {
+        "date": "2027-01-31",
+        "rawText": "Deadline: January 31, 2027 Applications are open for the PEN America Emerging Voices Fellowship 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 31, 2027 Applications are open for the PEN America Emerging Voices Fellowship 2027. The Emerging Voices Fellowship provides a virtual five-month immersive mentorship program for early-career writers from communities that are traditionally underrepresented in the publishing world. The program is committed to cultivating the careers of Black writers, and serves writers who identify as [...]",
+      "applicationUrl": "https://opportunitydesk.org/2027/01/02/pen-america-emerging-voices-fellowship-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2027/01/02/pen-america-emerging-voices-fellowship-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2027/01/02/pen-america-emerging-voices-fellowship-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2027-01-02T18:48:42.157Z",
+      "updatedAt": "2027-01-02T18:48:42.157Z",
+      "lastVerifiedAt": "2027-01-02T18:48:42.157Z",
+      "contentHash": "ce43d5fb3d4b311c",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 34,
+        "tier": "weak",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 6,
+            "reason": "Ghanaian eligibility not established by the source"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Matches your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Matches your target opportunity types"
+        ],
+        "concerns": [
+          "Ghanaian eligibility not confirmed — verify on the official page",
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_22de96fb7d7d470e",
+      "title": "Tony Elumelu Foundation Entrepreneurship Programme 2027 for African Entrepreneurs ($5,000 Seed Funding and more)",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": "The Tony Elumelu Foundation (TEF)—Africa’s leading philanthropy focused on empowering African entrepreneurs—is looking for the most innovative business ideas across the African continent.",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "The Tony Elumelu Foundation (TEF)—Africa’s leading philanthropy focused on empowering African entrepreneurs—is looking for the most innovative business ideas across the African continent.",
+      "ghanaEligibility": "africa_eligible",
+      "deadline": {
+        "date": "2027-03-01",
+        "rawText": "Deadline: March 1, 2027 Applications are open for the Tony Elumelu Foundation Entrepreneurship Programme 2027 for African Entrepreneurs.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: March 1, 2027 Applications are open for the Tony Elumelu Foundation Entrepreneurship Programme 2027 for African Entrepreneurs. The Tony Elumelu Foundation (TEF)—Africa’s leading philanthropy focused on empowering African entrepreneurs—is looking for the most innovative business ideas across the African continent. The flagship TEF Entrepreneurship Programme is open to all entrepreneurs across Africa with innovative [...]",
+      "applicationUrl": "https://opportunitydesk.org/2027/01/02/tony-elumelu-foundation-entrepreneurship-programme-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2027/01/02/tony-elumelu-foundation-entrepreneurship-programme-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2027/01/02/tony-elumelu-foundation-entrepreneurship-programme-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2027-01-02T18:48:42.157Z",
+      "updatedAt": "2027-01-02T18:48:42.157Z",
+      "lastVerifiedAt": "2027-01-02T18:48:42.157Z",
+      "contentHash": "7fa4f100cfd81b1d",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 42,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 18,
+            "reason": "African applicants (including Ghana) eligible"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 4.3,
+            "reason": "Deadline is comfortably in the future"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "African applicants (including Ghana) eligible"
+        ],
+        "concerns": [
+          "Funding details could not be verified from the source",
+          "Academic requirement not stated — check the programme page",
+          "Field relevance to your profile is limited",
+          "Some details need manual review"
+        ]
+      }
+    },
+    {
+      "id": "opp_aa6b18f7c8fdac0c",
+      "title": "DLG Frontier Food Systems Award 2027",
+      "organization": "Opportunity Desk (RSS)",
+      "university": null,
+      "country": null,
+      "city": null,
+      "region": null,
+      "fields": [],
+      "level": "unknown",
+      "type": "other",
+      "fundingType": "unknown",
+      "fundingDetails": null,
+      "eligibilityText": "The DLG Frontier Food Systems Award provides a platform for companies and visionaries worldwide who are shaping [...] Deadline: January 15, 2027 Applications are open for the DLG Frontier Food Systems Award 2027.",
+      "academicRequirement": null,
+      "academicFit": "unknown",
+      "nationalityRequirement": "The DLG Frontier Food Systems Award provides a platform for companies and visionaries worldwide who are shaping [...] Deadline: January 15, 2027 Applications are open for the DLG Frontier Food Systems Award 2027.",
+      "ghanaEligibility": "international",
+      "deadline": {
+        "date": "2027-01-15",
+        "rawText": "Deadline: January 15, 2027 Applications are open for the DLG Frontier Food Systems Award 2027.",
+        "timezone": null
+      },
+      "startDate": null,
+      "duration": null,
+      "summary": "Deadline: January 15, 2027 Applications are open for the DLG Frontier Food Systems Award 2027. The DLG Frontier Food Systems Award recognises companies that are shaping key future sectors of agrifood systems through innovative technologies and business models. The DLG Frontier Food Systems Award provides a platform for companies and visionaries worldwide who are shaping [...]",
+      "applicationUrl": "https://opportunitydesk.org/2027/01/02/dlg-frontier-food-systems-award-2027/",
+      "sourceUrl": "https://opportunitydesk.org/2027/01/02/dlg-frontier-food-systems-award-2027/",
+      "canonicalUrl": "https://opportunitydesk.org/2027/01/02/dlg-frontier-food-systems-award-2027",
+      "sourceId": "opportunity-desk",
+      "sourceName": "Opportunity Desk (RSS)",
+      "discoveredAt": "2027-01-02T18:48:42.157Z",
+      "updatedAt": "2027-01-02T18:48:42.157Z",
+      "lastVerifiedAt": "2027-01-02T18:48:42.157Z",
+      "contentHash": "95d70b635ca9f646",
+      "verificationStatus": "needs_review",
+      "environmental": false,
+      "match": {
+        "score": 41,
+        "tier": "fair",
+        "breakdown": [
+          {
+            "key": "nationality",
+            "label": "Nationality eligibility",
+            "weight": 20,
+            "earned": 16,
+            "reason": "Open to international applicants"
+          },
+          {
+            "key": "funding",
+            "label": "Funding strength",
+            "weight": 20,
+            "earned": 2.5,
+            "reason": "Funding not verified"
+          },
+          {
+            "key": "academic",
+            "label": "Academic compatibility",
+            "weight": 15,
+            "earned": 7.5,
+            "reason": "No academic threshold stated by the source"
+          },
+          {
+            "key": "field",
+            "label": "Field relevance",
+            "weight": 15,
+            "earned": 3,
+            "reason": "No clear field match detected"
+          },
+          {
+            "key": "career",
+            "label": "Career & interest fit",
+            "weight": 10,
+            "earned": 0,
+            "reason": "Limited career-interest signal"
+          },
+          {
+            "key": "geography",
+            "label": "Geographic preference",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Location not specified"
+          },
+          {
+            "key": "deadline",
+            "label": "Deadline urgency",
+            "weight": 5,
+            "earned": 5,
+            "reason": "Healthy application window (≤ 30 days)"
+          },
+          {
+            "key": "type",
+            "label": "Opportunity-type preference",
+            "weight": 5,
+            "earned": 2,
+            "reason": "Not among your target opportunity types"
+          },
+          {
+            "key": "verification",
+            "label": "Source confidence",
+            "weight": 5,
+            "earned": 2.5,
+            "reason": "Some details need manual review"
+          }
+        ],
+        "reasons": [
+          "Open to international applicants"
+        ],
+        "concerns": [
           "Funding details could not be verified from the source",
           "Academic requirement not stated — check the programme page",
           "Field relevance to your profile is limited",
